@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "test:ai": "tsc src/lib/ai-contract.ts src/lib/ai-search.ts --outDir .test-build --module commonjs --target es2022 --skipLibCheck && node --test tests/ai.test.cjs",
     "docs:sync": "node scripts/sync-official-docs.mjs",
-    "test:local": "tsc src/lib/local-search.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/local-search.test.cjs"
+    "test:local": "tsc src/lib/local-search.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/local-search.test.cjs",
+    "test:rag": "tsc src/lib/local-search.ts src/lib/ollama-rag.ts src/lib/provider-config.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/ollama-rag.test.cjs"
   },
   "dependencies": {
     "next": "16.4.6",

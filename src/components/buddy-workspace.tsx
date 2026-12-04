@@ -19,6 +19,7 @@ export function BuddyWorkspace() {
   const [storageError, setStorageError] = useState(false);
   const [campus, setCampus] = useState("아직 선택하지 않음");
   const [searchMode, setSearchMode] = useState("documents");
+  const [generationReady, setGenerationReady] = useState(false);
   const [configured, setConfigured] = useState<boolean | null>(null);
   const [loading, setLoading] = useState(false);
   const [searchResult, setSearchResult] = useState<SearchAnswer | null>(null);
@@ -28,7 +29,7 @@ export function BuddyWorkspace() {
   const inputRef = useRef<HTMLTextAreaElement>(null);
 
   useEffect(() => {
-    fetch("/api/chat").then(response => response.json()).then(data => { setConfigured(data.configured === true); setSearchMode(data.mode || "documents"); }).catch(() => setConfigured(false));
+    fetch("/api/chat").then(response => response.json()).then(data => { setConfigured(data.configured === true); setSearchMode(data.mode || "documents"); setGenerationReady(data.generationReady === true); }).catch(() => setConfigured(false));
     return () => requestRef.current?.abort();
   }, []);
 
@@ -50,7 +51,7 @@ export function BuddyWorkspace() {
     catch { setStorageError(true); }
   }, [tasks, ready]);
 
-  async function ask(text: string) {
+  async function ask(text: string, summarize = false) {
     const clean = text.trim();
     if (!clean) return;
     requestRef.current?.abort();
@@ -61,7 +62,7 @@ export function BuddyWorkspace() {
     setQuestion(""); setNotice(""); setTab("assistant");
     requestAnimationFrame(() => answerRef.current?.focus());
     try {
-      const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: clean, campus }), signal: controller.signal });
+      const response = await fetch("/api/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: clean, campus, action: summarize ? "summarize" : "auto" }), signal: controller.signal });
       const data = await response.json();
       if (controller.signal.aborted) return;
       if (!response.ok) { setSearchError(data.message || "검색에 실패했어요. 다시 시도해 주세요."); return; }
@@ -101,7 +102,7 @@ export function BuddyWorkspace() {
               <textarea id="question" ref={inputRef} value={question} onChange={e => setQuestion(e.target.value)} placeholder="지금, 어떤 도움이 필요한가요?" maxLength={1000} rows={2} onKeyDown={e => { if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); ask(question); } }} />
               <div className="composer-bottom"><label className="campus-select">캠퍼스<select value={campus} onChange={event => setCampus(event.target.value)}><option>아직 선택하지 않음</option><option>신촌·국제</option><option>미래</option></select></label><button className="send" type="submit" disabled={!question.trim()} aria-label="질문 보내기">↑</button></div>
             </form>
-            <p className="availability">{configured === null ? "AI 연결 상태 확인 중…" : configured ? "공식 자료 검색을 사용할 수 있어요. 현재 휴학·복학 일반 안내부터 제공해요." : "AI 연결 설정이 필요해요. 일반 준비 목록과 개인 캘린더는 사용할 수 있어요."}<br />{searchMode === "documents" ? "무료 문서 검색 모드 · 질문을 외부 AI로 보내지 않아요." : "질문은 답변 생성을 위해 OpenAI에 전송됩니다. 개인정보는 입력하지 마세요."}</p>
+            <p className="availability">{configured === null ? "연결 상태 확인 중…" : configured ? "공식 자료 검색 · 신촌·국제 학부 휴학·복학 안내부터 제공해요." : "검색 서버 연결을 확인해 주세요."}<br />{searchMode === "ollama" ? generationReady ? "로컬 AI 연결됨 · 질문 원문과 개인 프로필은 모델에 전달하지 않아요." : "로컬 AI 연결 대기 · 공식 원문 검색은 계속 사용할 수 있어요." : searchMode === "documents" ? "무료 문서 검색 모드 · 질문을 외부 AI로 보내지 않아요." : "상용 AI는 명시적으로 허용한 경우에만 공개 주제로 호출해요."}</p>
           </section>
 
           {answer && <section className="answer-panel" ref={answerRef} tabIndex={-1} aria-label="질문에 따른 준비 안내">
@@ -109,6 +110,7 @@ export function BuddyWorkspace() {
             {loading && <div className="search-loading" role="status"><span className="search-spinner" />공식 자료에서 관련 내용을 찾고 있어요.</div>}
             {searchError && <div className="search-error" role="alert"><p>{searchError}</p><button className="text-button" onClick={() => ask(answer.question)}>다시 검색하기 →</button></div>}
             {searchResult && <SearchAnswerView result={searchResult} />}
+            {!loading && searchResult?.mode === "documents" && searchResult.status === "answered" && searchMode !== "documents" && <button className="text-button" onClick={() => ask(answer.question, true)}>이 자료를 AI로 정리하기 →</button>}
             {!loading && <><div className="answer-label">별도로 사용할 수 있는 일반 준비 목록 · AI 검색 결과와 다를 수 있어요</div>
             {answer.topic ? <><p>먼저 아래 내용을 확인해 보세요. 실제 신청 자격·서류·마감일은 해당 학기의 공식 안내에서 확인해야 해요.</p><ol className="steps">{answer.topic.tasks.map(task => <li key={task}>{task}</li>)}</ol><p className="source-note">이 목록은 준비를 돕기 위한 안내이며, 연세대학교 공식 규정이나 자격 판정 결과가 아닙니다. 확인하지 않은 날짜는 일정으로 만들지 않아요.</p><div className="answer-actions"><button className="primary" disabled={!ready} onClick={() => saveTopic(answer.topic!)}>내 플래너에 준비 목록 추가 +</button><a href="https://www.yonsei.ac.kr/" target="_blank" rel="noreferrer">연세대학교 홈페이지 ↗</a></div></> : <><p>이 질문에 맞는 일반 준비 목록은 아직 없어요. 위의 검색 결과를 참고하거나 휴학·복학, 장학금, 교환학생, 졸업 준비 주제를 선택해 주세요.</p><button className="text-button" onClick={() => { inputRef.current?.focus(); }}>다른 질문 입력하기 →</button></>}
             </>}<p className="success" role="status">{notice}</p>

@@ -5,8 +5,8 @@ export function searchOfficialDocuments(question: string, campus: string): Searc
   const base: SearchAnswer = { status: "no_evidence", mode: "documents", blocks: [], sources: [], searchedAt: new Date().toISOString(), excerpts: [] };
   if (campus === "미래" || /대학원|석사|박사|미래캠퍼스/.test(question)) return base;
   const topicIds: string[] = [];
-  if (/휴학/.test(question)) topicIds.push('leave');
-  if (/복학/.test(question)) topicIds.push('return');
+  if (/휴학|학업.{0,5}(쉬|중단)|학교.{0,5}쉬/.test(question)) topicIds.push('leave');
+  if (/복학|복교|학교.{0,5}(돌아|복귀)/.test(question)) topicIds.push('return');
   if (!topicIds.length) return base;
   const tokens = question.match(/[가-힣a-z0-9]{2,}/gi) || [];
   const intents = [
@@ -20,7 +20,7 @@ export function searchOfficialDocuments(question: string, campus: string): Searc
   const ranked = documents.filter(doc => topicIds.includes(doc.id)).flatMap(doc => doc.sections.filter(section => military || !/입대|군복무/.test(section.heading)).map((section, index) => ({
     doc, section, index,
     score: tokens.filter(token => `${section.heading} ${section.text}`.includes(token)).length + intents.filter(term => section.heading.includes(term)).length * 5,
-  }))).sort((a, b) => b.score - a.score || a.index - b.index).slice(0, 4);
+  }))).filter(item => item.score > 0).sort((a, b) => b.score - a.score || a.index - b.index).slice(0, 4);
   if (!ranked.length) return base;
   return {
     ...base, status: "answered",
