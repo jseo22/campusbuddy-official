@@ -1,5 +1,7 @@
 import { ProviderError, searchYonsei } from "@/lib/ai-search";
 import { searchOfficialDocuments } from "@/lib/local-search";
+import { providerConfig } from "@/lib/provider-config";
+import { canonicalQuestion, evidenceChunks, generateLocalAnswer, needsGeneration, ollamaHealth } from "@/lib/ollama-rag";
 
 export const maxDuration = 90;
 
@@ -12,8 +14,9 @@ const headers = { "Cache-Control": "no-store" };
 const fail = (status: number, code: string, message: string) => Response.json({ code, message }, { status, headers });
 
 export async function GET() {
-  const local = process.env.AI_PROVIDER !== "openai";
-  return Response.json({ configured: local || Boolean(process.env.OPENAI_API_KEY?.trim()), mode: local ? "documents" : "openai" }, { headers });
+  const config = providerConfig();
+  const generationReady = config.valid && (config.provider === "ollama" ? await ollamaHealth() : config.provider === "openai" && config.paidAllowed && Boolean(process.env.OPENAI_API_KEY?.trim()));
+  return Response.json({ configured: true, mode: config.provider, generationReady, configurationValid: config.valid, retrievalAvailable: true }, { headers });
 }
 
 export async function POST(request: Request) {
@@ -35,21 +38,26 @@ export async function POST(request: Request) {
     payload = JSON.parse(Buffer.concat(chunks).toString("utf8"));
   } catch { return fail(400, "INVALID", "질문 형식을 확인해 주세요."); }
   if (!payload || typeof payload !== "object") return fail(400, "INVALID", "질문을 입력해 주세요.");
-  const { question, campus } = payload as Record<string, unknown>;
+  const { question, campus, action } = payload as Record<string, unknown>;
   if (typeof question !== "string" || !question.trim() || question.length > 1000) return fail(400, "QUESTION", "질문을 1~1,000자 이내로 입력해 주세요.");
   if (typeof campus !== "string" || !campuses.includes(campus)) return fail(400, "CAMPUS", "캠퍼스를 다시 선택해 주세요.");
-  if (process.env.AI_PROVIDER !== "openai") return Response.json(searchOfficialDocuments(question.trim(), campus), { headers });
+  if (action !== undefined && action !== "auto" && action !== "summarize") return fail(400, "ACTION", "요청 방식을 확인해 주세요.");
+  const retrieved = searchOfficialDocuments(question.trim(), campus);
+  const config = providerConfig();
+  if (!config.valid) return Response.json({ ...retrieved, fallbackReason: "configuration" }, { headers });
+  if (config.provider === "documents" || retrieved.status !== "answered" || !needsGeneration(question, action === "summarize")) return Response.json(retrieved, { headers });
+  if (config.provider === "ollama") return Response.json(await generateLocalAnswer(retrieved, request.signal), { headers });
+  if (!config.paidAllowed) return Response.json({ ...retrieved, fallbackReason: "configuration" }, { headers });
   const key = process.env.OPENAI_API_KEY?.trim();
-  if (!key) return fail(503, "NOT_CONFIGURED", "AI 연결 설정이 아직 완료되지 않았어요. 준비 목록은 아래에서 계속 사용할 수 있어요.");
+  if (!key) return Response.json({ ...retrieved, fallbackReason: "configuration" }, { headers });
   if (Date.now() - windowStart > 3_600_000) { windowStart = Date.now(); requests = 0; }
-  if (requests >= 30 || active >= 2) return fail(429, "BUSY", "지금은 질문이 많아요. 잠시 후 다시 시도해 주세요.");
+  if (requests >= 30 || active >= 2) return Response.json({ ...retrieved, fallbackReason: active >= 2 ? "busy" : "limit" }, { headers });
   requests++; active++;
   try {
-    return Response.json(await searchYonsei(question.trim(), campus, key), { headers });
+    // External models receive only a canonical public topic, never the raw question.
+    return Response.json(await searchYonsei(canonicalQuestion(evidenceChunks(retrieved)), campus, key), { headers });
   } catch (error) {
-    if (error instanceof ProviderError && (error.errorType === "insufficient_quota" || ["insufficient_quota", "credit_balance_exhausted"].includes(error.code || ""))) return fail(503, "BILLING_REQUIRED", "AI 서비스의 API 크레딧이 부족해요. 관리자가 결제·사용 한도를 확인해야 합니다.");
-    if (error instanceof ProviderError && [401, 403].includes(error.status)) return fail(503, "AUTH", "AI 연결 설정을 확인해야 해요. 관리자에게 알려 주세요.");
-    if (error instanceof ProviderError && error.status === 429) return fail(429, "PROVIDER_LIMIT", "AI 사용 한도에 도달했어요. 잠시 후 다시 시도해 주세요.");
-    return fail(502, "SEARCH_FAILED", "공식 자료를 검색하지 못했어요. 잠시 후 다시 시도해 주세요.");
+    const reason = error instanceof ProviderError && error.status === 429 ? "limit" : error instanceof ProviderError && [401, 403].includes(error.status) ? "configuration" : "unavailable";
+    return Response.json({ ...retrieved, fallbackReason: reason }, { headers });
   } finally { active--; }
 }

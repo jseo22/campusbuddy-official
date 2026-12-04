@@ -1,5 +1,7 @@
 # CampusBuddy official
 
+Ollama RAG 베타 구현은 `feat/ollama-rag`에서 진행합니다. 제품 기준은 [MVP 전략](docs/product-strategy.md), 로컬 연결·검증 범위는 [Ollama RAG](docs/ollama-rag.md)를 참고하세요. 기존 플래너와 캘린더 저장 형식은 유지합니다.
+
 현재 기본 모드는 **무료 공식 문서 검색**입니다. 외부 AI API를 호출하지 않고 수집한 휴학·복학 일반 안내의 원문 발췌와 출처를 보여줍니다. `AI_PROVIDER=openai`를 명시할 때만 기존 유료 검색을 사용합니다. [무료 개발 경로](docs/local-development.md)
 
 연세대학교 학생을 위한 학사·행정 도우미. 첫 방문에서 질문 → 준비 안내 → 플래너 저장까지 이어지는 초기 구현입니다.
