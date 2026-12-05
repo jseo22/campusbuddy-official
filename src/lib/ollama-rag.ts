@@ -1,16 +1,11 @@
 import type { SearchAnswer, AnswerBlock } from "./ai-contract";
-import { isOfficialUrl } from "./ai-contract";
+import { evidenceChunks, hasUnsupportedNumbers, type EvidenceChunk } from "./rag-evidence";
+export { evidenceChunks } from "./rag-evidence";
+export type { EvidenceChunk } from "./rag-evidence";
 import { ollamaConfig } from "./provider-config";
-
-type Excerpt = NonNullable<SearchAnswer["excerpts"]>[number];
-export type EvidenceChunk = Excerpt & { sourceId: string };
 
 export function needsGeneration(question: string, explicit = false) {
   return explicit || /설명|요약|정리|어떻게|알려|준비|방법|절차|무엇부터|차이/.test(question);
-}
-
-export function evidenceChunks(result: SearchAnswer): EvidenceChunk[] {
-  return (result.excerpts || []).filter(e => isOfficialUrl(e.url)).slice(0, 3).map((e, index) => ({ ...e, text: e.text.slice(0, 1000), sourceId: `S${index + 1}` }));
 }
 
 // No raw question/profile/history is forwarded: only a server-selected public topic.
@@ -47,8 +42,7 @@ export function validateOllamaAnswer(value: unknown, retrieved: SearchAnswer, ch
     const source = chunks.find(c => c.sourceId === sourceId);
     if (!source || !source.text.includes(quote) || /https?:|<[^>]*>|\]\(/i.test(text)) return null;
     // Numbers absent from the quoted passage are unsupported claims.
-    const numbers: string[] = quote.match(/\d+(?:\.\d+)?/g) || [];
-    if ((text.match(/\d+(?:\.\d+)?/g) || []).some(n => !numbers.includes(n))) return null;
+    if (hasUnsupportedNumbers(text, quote)) return null;
     const summary = text.trim();
     blocks.push({ text: `${summary} [${sourceId}]`, citations: [{ start: summary.length + 1, end: summary.length + sourceId.length + 3, url: source.url, title: source.title }] });
     evidence.push({ sourceId, quote });

@@ -11,7 +11,8 @@
     "test:ai": "tsc src/lib/ai-contract.ts src/lib/ai-search.ts --outDir .test-build --module commonjs --target es2022 --skipLibCheck && node --test tests/ai.test.cjs",
     "docs:sync": "node scripts/sync-official-docs.mjs",
     "test:local": "tsc src/lib/local-search.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/local-search.test.cjs",
-    "test:rag": "tsc src/lib/local-search.ts src/lib/ollama-rag.ts src/lib/provider-config.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/ollama-rag.test.cjs"
+    "test:rag": "tsc src/lib/local-search.ts src/lib/ollama-rag.ts src/lib/provider-config.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/ollama-rag.test.cjs",
+    "test:browser": "tsc src/app/api/chat/route.ts src/lib/browser-rag.ts src/lib/browser-ai/client.ts --outDir .test-browser --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/browser-rag.test.cjs"
   },
   "dependencies": {
     "@huggingface/transformers": "4.3.2",
