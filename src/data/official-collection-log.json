@@ -1,0 +1,220 @@
+{
+  "completedAt": "2026-12-05T15:41:06.262Z",
+  "timeZone": "Asia/Seoul",
+  "collectionMode": "bounded curated sources; no recurring automation",
+  "robotsUrl": "https://www.yonsei.ac.kr/robots.txt",
+  "requests": 4,
+  "minimumIntervalMs": 1600,
+  "legacyPreserved": [
+    "leave",
+    "return"
+  ],
+  "datasetSha256": "ccfd192f550cfc52496adc086d382d6911ce09bba458eb62eab2583f4b1af192",
+  "results": [
+    {
+      "id": "notice-943527",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943527/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 7
+    },
+    {
+      "id": "notice-942332",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/942332/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 7
+    },
+    {
+      "id": "scholarship-guide",
+      "url": "https://www.yonsei.ac.kr/sc/292/subview.do",
+      "status": "collected",
+      "sections": 4,
+      "attachments": 0
+    },
+    {
+      "id": "notice-944800",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 1
+    },
+    {
+      "id": "notice-944731",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 5
+    },
+    {
+      "id": "notice-944799",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 4
+    },
+    {
+      "id": "notice-944798",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "notice-944780",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:41:02.988Z",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "notice-944779",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 1
+    },
+    {
+      "id": "notice-944772",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 4
+    },
+    {
+      "id": "notice-944768",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "notice-944761",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 2
+    },
+    {
+      "id": "calendar-2026-2",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "collected",
+      "sections": 7,
+      "attachments": 0
+    },
+    {
+      "id": "calendar-2027-1",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:39:07.728Z",
+      "sections": 7,
+      "attachments": 0
+    },
+    {
+      "id": "course-guide",
+      "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+      "status": "collected",
+      "sections": 4,
+      "attachments": 0
+    },
+    {
+      "id": "notice-943624",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943624/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 2
+    },
+    {
+      "id": "notice-944481",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 2
+    },
+    {
+      "id": "graduation-guide",
+      "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+      "status": "collected",
+      "sections": 6,
+      "attachments": 0
+    },
+    {
+      "id": "notice-943876",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:41:04.594Z",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "notice-944360",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:41:06.208Z",
+      "sections": 1,
+      "attachments": 1
+    },
+    {
+      "id": "notice-944807",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944807/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 2
+    },
+    {
+      "id": "notice-944806",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 1
+    },
+    {
+      "id": "notice-944803",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944803/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "tuition-guide",
+      "url": "https://www.yonsei.ac.kr/sc/393/subview.do",
+      "status": "collected",
+      "sections": 10,
+      "attachments": 3
+    },
+    {
+      "id": "notice-943747",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943747/artclView.do",
+      "status": "collected",
+      "sections": 1,
+      "attachments": 5
+    }
+  ],
+  "lastRunResults": [
+    {
+      "id": "notice-944780",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:41:02.988Z",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "notice-943876",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:41:04.594Z",
+      "sections": 1,
+      "attachments": 0
+    },
+    {
+      "id": "notice-944360",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-05T15:41:06.208Z",
+      "sections": 1,
+      "attachments": 1
+    }
+  ]
+}
