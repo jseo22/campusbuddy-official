@@ -14,6 +14,7 @@
     "test:rag": "tsc src/lib/local-search.ts src/lib/ollama-rag.ts src/lib/provider-config.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/ollama-rag.test.cjs"
   },
   "dependencies": {
+    "@huggingface/transformers": "4.3.2",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0"
