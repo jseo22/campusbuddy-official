@@ -1,6 +1,7 @@
 export type Citation = { start: number; end: number; url: string; title: string };
 export type AnswerBlock = { text: string; citations: Citation[] };
 export type SearchAnswer = {
+  retrieval?: { status: "available" | "insufficient" | "unsupported" | "not_found"; message: string };
   mode?: "documents" | "ollama" | "openai";
   fallbackReason?: "unavailable" | "invalid_answer" | "busy" | "limit" | "configuration";
   generation?: { model: string; evidence: { sourceId: string; quote: string }[] };

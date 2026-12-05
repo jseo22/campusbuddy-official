@@ -1,7 +1,7 @@
-import { ProviderError, searchYonsei } from "@/lib/ai-search";
-import { searchOfficialDocuments } from "@/lib/local-search";
-import { providerConfig } from "@/lib/provider-config";
-import { canonicalQuestion, evidenceChunks, generateLocalAnswer, needsGeneration, ollamaHealth } from "@/lib/ollama-rag";
+import { ProviderError, searchYonsei } from "../../../lib/ai-search";
+import { searchOfficialDocuments } from "../../../lib/local-search";
+import { providerConfig } from "../../../lib/provider-config";
+import { canonicalQuestion, evidenceChunks, generateLocalAnswer, needsGeneration, ollamaHealth } from "../../../lib/ollama-rag";
 
 export const maxDuration = 90;
 
@@ -41,8 +41,10 @@ export async function POST(request: Request) {
   const { question, campus, action } = payload as Record<string, unknown>;
   if (typeof question !== "string" || !question.trim() || question.length > 1000) return fail(400, "QUESTION", "질문을 1~1,000자 이내로 입력해 주세요.");
   if (typeof campus !== "string" || !campuses.includes(campus)) return fail(400, "CAMPUS", "캠퍼스를 다시 선택해 주세요.");
-  if (action !== undefined && action !== "auto" && action !== "summarize") return fail(400, "ACTION", "요청 방식을 확인해 주세요.");
+  if (action !== undefined && action !== "auto" && action !== "summarize" && action !== "retrieve") return fail(400, "ACTION", "요청 방식을 확인해 주세요.");
   const retrieved = searchOfficialDocuments(question.trim(), campus);
+  // Retrieval must return before configuration, health probes or any generation.
+  if (action === "retrieve") return Response.json(retrieved, { headers });
   const config = providerConfig();
   if (!config.valid) return Response.json({ ...retrieved, fallbackReason: "configuration" }, { headers });
   if (config.provider === "documents" || retrieved.status !== "answered" || !needsGeneration(question, action === "summarize")) return Response.json(retrieved, { headers });
