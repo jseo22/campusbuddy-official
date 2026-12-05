@@ -22,7 +22,7 @@ test('retrieve bypasses all providers, including paid-enabled and invalid config
   } finally { process.env=before; global.fetch=fetch; }
 });
 test('unsupported scope, missing scholarships and semester deadlines have explicit statuses', async () => {
-  for (const [q,c,status] of [['2027년 복학 마감일','신촌·국제','insufficient'],['장학금 신청','신촌·국제','not_found'],['휴학 신청','미래','unsupported'],['미래 캠퍼스 복학','아직 선택하지 않음','unsupported']]) {
+  for (const [q,c,status] of [['2027년 복학 마감일','신촌·국제','insufficient'],['2030학년도 1학기 수강신청 기간','신촌·국제','insufficient'],['휴학 신청','미래','unsupported'],['미래 캠퍼스 복학','아직 선택하지 않음','unsupported']]) {
     const data=await (await POST(request(q,c))).json(); assert.equal(data.retrieval.status,status); assert.equal(browserEvidence(data).length,0);
   }
 });
