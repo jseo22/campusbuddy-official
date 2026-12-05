@@ -1,11 +1,13 @@
 export type Citation = { start: number; end: number; url: string; title: string };
 export type AnswerBlock = { text: string; citations: Citation[] };
+export type OfficialExcerpt = { title: string; heading: string; text: string; url: string; fetchedAt: string; documentId?: string; category?: string; kind?: string; applicableSemester?: string | null; publishedAt?: string | null; updatedAt?: string | null; attachments?: { name: string; url: string; extractionStatus: string; text: null }[]; warnings?: string[]; scopeNote?: string | null; periodStatus?: "unknown"; collectionRequest?: {method:string;parameters:Record<string,string>|null} };
 export type SearchAnswer = {
+  coverage?: { documents: number; sections: number; attachments: number };
   retrieval?: { status: "available" | "insufficient" | "unsupported" | "not_found"; message: string };
   mode?: "documents" | "ollama" | "openai";
   fallbackReason?: "unavailable" | "invalid_answer" | "busy" | "limit" | "configuration";
   generation?: { model: string; evidence: { sourceId: string; quote: string }[] };
-  excerpts?: { title: string; heading: string; text: string; url: string; fetchedAt: string }[];
+  excerpts?: OfficialExcerpt[];
   status: "answered" | "no_evidence";
   blocks: AnswerBlock[];
   sources: { url: string; title: string }[];

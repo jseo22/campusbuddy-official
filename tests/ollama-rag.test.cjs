@@ -77,7 +77,7 @@ test('no-evidence results do not call any LLM', async () => {
   const original = global.fetch;
   try {
     global.fetch = async () => { throw new Error('must not be called'); };
-    const result = await generateLocalAnswer(searchOfficialDocuments('장학금','신촌·국제'));
+    const result = await generateLocalAnswer(searchOfficialDocuments('오늘 점심 메뉴','신촌·국제'));
     assert.equal(result.status,'no_evidence');
     assert.equal(result.fallbackReason, undefined);
   } finally { global.fetch = original; }

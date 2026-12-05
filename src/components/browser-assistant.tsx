@@ -55,14 +55,14 @@ export function BrowserAssistant({ question, result }: { question: string; resul
   }, [result, question]);
   useEffect(() => {
     if (!enabled || phase !== "ready" || !result || last.current === result) return;
-    const chunks = browserEvidence(result);
+    const chunks = browserEvidence(result, question);
     last.current = result;
     if (!chunks.length) return;
     context.current = { result, chunks };
     modelRef.current?.generate(question, chunks);
   }, [enabled, phase, result, question]);
   function load(target: "webgpu-q8" | "wasm-q8") {
-    setEnabled(true); setMode(target); setFiles({}); setError(""); setChecked(null); setDraft(""); last.current = null;
+    setEnabled(true); setMode(target); setFiles({}); setError(""); setChecked(null); setDraft(""); setMetrics(null); setStatus("모델을 준비하고 있습니다…"); last.current = null;
     void modelRef.current?.load(target);
   }
   function cancel() { last.current = result; modelRef.current?.cancel(); }
