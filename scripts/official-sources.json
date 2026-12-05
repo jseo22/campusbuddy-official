@@ -1,0 +1,253 @@
+[
+  {
+    "id": "notice-943527",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/943527/artclView.do",
+    "category": "휴학·복학",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-2",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-942332",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/942332/artclView.do",
+    "category": "휴학·복학",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "scopeNote": "과거 학기 자료. 2027-1 휴학·복학 개별 공지는 이번 검색에서 확인되지 않음"
+  },
+  {
+    "id": "scholarship-guide",
+    "title": "연세대학교 학부장학금 · 장학금 안내",
+    "url": "https://www.yonsei.ac.kr/sc/292/subview.do",
+    "category": "장학금",
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944800",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2027-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944731",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌",
+    "applicableSemester": "2027-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944799",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944798",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944780",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-2",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "warnings": [
+      "원문의 2027.1.18.(금), 2027.1.19.(토)는 실제 달력의 요일과 불일치. 원문 표기를 보존하며 담당 부서 확인 필요"
+    ]
+  },
+  {
+    "id": "notice-944779",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "scopeNote": "학부생 지원 가능. 원문은 대학원생도 포함하는 공고로, 대학원 별도 안내로 사용하지 않음"
+  },
+  {
+    "id": "notice-944772",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2027-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944768",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-겨울",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944761",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+    "category": "장학금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "calendar-2026-2",
+    "title": "연세대학교 2026-2 학사일정",
+    "category": "학사일정",
+    "kind": "academic-calendar",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-2",
+    "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+    "method": "POST",
+    "parameters": {
+      "year": "2026",
+      "half": "second",
+      "kind": ""
+    },
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/373/subview.do"
+  },
+  {
+    "id": "calendar-2027-1",
+    "title": "연세대학교 2027-1 학사일정",
+    "category": "학사일정",
+    "kind": "academic-calendar",
+    "campus": "신촌·국제",
+    "applicableSemester": "2027-1",
+    "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+    "method": "POST",
+    "parameters": {
+      "kind": "nextHalf",
+      "year": "2026",
+      "half": "second"
+    },
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/373/subview.do"
+  },
+  {
+    "id": "course-guide",
+    "title": "연세대학교 학사행정 · 수강신청",
+    "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+    "category": "수강신청",
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-943624",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/943624/artclView.do",
+    "category": "수강신청",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-2",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944481",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+    "category": "수강신청",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-겨울",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "graduation-guide",
+    "title": "연세대학교 학사행정 · 졸업 및 수료신청",
+    "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+    "category": "졸업",
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-943876",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+    "category": "졸업",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "scopeNote": "2027년 2월 학부 졸업 관련 공고. 본문에 적용 학기 번호가 명시되지 않아 null로 보존"
+  },
+  {
+    "id": "notice-944360",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+    "category": "졸업",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "scopeNote": "2027년 2월 학부 졸업 관련 공고. 본문에 적용 학기 번호가 명시되지 않아 null로 보존"
+  },
+  {
+    "id": "notice-944807",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944807/artclView.do",
+    "category": "전공 신청",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2027-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944806",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+    "category": "전공 신청",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2027-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944803",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944803/artclView.do",
+    "category": "전공 신청",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2027-1",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "tuition-guide",
+    "title": "연세대학교 등록금 · 납부 및 반환 안내",
+    "url": "https://www.yonsei.ac.kr/sc/393/subview.do",
+    "category": "등록금",
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "applicableSemester": null,
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-943747",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/943747/artclView.do",
+    "category": "등록금",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "applicableSemester": "2026-2",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "scopeNote": "학부·대학원 공통 등록 공지. 학부 관련 안내 확보용이며 대학원 전용 조건 판단에 사용하지 않음"
+  }
+]
