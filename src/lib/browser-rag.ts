@@ -3,6 +3,8 @@ import { evidenceChunks, hasUnsupportedNumbers, type EvidenceChunk } from "./rag
 export type BrowserEvidence = EvidenceChunk & { lines: string[] };
 const normalized = (s: string) => s.replace(/\s+/g, " ").trim();
 const comparable = (s: string) => normalized(s).replace(/\s*([():：→,])\s*/g, "$1").replace(/[.]$/, "");
+const methodQuestion = (q: string) => /어디|방법|어떻게|절차/.test(q) && !/취소|기간|언제|마감/.test(q);
+const periodLine = (line: string) => /^(?:신청\s*)?기간\s*[:：]|^신청\s*마감/.test(line);
 
 // Only complete source lines are offered. Never turn a truncated prefix into evidence.
 export function browserEvidence(result: SearchAnswer, question = ""): BrowserEvidence[] {
@@ -14,7 +16,7 @@ export function browserEvidence(result: SearchAnswer, question = ""): BrowserEvi
     let size = 0;
     const terms = question.match(/[가-힣a-z0-9]{2,}/gi) || [];
     const score = (line: string) => terms.filter(t => line.includes(t)).length + (/어디|방법|어떻게|절차/.test(question) && /포탈|포털|신청방법|신청 방법/.test(line) ? 10 : 0);
-    let candidates = original.text.split(/\r?\n/).map(normalized).filter(line => !line.includes("|") && (/취소/.test(question) || !/취소/.test(line)));
+    let candidates = original.text.split(/\r?\n/).map(normalized).filter(line => !line.includes("|") && (/취소/.test(question) || !/취소/.test(line)) && (!methodQuestion(question) || !periodLine(line)));
     if (/어디|방법|어떻게|절차/.test(question) && !/취소/.test(question)) {
       const methods=candidates.filter(line=>/포탈|포털|접속|로그인|신청방법|신청 방법/.test(line) && line.length>=10);
       if(methods.length) candidates=methods;
@@ -33,6 +35,7 @@ export function ragPrompt(question: string, chunks: BrowserEvidence[]) {
 }
 export type CheckedBrowserAnswer = { lines: { text: string; sourceId: string; url: string; title: string; heading: string; fetchedAt: string }[] };
 function matchesRequestedScope(line: string, source: BrowserEvidence, question: string) {
+  if (methodQuestion(question) && periodLine(line)) return false;
   if (!/취소/.test(question) && /취소/.test(line)) return false;
   if (!/최대학기/.test(source.heading)) return true;
   const compact = (value: string) => value.replace(/\s/g, "");

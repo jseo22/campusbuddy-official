@@ -78,6 +78,15 @@ test('unreviewed/cancelled events never become ready planner entries',()=>{
  const[s,e]=cloned();e.records[0].readyForPlanner=true;assert.throws(()=>validateStructuredDatasets(s,e,context),/Unreviewed/);
  const[s2,e2]=cloned();const active=e2.records.find(e=>e.readyForPlanner);active.status='cancelled';assert.throws(()=>validateStructuredDatasets(s2,e2,context),/cancelled/);
 });
+test('STEP 22 date-only reviews retain provenance and do not enable planner automation',()=>{
+ const audit=JSON.parse(readFileSync(new URL('../src/data/personalization-data-review.json',import.meta.url),'utf8'));
+ assert.equal(audit.previouslyReviewedReconfirmed,22);
+ assert.equal(audit.additionalDateReviews.length,20);
+ assert.equal(events.records.filter(e=>e.verificationStatus==='reviewed_against_source').length,42);
+ for(const checked of audit.additionalDateReviews){const event=events.records.find(e=>e.id===checked.eventId);assert.equal(event.startDate,checked.startDate);assert.equal(event.endDate,checked.endDate);assert.equal(event.readyForPlanner,false);assert.ok(event.sourceEvidence.length);}
+ assert.equal(audit.scholarshipReviews.length,3);
+ assert.ok(audit.scholarshipReviews.every(s=>s.completenessStatus==='partial'&&s.remaining.length));
+});
 test('closed/upcoming/date-only deadline are temporal states, never eligibility or selection',()=>{
  const now=new Date('2026-12-06T12:00:00+09:00');
  assert.equal(applicationWindowStatus(record('notice-944768'),now),'closed');assert.equal(applicationWindowStatus(record('notice-944799'),now),'upcoming');

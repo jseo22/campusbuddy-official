@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-06T00:21:43.225Z",
+  "sourceDatasetSha256": "b920428ae2debac199c3edf880cf9197de5a2117be99b395a8006be4d2653f2c",
+  "previouslyReviewedReconfirmed": 22,
+  "additionalDateReviews": [
+    {
+      "eventId": "event-5ae4f8e56f44bb38",
+      "startDate": "2026-08-25",
+      "endDate": "2026-08-25",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "25 (Tue) : 2026-2학기 신입생 수강신청",
+          "quoteSha256": "5b0eedeb8cd6ee667083addd133f05f73c3e1bce6e588ad3e2521512643fefe6",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-f82d2999b3f8d09f",
+      "startDate": "2026-08-27",
+      "endDate": "2026-08-27",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Thu) : 2026-2학기 2차 복학생 수강신청",
+          "quoteSha256": "4d347352cf77f840f4264b9c57710c931ad5e6f2cc5e3cc4a6e84f23b2d5e1e2",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-565b747bd8274ee5",
+      "startDate": "2026-09-03",
+      "endDate": "2026-09-07",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "03 (Thu) ~ 07 (Mon) : 수강신청 확인 및 변경",
+          "quoteSha256": "be6d7888a2bbb8307ddcd7edc8a64bf1825ba9be485c0ecd0aaa43af141bde2b",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-da6e25dcca16dba1",
+      "startDate": "2026-09-14",
+      "endDate": "2026-09-14",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "14 (Mon) : 미등록자 일반휴학 접수 마감",
+          "quoteSha256": "d805e4cceb546ff836eba09b5b32b83bbd0492039911638e8e01c06eceef1508",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-5cbd13332afb99b1",
+      "startDate": "2026-09-14",
+      "endDate": "2026-09-18",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "14 (Mon) ~ 18 (Fri) : 조기졸업 신청",
+          "quoteSha256": "09589e18234c40a5ee22b069841cded4786918e795c662ebb7cfdb979faa7a0d",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-155c02063a6d8c5e",
+      "startDate": "2026-10-13",
+      "endDate": "2026-10-15",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "13 (Tue) ~ 15 (Thu) : 수강철회",
+          "quoteSha256": "3d8d49ccbb97633f464d3f771b132b65dc5e89e93b60481fbb872db2a4fae17d",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-802530512a7ac09c",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-13",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "13 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
+          "quoteSha256": "e96d1ca9e576deb1bf464e47ed0bd6cc070ff480bdab95fb8c6f9679d20dae19",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-0b744bce9f164b90",
+      "startDate": "2026-11-16",
+      "endDate": "2026-11-16",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "16 (Mon) : 질병휴학 접수시작",
+          "quoteSha256": "41ec1d155ff8a9b5ad2f8246c663aa9a7e04b8b1128a3539fcb73596facfe9de",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-422be449ea76064e",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-26",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
+          "quoteSha256": "fe379f28ccc75b01dca8a922287ca3052535cce08efddc012d65d154fb15625a",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
+          "quoteSha256": "fe379f28ccc75b01dca8a922287ca3052535cce08efddc012d65d154fb15625a",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-79a2a67018a02393",
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-22",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Mon) : 학위수여식, 2027-1학기 복학 접수 마감",
+          "quoteSha256": "8ab0be1155e9e8afa575c53d403a09bb4e132ccae969bed687b54b8ecc611ddd",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Mon) : 학위수여식, 2027-1학기 복학 접수 마감",
+          "quoteSha256": "8ab0be1155e9e8afa575c53d403a09bb4e132ccae969bed687b54b8ecc611ddd",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-251b527995f819a2",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "23 (Tue) : 2027-1학기 신입생 수강신청",
+          "quoteSha256": "334a8b4f96171f930f028ab93f9cb0b7573db7c6e329d78531a6774fcb3b064c",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "23 (Tue) : 2027-1학기 신입생 수강신청",
+          "quoteSha256": "334a8b4f96171f930f028ab93f9cb0b7573db7c6e329d78531a6774fcb3b064c",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-8927fd52f49092f7",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "25 (Thu) : 2027-1학기 2차 복학생 수강신청",
+          "quoteSha256": "cab25867657911012417ba46a05c8fa2a13f73a633db42cb00b6df848afa100d",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "25 (Thu) : 2027-1학기 2차 복학생 수강신청",
+          "quoteSha256": "cab25867657911012417ba46a05c8fa2a13f73a633db42cb00b6df848afa100d",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-e676960ee506ce83",
+      "startDate": "2027-03-10",
+      "endDate": "2027-03-12",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "10 (Wed) ~ 12 (Fri) : 2027-1학기 추가등록",
+          "quoteSha256": "ca8f0378b96acdf3bbe75a531e48b9751c570bd6f5c81e4a0334ef47debb30d5",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-a5e50e32f6881e0d",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-15",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) : 미등록자 일반휴학 접수 마감",
+          "quoteSha256": "d24fc498a4959778b732514eb5a7b465d58c0cdb73ed1559730a95a393efc98e",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-a0d8fc71f2616c23",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-19",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 19 (Fri) : 조기졸업 신청",
+          "quoteSha256": "53e6396bff4f7609a2c5e8987e8233087c58db08c343d7cebcb7bf082b546402",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-7bb20293b4ec1617",
+      "startDate": "2027-04-13",
+      "endDate": "2027-04-15",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "13 (Tue) ~ 15 (Thu) : 수강철회",
+          "quoteSha256": "3d8d49ccbb97633f464d3f771b132b65dc5e89e93b60481fbb872db2a4fae17d",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-5f323c28461632e8",
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-14",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "14 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
+          "quoteSha256": "50c1c0f52a13b9be39243255af5182a032b20a6c2dabb78c5d2284807b9533b4",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-cf9197fda04ce7d5",
+      "startDate": "2027-05-17",
+      "endDate": "2027-05-17",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "17 (Mon) : 질병휴학 접수시작",
+          "quoteSha256": "5797e77a231eee8397b62947d62ad3a3dfba0c82dc3a2f83c6dd7dd2b97996fc",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-c8df4e046ebf97bb",
+      "startDate": "2027-06-01",
+      "endDate": "2027-06-01",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "01 (Tue) : 2027-1학기 질병휴학 접수 마감",
+          "quoteSha256": "e2d345ac2ff96e248c405feaf788069b4c78ab073cfad1ec1752c16b33fb75fc",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "eventId": "event-4a2b8901eec8c990",
+      "startDate": "2027-08-20",
+      "endDate": "2027-08-26",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "20 (Fri) ~ 26 (Thu) : 2027-2학기 등록",
+          "quoteSha256": "02d122999467651ee2142ae8f12b4f476efb4f1622b6c765d29d639a47d896b8",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    }
+  ],
+  "scholarshipReviews": [
+    {
+      "documentId": "notice-944731",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+      "bodyReconfirmed": true,
+      "attachmentsReconfirmed": [
+        {
+          "id": "attachment-1015737",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015737/download.do",
+          "sha256": "c765beb35cbf2e34045b05bd60d9395b1fa358cd53f7a110f820e231e626f86d",
+          "extractionStatus": "extracted"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "remaining": [
+        "자기소개서·포토에세이·활동 이력·동의서 등 4개 첨부 미확인",
+        "주관적 추천 및 계속지원 예외",
+        "신청 시작일·마감 시각 미명시"
+      ]
+    },
+    {
+      "documentId": "notice-944799",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+      "bodyReconfirmed": true,
+      "attachmentsReconfirmed": [
+        {
+          "id": "attachment-1015826",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+          "sha256": "321444deb68117fe6e2fa75ede40d9653b474bff0e09c8edda7918d9edfd2eab",
+          "extractionStatus": "extracted"
+        },
+        {
+          "id": "attachment-1015829",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015829/download.do",
+          "sha256": "95279b2e14254e42b2ce09d0eaead4e3a3f247537a43265fe3193409d48fd531",
+          "extractionStatus": "no_readable_text"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "remaining": [
+        "이미지 포스터 본문 및 추가 서식 2개 미확인",
+        "복학생 직전 재학학기·건축학과 정규학기 예외",
+        "시작·마감 시각 미명시"
+      ]
+    },
+    {
+      "documentId": "notice-944761",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+      "bodyReconfirmed": true,
+      "attachmentsReconfirmed": [
+        {
+          "id": "attachment-1015776",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015776/download.do",
+          "sha256": "6fd16b5ce24256c1622feef3e37a659562dc101e72ed049e1f1ca53c82f26385",
+          "extractionStatus": "extracted"
+        },
+        {
+          "id": "attachment-1015777",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+          "sha256": "ab69a4f0e345aa598b4f774263a7e3104515330b906a60eee28a720f2bfcd909",
+          "extractionStatus": "extracted"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "remaining": [
+        "HWP 평점 표 열 배치 시각 대조 미완료",
+        "총장 추천·학업 곤란 등 정성 판단",
+        "우편 접수 마감 시각 미명시"
+      ]
+    }
+  ],
+  "reviewedEventCount": 42,
+  "fullyReviewedScholarships": 0,
+  "notes": [
+    "원본 27개 문서·67개 문단·47개 첨부 메타데이터 보존",
+    "미확인 자료를 검토 완료로 승격하지 않음"
+  ]
+}
