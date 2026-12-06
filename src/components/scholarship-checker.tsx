@@ -4,6 +4,8 @@ import {scholarshipData,type Scholarship} from '@/lib/administrative-data';
 import {PROFILE_KEY,loadProfile,type Profile} from '@/lib/profile';
 import {evaluateScholarship,fieldLabel,verdictLabels,type ConditionResult} from '@/lib/scholarship-eligibility';
 import './scholarship-checker.css';
+import {AddOfficialButton} from './official-events';
+import {scholarshipSource} from '@/lib/official-calendar';
 
 const types:Record<Scholarship['recordType'],string>={recruitment:'개별 모집 공고',mentorship_recruitment:'멘토 모집 공고',general_guidance:'일반 제도 안내',policy_update:'정책 변경 안내',payment_request:'기존 수혜자 지급 요청'};
 const periodLabels={upcoming:'신청 예정',open:'신청 기간 중',closed:'신청 마감',unknown:'확인 필요'};
@@ -27,7 +29,7 @@ export function ScholarshipChecker() {
   return()=>{window.removeEventListener('storage',storage);window.removeEventListener('focus',refresh);window.removeEventListener('campusbuddy:profile-change',refresh);document.removeEventListener('visibilitychange',refresh);window.clearInterval(timer);};
  },[]);
  const results=useMemo(()=>now?scholarshipData.records.map(record=>({record,result:evaluateScholarship(record,profile,now)})):[],[now,profile]);
- return <div className="scholarship-shell"><header><a href="/">← CampusBuddy</a><a href="/profile">프로필 수정</a></header><main><h1>장학금 조건 확인</h1><p>확보한 공식 자료와 내가 입력한 정보를 이 브라우저에서 비교해요. AI를 켜거나 모델을 다운로드할 필요가 없습니다.</p>
+ return <div className="scholarship-shell"><main><h1>장학금 조건 확인</h1><p>확보한 공식 자료와 내가 입력한 정보를 이 브라우저에서 비교해요. AI를 켜거나 모델을 다운로드할 필요가 없습니다.</p>
  <aside><strong>현재 전체 조건 검토 완료 공고는 {scholarshipData.records.filter(r=>r.verificationStatus==='reviewed_against_source'&&r.completenessStatus==='complete').length}개입니다.</strong><p>확인된 일부 조건의 비교 결과이며 전체 신청 자격·실제 신청 가능 여부·최종 선발을 보장하지 않습니다. 예외와 미확인 서류는 공식 원문 또는 담당 부서에서 확인하세요.</p></aside>
  <p role="status" aria-live="polite">{status==='loading'?'프로필을 확인하고 있어요.':profile?'저장된 프로필 연결됨 · 개인 입력값과 결과는 브라우저에서만 처리합니다.':status==='empty'?'저장된 프로필이 없습니다. 프로필 삭제 후 개인별 비교 결과는 초기화됩니다.':'저장된 프로필을 안전하게 읽을 수 없습니다. 개인별 결과를 초기화했습니다.'} <a href="/profile">프로필 입력·수정 →</a></p>
  {profile&&<label className="scholarship-filter">확인된 조건 비교 결과 <select value={filter} onChange={e=>setFilter(e.target.value)}><option value="all">전체 보기</option><option value="satisfied">확인된 비교 기준 충족</option><option value="unsatisfied">일부 비교 조건 미충족</option><option value="unknown">조건 추가 확인 필요</option></select></label>}
@@ -39,6 +41,8 @@ export function ScholarshipChecker() {
   <p className="scholarship-comparison" data-status={result.comparison}>{profile?comparisonLabels[result.comparison]:'프로필 입력 후 개별 조건 비교'}</p>
   <p>신청 기간: <strong>{periodLabels[result.period.status]}</strong> (Asia/Seoul)<br/>{display(r.applicationStart?.date)} {r.applicationStart?.time??''} → {display(r.applicationDeadline?.date)} {r.applicationDeadline?.time??''}</p><p>{result.period.reason}</p>
   <a href={r.sourceEvidence[0]?.sourceUrl??result.conditions?.evidence[0]?.sourceUrl} target="_blank" rel="noreferrer">공식 공고·안내 원문 ↗</a>
+  <AddOfficialButton source={scholarshipSource(r)}/>
+  <p>일정 등록은 신청 자격 충족·장학금 신청 완료·최종 선발과 별개입니다.</p>
   {r.missingInformation.length>0&&<p>아직 확인할 사항: {r.missingInformation.join(' / ')}</p>}
   {profile&&result.conditions&&<details><summary>개별 조건과 판단 이유 보기</summary><ul><ConditionView result={result.conditions}/></ul></details>}
   {profile&&!result.conditions&&<p>비교할 신청 조건이 충분히 구조화되지 않았습니다. 원문 확인이 필요합니다.</p>}

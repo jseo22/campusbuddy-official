@@ -3,21 +3,23 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { findTopic, topics, type Topic } from "@/lib/topics";
 
-import { PlannerCalendar, validDate, type Task } from "@/components/planner-calendar";
+import { PlannerCalendar } from "@/components/planner-calendar";
+import {useLocalPlanner} from '@/components/use-local-planner';
+import {HomeServices} from '@/components/home-services';
+import {useProfileInterests} from '@/components/use-profile-interests';
+import {categoryKey} from '@/lib/calendar-utils';
 import { BrowserAssistant } from "@/components/browser-assistant";
 import { SearchAnswerView } from "@/components/search-answer";
 import type { SearchAnswer } from "@/lib/ai-contract";
 type Answer = { question: string; topic?: Topic };
-const storageKey = "campusbuddy.official.tasks.v1";
 
-export function BuddyWorkspace() {
+export function BuddyWorkspace({initialTab='assistant'}:{initialTab?:'assistant'|'planner'}) {
   const [question, setQuestion] = useState("");
   const [answer, setAnswer] = useState<Answer | null>(null);
-  const [tasks, setTasks] = useState<Task[]>([]);
-  const [ready, setReady] = useState(false);
+  const {tasks,ready,writable,error:storageError,addPersonal,changeTasks}=useLocalPlanner();
+  const {interests}=useProfileInterests();
   const [notice, setNotice] = useState("");
-  const [tab, setTab] = useState<"assistant" | "planner">("assistant");
-  const [storageError, setStorageError] = useState(false);
+  const [tab, setTab] = useState<"assistant" | "planner">(initialTab);
   const [campus, setCampus] = useState("아직 선택하지 않음");
   const [loading, setLoading] = useState(false);
   const [searchResult, setSearchResult] = useState<SearchAnswer | null>(null);
@@ -29,24 +31,6 @@ export function BuddyWorkspace() {
   useEffect(() => {
     return () => requestRef.current?.abort();
   }, []);
-
-  useEffect(() => {
-    try {
-      const saved: unknown = JSON.parse(localStorage.getItem(storageKey) || "[]");
-      if (Array.isArray(saved)) setTasks(saved.filter((t): t is Task => !!t && typeof t === "object" && typeof t.id === "string" && typeof t.title === "string" && typeof t.done === "boolean" && typeof t.topic === "string").map(t => {
-        const startDate = validDate(t.startDate) ? t.startDate : undefined;
-        const endDate = validDate(t.endDate) ? t.endDate : undefined;
-        return { ...t, startDate, endDate: startDate && endDate && startDate > endDate ? undefined : endDate };
-      }));
-    } catch { setStorageError(true); }
-    setReady(true);
-  }, []);
-
-  useEffect(() => {
-    if (!ready) return;
-    try { localStorage.setItem(storageKey, JSON.stringify(tasks)); }
-    catch { setStorageError(true); }
-  }, [tasks, ready]);
 
   async function ask(text: string) {
     const clean = text.trim();
@@ -72,24 +56,14 @@ export function BuddyWorkspace() {
   function submit(event: FormEvent) { event.preventDefault(); ask(question); }
 
   function saveTopic(topic: Topic) {
-    setTasks(current => [...current, ...topic.tasks.map((title, i) => ({ id: `${topic.id}-${i}`, title, done: false, topic: topic.title })).filter(item => !current.some(t => t.id === item.id))]);
-    setNotice("준비 목록을 내 플래너에 추가했어요. 위쪽 ‘내 플래너’에서 확인하세요.");
+    const result=addPersonal(topic.tasks.map((title,i)=>({id:`${topic.id}-${i}`,title,done:false,topic:topic.title})));
+    if(result)setNotice("준비 목록을 내 플래너에 추가했어요. 위쪽 ‘내 플래너’에서 확인하세요.");
   }
 
   const completed = tasks.filter(t => t.done).length;
+  const orderedTopics=[...topics].sort((a,b)=>Number(interests.some(i=>categoryKey(i)===categoryKey(b.id === "graduation" ? "졸업" : b.title))) - Number(interests.some(i=>categoryKey(i)===categoryKey(a.id === "graduation" ? "졸업" : a.title))));
   return (
     <div className="app-shell">
-      <header className="header">
-        <a className="brand" href="/" aria-label="CampusBuddy 홈"><span className="brand-icon">b<span>✦</span></span>CampusBuddy<span className="beta">개발 중</span></a>
-        <nav aria-label="주 메뉴">
-          <a href="/profile">내 프로필</a>
-          <a href="/scholarships">장학 조건</a>
-          <button className={tab === "assistant" ? "nav-active" : ""} onClick={() => setTab("assistant")}>버디에게 질문</button>
-          <button className={tab === "planner" ? "nav-active" : ""} onClick={() => setTab("planner")}>내 플래너{tasks.length > 0 && <span className="nav-count">{tasks.length - completed}</span>}</button>
-        </nav>
-        <span className="campus"><span />연세대학교 학생을 위한 공간</span>
-      </header>
-
       <main id="main">
         {tab === "assistant" ? <>
           <section className="hero">
@@ -111,15 +85,15 @@ export function BuddyWorkspace() {
             {searchResult && <SearchAnswerView result={searchResult} />}
             <BrowserAssistant question={answer.question} result={searchResult} />
             {!loading && <><div className="answer-label">별도로 사용할 수 있는 일반 준비 목록 · AI 검색 결과와 다를 수 있어요</div>
-            {answer.topic ? <><p>먼저 아래 내용을 확인해 보세요. 실제 신청 자격·서류·마감일은 해당 학기의 공식 안내에서 확인해야 해요.</p><ol className="steps">{answer.topic.tasks.map(task => <li key={task}>{task}</li>)}</ol><p className="source-note">이 목록은 준비를 돕기 위한 안내이며, 연세대학교 공식 규정이나 자격 판정 결과가 아닙니다. 확인하지 않은 날짜는 일정으로 만들지 않아요.</p><div className="answer-actions"><button className="primary" disabled={!ready} onClick={() => saveTopic(answer.topic!)}>내 플래너에 준비 목록 추가 +</button><a href="https://www.yonsei.ac.kr/" target="_blank" rel="noreferrer">연세대학교 홈페이지 ↗</a></div></> : <><p>이 질문에 맞는 일반 준비 목록은 아직 없어요. 위의 검색 결과를 참고하거나 아래의 7개 행정 주제 중 하나를 선택해 주세요.</p><button className="text-button" onClick={() => { inputRef.current?.focus(); }}>다른 질문 입력하기 →</button></>}
+            {answer.topic ? <><p>먼저 아래 내용을 확인해 보세요. 실제 신청 자격·서류·마감일은 해당 학기의 공식 안내에서 확인해야 해요.</p><ol className="steps">{answer.topic.tasks.map(task => <li key={task}>{task}</li>)}</ol><p className="source-note">이 목록은 준비를 돕기 위한 안내이며, 연세대학교 공식 규정이나 자격 판정 결과가 아닙니다. 확인하지 않은 날짜는 일정으로 만들지 않아요.</p><div className="answer-actions"><button className="primary" disabled={!ready || !writable} onClick={() => saveTopic(answer.topic!)}>내 플래너에 준비 목록 추가 +</button><a href="https://www.yonsei.ac.kr/" target="_blank" rel="noreferrer">연세대학교 홈페이지 ↗</a></div></> : <><p>이 질문에 맞는 일반 준비 목록은 아직 없어요. 위의 검색 결과를 참고하거나 아래의 7개 행정 주제 중 하나를 선택해 주세요.</p><button className="text-button" onClick={() => { inputRef.current?.focus(); }}>다른 질문 입력하기 →</button></>}
             </>}<p className="success" role="status">{notice}</p>
           </section>}
 
-          <section className="topics-section" aria-labelledby="topics-heading"><div className="section-heading"><div><p className="section-kicker">START WITH WHAT MATTERS</p><h2 id="topics-heading">무엇부터 시작할까요?</h2></div><span>궁금한 주제를 눌러 바로 시작해요</span></div><div className="topic-grid">{topics.map((topic, i) => <button className="topic-card" key={topic.id} onClick={() => ask(topic.question)}><span className={`topic-icon icon-${i}`}>{topic.icon}</span><h3>{topic.title}</h3><p>{topic.description}</p><span className="card-link">공식 자료 검색하기 <span>↗</span></span></button>)}</div></section>
+          <HomeServices/><section className="topics-section" aria-labelledby="topics-heading"><div className="section-heading"><div><p className="section-kicker">START WITH WHAT MATTERS</p><h2 id="topics-heading">무엇부터 시작할까요?</h2></div><span>궁금한 주제를 눌러 바로 시작해요</span></div><div className="topic-grid">{orderedTopics.map((topic, i) => <button className="topic-card" key={topic.id} onClick={() => ask(topic.question)}><span className={`topic-icon icon-${i}`}>{topic.icon}</span><h3>{topic.title}</h3><p>{topic.description}</p><span className="card-link">공식 자료 검색하기 <span>↗</span></span></button>)}</div></section>
           <section className="journey"><div className="journey-mark">✳</div><div><h2>질문에서 끝나지 않도록.</h2><p>확인한 정보는 해야 할 일로, 준비한 일은 완료로.<br />버디가 여러분의 다음 행동을 함께 정리해요.</p></div><div className="journey-steps"><span>01 질문하기</span><i>→</i><span>02 정보 확인</span><i>→</i><span>03 준비하기</span></div></section>
-        </> : <section className="planner-section planner-with-calendar"><p className="section-kicker">MY NEXT STEPS</p><h1>해야 할 일과 준비 기간,<br /><span>한눈에 가볍게.</span></h1><p className="intro">할 일마다 시작일과 마감일을 정하고, 캘린더에서 준비 기간을 확인하세요.</p><div className="planner-summary"><strong>{completed} / {tasks.length}</strong><span>준비 완료</span><progress value={completed} max={tasks.length || 1} /></div>{!ready ? <p role="status">저장한 목록을 불러오는 중이에요.</p> : <><PlannerCalendar tasks={tasks} onChange={setTasks} />{!tasks.length && <div className="calendar-empty-action"><button className="primary" onClick={() => { setTab("assistant"); requestAnimationFrame(() => inputRef.current?.focus()); }}>첫 준비 목록 만들기 →</button></div>}</>}<p className="source-note">내가 설정한 일정은 이 브라우저에 저장돼요. 다른 기기와 자동으로 동기화되지는 않아요.</p></section>}
+        </> : <section className="planner-section planner-with-calendar"><p className="section-kicker">MY NEXT STEPS</p><h1>해야 할 일과 준비 기간,<br /><span>한눈에 가볍게.</span></h1><p className="intro">할 일마다 시작일과 마감일을 정하고, 캘린더에서 준비 기간을 확인하세요.</p><div className="planner-summary"><strong>{completed} / {tasks.length}</strong><span>준비 완료</span><progress value={completed} max={tasks.length || 1} /></div>{!ready ? <p role="status">저장한 목록을 불러오는 중이에요.</p> : <><PlannerCalendar tasks={tasks} onChange={changeTasks} />{!tasks.length && <div className="calendar-empty-action"><a className="primary" href="/">첫 준비 목록 만들기 →</a></div>}</>}<p className="source-note">내가 설정한 일정은 이 브라우저에 저장돼요. 다른 기기와 자동으로 동기화되지는 않아요.</p></section>}
 
-        {storageError && <p className="storage-warning" role="alert">브라우저 저장소를 사용할 수 없어 새로고침 후 목록이 유지되지 않을 수 있어요.</p>}
+        {storageError && <p className="storage-warning" role="alert">{storageError}</p>}
       </main>
       <footer><a className="footer-brand" href="/">CampusBuddy</a><p>연세대 학생의 학교생활을 조금 더 가볍게.</p><span>연세대학교 공식 서비스가 아닙니다.<br />공식 자료 검색 · 개인 캘린더 · 선택형 브라우저 AI</span></footer>
     </div>
