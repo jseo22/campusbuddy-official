@@ -1,5 +1,7 @@
 # STEP 24-B 사용자 중심 UI/UX 리디자인
 
+> 최신 추가 수정: [Fake Door 브랜드 복원 및 사용자 정보 정리](brand-restoration.md). 아래는 앞선 녹색 리디자인 당시 기록이며, 현재 브랜드는 보라색·곰 로고·캠퍼스 버디로 복원되었습니다.
+
 작성일: 2026-12-06 (한국 시간)
 작업 브랜치: `feat/ui-ux-redesign`
 기준 커밋: `123e2d8` (`feat: integrate official schedules with the personal planner`)
