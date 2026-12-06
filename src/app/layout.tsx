@@ -3,9 +3,10 @@ import "./globals.css";
 import {ServiceNav} from '@/components/service-nav';
 import './service-integration.css';
 import './redesign.css';
+import './brand.css';
 
 export const metadata: Metadata = {
-  title: "CampusBuddy | 연세대 생활의 다음 한 걸음",
+  title: "캠퍼스 버디 | 학교생활의 작은 비서",
   description: "연세대학교 학생을 위한 학사 정보 검색과 준비 플래너. 질문에서 다음 할 일까지 한곳에서.",
 };
 

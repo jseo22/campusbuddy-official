@@ -73,8 +73,8 @@ export function BuddyWorkspace({initialTab='assistant'}:{initialTab?:'assistant'
       <main id="main">
         {tab === "assistant" ? <>
           <section className="hero">
-            <p className="eyebrow">연세대생의 학교생활을 가볍게</p>
-            <h1>궁금한 학교 일,<br /><span>버디에게 물어보세요.</span></h1>
+            <p className="eyebrow">✨ 대학생활, 조금 더 가볍게</p>
+            <h1>복잡한 학교 공지,<br /><span>버디에게 물어봐!</span></h1>
             <p className="intro">학교 공식 자료를 찾고, 필요한 일정을 챙겨요.</p>
             <form className="question-box" onSubmit={submit}>
               <label className="sr-only" htmlFor="question">궁금한 학교 행정 질문</label>
@@ -99,7 +99,7 @@ export function BuddyWorkspace({initialTab='assistant'}:{initialTab?:'assistant'
 
         {storageError && <p className="storage-warning" role="alert">{storageError}</p>}
       </main>
-      <footer><a className="footer-brand" href="/">CampusBuddy</a><p>연세대 학생의 학교생활을 조금 더 가볍게.</p><span>연세대학교 공식 서비스는 아닙니다.</span></footer>
+      <footer><a className="footer-brand" href="/">🧸 캠퍼스 버디</a><p>연세대 학생의 학교생활을 조금 더 가볍게.</p><span>연세대학교 공식 서비스는 아닙니다.</span></footer>
     </div>
   );
 }
