@@ -1,3 +1,4 @@
+import {trackPlanner,storedBasicProfile} from './engagement';
 import {preparationPlan,preparationPreview,validateSelection,planWindow,type PreparationMeta,type PreparationSelection} from './smart-planner';
 import {validDate} from './calendar-utils';
 import {resolveSource,sourceSnapshot,officialUrl,type SourceRef,type OfficialPlanSource} from './official-calendar';
@@ -28,7 +29,7 @@ export function mutateTasks(storage:TaskStorage,change:(tasks:Task[])=>Task[]) {
  const saved=readTasks(storage);if(!['ok','empty'].includes(saved.status))throw Error('저장된 플래너를 안전하게 읽을 수 없어 원본을 보존했습니다.');
  const next=change(saved.tasks);if(!next.every(validTask)||new Set(next.map(t=>t.id)).size!==next.length)throw Error('일정 형식을 확인해 주세요.');
  for(const t of next){const m=t.preparation;if(!m||!t.endDate||m.type==='official-window')continue;const limit=m.officialDeadline??m.groupDeadline;if(m.type==='submission'&&m.officialStart&&t.endDate<m.officialStart.date)throw Error('제출일은 공식 시작일 이후로 정해 주세요.');if(limit&&t.endDate>limit.date&&m.type!=='custom')throw Error('준비일은 공식 마감일 이전으로 정해 주세요.');for(const before of next.filter(p=>p.preparation?.groupId===m.groupId&&m.dependsOn.includes(p.preparation.itemId))){if(before.endDate&&before.endDate>t.endDate)throw Error('선행 준비를 신청·제출보다 먼저 배치해 주세요.');}}
- storage.setItem(TASKS_KEY,JSON.stringify(next));return next;
+ storage.setItem(TASKS_KEY,JSON.stringify(next));trackPlanner(storage,saved.tasks,next,storedBasicProfile(storage));return next;
 }
 export function addPersonalTasks(storage:TaskStorage,items:Task[]){return mutateTasks(storage,current=>[...current,...items.filter(item=>!current.some(t=>t.id===item.id))]);}
 export function hasOfficialTask(tasks:Task[],ref:SourceRef){return tasks.some(t=>t.official&&t.officialKind===ref.officialKind&&t.officialEventId===ref.officialEventId);}

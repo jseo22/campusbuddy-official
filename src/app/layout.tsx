@@ -6,6 +6,8 @@ import './redesign.css';
 import './brand.css';
 import './smart-planner.css';
 import './experience.css';
+import './engagement.css';
+import {GrowthToast} from '@/components/buddy-growth';
 
 export const metadata: Metadata = {
   title: "캠퍼스 버디 | 학교생활의 작은 비서",
@@ -13,5 +15,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="ko"><body><ServiceNav/>{children}</body></html>;
+  return <html lang="ko"><body><ServiceNav/>{children}<GrowthToast/></body></html>;
 }

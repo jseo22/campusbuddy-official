@@ -155,3 +155,4 @@ vite.config.ts.timestamp-*
 # Local feedback responses (never commit)
 .local-data/
 .test-experience/
+.test-engagement/

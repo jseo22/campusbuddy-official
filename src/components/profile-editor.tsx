@@ -2,6 +2,8 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { deleteProfile, emptyProfile, interestOptions, loadProfile, parseProfile, profileFields, saveProfile, type Profile } from '@/lib/profile';
 import './profile-editor.css';
+import {trackProfile} from '@/lib/engagement';
+import {readTasks} from '@/lib/planner-store';
 import {studentFieldLabel} from '@/lib/student-presentation';
 export function ProfileEditor() {
  const [profile,setProfile]=useState<Profile>(emptyProfile),[ready,setReady]=useState(false),[blocked,setBlocked]=useState(false),[notice,setNotice]=useState(''),[errors,setErrors]=useState<Record<string,string>>({}),[revision,setRevision]=useState(0),[confirmDelete,setConfirmDelete]=useState(false);
@@ -9,10 +11,10 @@ export function ProfileEditor() {
  function submit(e:FormEvent<HTMLFormElement>) {
   e.preventDefault();const form=new FormData(e.currentTarget);const parsed=parseProfile(Object.fromEntries(form),form.getAll('interests'));setErrors(parsed.errors);
   if(Object.keys(parsed.errors).length){setNotice('표시된 입력값을 확인해 주세요.');return;}
-  try {saveProfile(localStorage,parsed.profile);window.dispatchEvent(new Event('campusbuddy:profile-change'));setProfile(parsed.profile);setNotice('프로필을 이 브라우저에 저장했어요.');}catch(e){setNotice(e instanceof Error?e.message:'저장하지 못했어요.');}
+  try {const before=loadProfile(localStorage).profile;saveProfile(localStorage,parsed.profile);trackProfile(localStorage,readTasks(localStorage).tasks,before,parsed.profile);window.dispatchEvent(new Event('campusbuddy:profile-change'));setProfile(parsed.profile);setNotice('프로필을 이 브라우저에 저장했어요.');}catch(e){setNotice(e instanceof Error?e.message:'저장하지 못했어요.');}
  }
  function remove(){try{deleteProfile(localStorage);window.dispatchEvent(new Event('campusbuddy:profile-change'));setProfile(emptyProfile());setRevision(n=>n+1);setBlocked(false);setErrors({});setConfirmDelete(false);setNotice('저장된 프로필을 삭제했어요. 플래너 일정은 유지됩니다.');}catch{setNotice('삭제하지 못했어요. 브라우저 저장소 설정을 확인해 주세요.');}}
- return <div className="profile-shell"><main><h1>내 프로필</h1><p>필요한 정보만 입력해 주세요.</p><aside>입력한 정보는 이 기기에만 저장돼요. 검색 서버나 외부 AI로 보내지 않으며, 언제든 삭제할 수 있어요.</aside><p role="status" aria-live="polite">{notice}</p>{ready&&<form key={revision} onSubmit={submit} noValidate>
+ return <div className="profile-shell"><main><h1>내 프로필</h1><a href="/buddy" className="text-button">나의 버디·성장 기록 →</a><p>필요한 정보만 입력해 주세요.</p><aside>입력한 정보는 이 기기에만 저장돼요. 검색 서버나 외부 AI로 보내지 않으며, 언제든 삭제할 수 있어요.</aside><p role="status" aria-live="polite">{notice}</p>{ready&&<form key={revision} onSubmit={submit} noValidate>
  {(['basic','academic','additional'] as const).map((group,index)=>{
   const content=<div className="profile-grid">{profileFields.filter(f=>group==='basic'?['campus','major','yearLevel','enrollmentStatus'].includes(f.key):group==='academic'?f.group==='academic'||(f.group==='basic'&&!['campus','major','yearLevel','enrollmentStatus'].includes(f.key)):f.group===group).map(f=><label key={f.key}>{studentFieldLabel(f.key)}{f.options?<select name={f.key} aria-label={studentFieldLabel(f.key)} defaultValue={profile.values[f.key]===true?'예':profile.values[f.key]===false?'아니요':String(profile.values[f.key]??'')} aria-invalid={!!errors[f.key]} aria-describedby={errors[f.key]?f.key+'-error':undefined}><option value="">선택하지 않음</option>{f.options.map(v=><option key={v}>{v}</option>)}</select>:<input name={f.key} aria-label={studentFieldLabel(f.key)} type={f.min!==undefined?'number':f.format==='month'?'month':f.format==='date'?'date':'text'} step={f.integer?'1':'any'} defaultValue={String(profile.values[f.key]??'')} list={f.format==='semester'?'semester-options':undefined} placeholder={f.format==='semester'?'학기 선택 또는 입력':''} maxLength={60} aria-invalid={!!errors[f.key]} aria-describedby={errors[f.key]?f.key+'-error':undefined}/ >}{errors[f.key]&&<span id={f.key+'-error'} role="alert">{errors[f.key]}</span>}</label>)}</div>;
   return index===0?<section key={group}><h2>기본 정보</h2>{content}</section>:<details key={group}><summary>{index===1?'학업 정보 (선택)':'추가 확인 정보 (선택·민감 정보 포함)'}</summary><p>{index===1?'직전 학기와 누적 평점을 구분하고 각 만점 및 대상 학기를 입력해 주세요. 평점 만점과 기준 학기도 함께 선택해 주세요.':'특정 공고에 필요한 정보만 선택적으로 입력하세요. 지원구간은 해당 학기의 안내와 같은 기준으로 입력해 주세요.'}</p>{content}</details>;
