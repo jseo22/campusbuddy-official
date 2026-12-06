@@ -1,0 +1,950 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:campusbuddy:administrative-data:1",
+  "oneOf": [
+    {
+      "$ref": "#/definitions/scholarshipDataset"
+    },
+    {
+      "$ref": "#/definitions/eventDataset"
+    }
+  ],
+  "definitions": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "documentId",
+        "sourceUrl",
+        "sourceType",
+        "sectionIndex",
+        "partId",
+        "pageNumber",
+        "quote",
+        "quoteSha256",
+        "verificationStatus"
+      ],
+      "properties": {
+        "documentId": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://www\\.yonsei\\.ac\\.kr/"
+        },
+        "sourceType": {
+          "enum": [
+            "document",
+            "attachment",
+            "title"
+          ]
+        },
+        "sectionIndex": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "partId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pageNumber": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 2
+        },
+        "quoteSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "verificationStatus": {
+          "enum": [
+            "extracted_unreviewed",
+            "partially_reviewed",
+            "reviewed_against_source",
+            "needs_review"
+          ]
+        }
+      }
+    },
+    "period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "semester",
+        "asOf"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "semester",
+            "cumulative_through",
+            "previous_semester",
+            "previous_enrolled_semester",
+            "as_of",
+            "future_semester",
+            "unspecified"
+          ]
+        },
+        "semester": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "asOf": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "datePoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "date",
+        "time",
+        "timeZone",
+        "precision",
+        "verificationStatus",
+        "sourceEvidence"
+      ],
+      "properties": {
+        "date": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "timeZone": {
+          "const": "Asia/Seoul"
+        },
+        "precision": {
+          "enum": [
+            "date",
+            "minute"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "extracted_unreviewed",
+            "partially_reviewed",
+            "reviewed_against_source",
+            "needs_review"
+          ]
+        },
+        "sourceEvidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/evidence"
+          }
+        }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "profileField",
+        "operator",
+        "value",
+        "unit",
+        "period",
+        "gpaScale",
+        "scheme",
+        "required",
+        "phase",
+        "machineComparable",
+        "sourceEvidence",
+        "verificationStatus",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "condition",
+            "manual"
+          ]
+        },
+        "profileField": {
+          "enum": [
+            "campus",
+            "degreeLevel",
+            "enrollmentStatus",
+            "yearLevel",
+            "college",
+            "major",
+            "semesterGpa",
+            "cumulativeGpa",
+            "semesterPercentile",
+            "semesterCredits",
+            "cumulativeCredits",
+            "plannedSemesterCredits",
+            "financialAidBracket",
+            "financialAidBracketCategory",
+            "economicSupportCategory",
+            "nationalWorkApplied",
+            "workCampusAvailability",
+            "receivedWorkInvitation",
+            "expectedGraduationMonth",
+            "ageOnReferenceDate",
+            "specialProgramTargetConfirmed",
+            null
+          ]
+        },
+        "operator": {
+          "enum": [
+            "eq",
+            "neq",
+            "gte",
+            "lte",
+            "lt",
+            "in",
+            "not_in",
+            "between",
+            "contains_any",
+            "manual_review"
+          ]
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            }
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "period": {
+          "$ref": "#/definitions/period"
+        },
+        "gpaScale": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 5
+        },
+        "scheme": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "phase": {
+          "enum": [
+            "application",
+            "continuation"
+          ]
+        },
+        "machineComparable": {
+          "type": "boolean"
+        },
+        "sourceEvidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/evidence"
+          }
+        },
+        "verificationStatus": {
+          "enum": [
+            "extracted_unreviewed",
+            "partially_reviewed",
+            "reviewed_against_source",
+            "needs_review"
+          ]
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "manual"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "profileField": {
+                "const": null
+              },
+              "operator": {
+                "const": "manual_review"
+              },
+              "machineComparable": {
+                "const": false
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "machineComparable": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "verificationStatus": {
+                "const": "reviewed_against_source"
+              },
+              "kind": {
+                "const": "condition"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "tree": {
+      "oneOf": [
+        {
+          "$ref": "#/definitions/condition"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "kind",
+            "operator",
+            "children",
+            "sourceEvidence",
+            "verificationStatus"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "kind": {
+              "const": "group"
+            },
+            "operator": {
+              "enum": [
+                "AND",
+                "OR"
+              ]
+            },
+            "children": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/definitions/tree"
+              }
+            },
+            "sourceEvidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/definitions/evidence"
+              }
+            },
+            "verificationStatus": {
+              "enum": [
+                "extracted_unreviewed",
+                "partially_reviewed",
+                "reviewed_against_source",
+                "needs_review"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "kind",
+            "when",
+            "override",
+            "machineComparable",
+            "sourceEvidence",
+            "verificationStatus",
+            "notes"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "kind": {
+              "const": "exception"
+            },
+            "when": {
+              "$ref": "#/definitions/tree"
+            },
+            "override": {
+              "anyOf": [
+                {
+                  "$ref": "#/definitions/tree"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "machineComparable": {
+              "const": false
+            },
+            "sourceEvidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/definitions/evidence"
+              }
+            },
+            "verificationStatus": {
+              "enum": [
+                "extracted_unreviewed",
+                "partially_reviewed",
+                "reviewed_against_source",
+                "needs_review"
+              ]
+            },
+            "notes": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "requiredDocument": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "required",
+        "conditionNote",
+        "sourceEvidence",
+        "verificationStatus"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "required": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "conditionNote": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceEvidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/evidence"
+          }
+        },
+        "verificationStatus": {
+          "enum": [
+            "extracted_unreviewed",
+            "partially_reviewed",
+            "reviewed_against_source",
+            "needs_review"
+          ]
+        }
+      }
+    },
+    "scholarship": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "documentId",
+        "scholarshipName",
+        "recordType",
+        "campus",
+        "degreeLevel",
+        "applicableSemester",
+        "applicationStart",
+        "applicationDeadline",
+        "applicationMethod",
+        "eligibilityConditions",
+        "continuationConditions",
+        "requiredDocuments",
+        "sourceEvidence",
+        "verificationStatus",
+        "completenessStatus",
+        "missingInformation",
+        "attachmentIds",
+        "notes",
+        "decisionPolicy"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "documentId": {
+          "type": "string"
+        },
+        "scholarshipName": {
+          "type": "string"
+        },
+        "recordType": {
+          "enum": [
+            "general_guidance",
+            "policy_update",
+            "recruitment",
+            "payment_request",
+            "mentorship_recruitment"
+          ]
+        },
+        "campus": {
+          "type": "string"
+        },
+        "degreeLevel": {
+          "const": "학부"
+        },
+        "applicableSemester": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "applicationStart": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/datePoint"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "applicationDeadline": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/datePoint"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "applicationMethod": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "sourceEvidence",
+                "verificationStatus"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "sourceEvidence": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/definitions/evidence"
+                  }
+                },
+                "verificationStatus": {
+                  "enum": [
+                    "extracted_unreviewed",
+                    "partially_reviewed",
+                    "reviewed_against_source",
+                    "needs_review"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "eligibilityConditions": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/tree"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "continuationConditions": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/tree"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requiredDocuments": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/requiredDocument"
+          }
+        },
+        "sourceEvidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/evidence"
+          }
+        },
+        "verificationStatus": {
+          "enum": [
+            "extracted_unreviewed",
+            "partially_reviewed",
+            "reviewed_against_source",
+            "needs_review"
+          ]
+        },
+        "completenessStatus": {
+          "enum": [
+            "partial",
+            "complete",
+            "not_applicable",
+            "unknown"
+          ]
+        },
+        "missingInformation": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "attachmentIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "decisionPolicy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "allowPositiveDecision",
+            "missingFieldResult",
+            "requiresAllMandatoryConditions",
+            "requiresConfirmedWindow",
+            "selectionNotGuaranteed"
+          ],
+          "properties": {
+            "allowPositiveDecision": {
+              "const": false
+            },
+            "missingFieldResult": {
+              "const": "unknown"
+            },
+            "requiresAllMandatoryConditions": {
+              "const": true
+            },
+            "requiresConfirmedWindow": {
+              "const": true
+            },
+            "selectionNotGuaranteed": {
+              "const": true
+            }
+          }
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "documentId",
+        "title",
+        "category",
+        "campus",
+        "degreeLevel",
+        "applicableSemester",
+        "startDate",
+        "endDate",
+        "startTime",
+        "endTime",
+        "timeZone",
+        "targetStudents",
+        "sourceEvidence",
+        "verificationStatus",
+        "status",
+        "supersedes",
+        "readyForPlanner",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "documentId": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "campus": {
+          "type": "string"
+        },
+        "degreeLevel": {
+          "const": "학부"
+        },
+        "applicableSemester": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "startDate": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"
+        },
+        "endDate": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}-[0-9]{2}-[0-9]{2}$"
+        },
+        "startTime": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "endTime": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+        },
+        "timeZone": {
+          "const": "Asia/Seoul"
+        },
+        "targetStudents": {
+          "type": "string"
+        },
+        "sourceEvidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/evidence"
+          }
+        },
+        "verificationStatus": {
+          "enum": [
+            "extracted_unreviewed",
+            "partially_reviewed",
+            "reviewed_against_source",
+            "needs_review"
+          ]
+        },
+        "status": {
+          "enum": [
+            "scheduled",
+            "amended",
+            "cancelled",
+            "needs_confirmation"
+          ]
+        },
+        "supersedes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "readyForPlanner": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "scholarshipDataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "datasetType",
+        "generatedAt",
+        "sourceDatasetSha256",
+        "records"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "datasetType": {
+          "const": "scholarships"
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sourceDatasetSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/scholarship"
+          }
+        }
+      }
+    },
+    "eventDataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schemaVersion",
+        "datasetType",
+        "generatedAt",
+        "sourceDatasetSha256",
+        "records",
+        "unresolvedItems"
+      ],
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "datasetType": {
+          "const": "academic-events"
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "sourceDatasetSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/event"
+          }
+        },
+        "unresolvedItems": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "documentId",
+              "reason",
+              "sourceEvidence"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "documentId": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "sourceEvidence": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/definitions/evidence"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
