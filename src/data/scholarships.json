@@ -1,0 +1,4078 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T16:32:42.752Z",
+  "sourceDatasetSha256": "b920428ae2debac199c3edf880cf9197de5a2117be99b395a8006be4d2653f2c",
+  "datasetType": "scholarships",
+  "records": [
+    {
+      "id": "scholarship-scholarship-guide",
+      "documentId": "scholarship-guide",
+      "scholarshipName": "연세장학금 (소득분위별 장학금)",
+      "recordType": "general_guidance",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "applicationStart": null,
+      "applicationDeadline": null,
+      "applicationMethod": null,
+      "eligibilityConditions": {
+        "id": "group-5",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-1",
+            "kind": "condition",
+            "profileField": "semesterGpa",
+            "operator": "gte",
+            "value": 2.36,
+            "unit": "평점",
+            "period": {
+              "kind": "previous_semester",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "scholarship-guide",
+                "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "국가장학금 성적기준 준용(직전학기 12학점 이상 이수, 평량평균 2.36 이상)",
+                "quoteSha256": "39d5e4a26fd23299b82e3727bb93093dd18c17bde449a4fc8e303490f6ef4f9c",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "원문에 평점 만점이 명시되지 않음. 4.3 또는 4.5로 추정하지 않음"
+            ]
+          },
+          {
+            "id": "condition-2",
+            "kind": "condition",
+            "profileField": "semesterCredits",
+            "operator": "gte",
+            "value": 12,
+            "unit": "학점",
+            "period": {
+              "kind": "previous_semester",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "scholarship-guide",
+                "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "국가장학금 성적기준 준용(직전학기 12학점 이상 이수, 평량평균 2.36 이상)",
+                "quoteSha256": "39d5e4a26fd23299b82e3727bb93093dd18c17bde449a4fc8e303490f6ef4f9c",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-3",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "한국장학재단의 국가장학금 성적기준을 충족한 일정 소득분위 이하인 자",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "scholarship-guide",
+                "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "한국장학재단의 국가장학금 성적기준을 충족한 일정 소득분위 이하인 자",
+                "quoteSha256": "8de7e9476fdad90b3a6f708b1c28dfb4e8646c0a282ab9c67fe0b1cd2bc62b69",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "소득구간 수치·별도 사업 기준 미확보"
+            ]
+          },
+          {
+            "id": "manual-4",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "글로벌인재대학 학생은 소속대학에 확인",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "scholarship-guide",
+                "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "글로벌인재대학 학생은 소속대학에 확인",
+                "quoteSha256": "30b65538c75ceff37b4b389ea084b7f2ecb2cf4016d21cbc7fea6aa19aa27c23",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "scholarship-guide",
+            "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "국가장학금 성적기준 준용(직전학기 12학점 이상 이수, 평량평균 2.36 이상)",
+            "quoteSha256": "39d5e4a26fd23299b82e3727bb93093dd18c17bde449a4fc8e303490f6ef4f9c",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "scholarship-guide",
+            "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "국가장학금 성적기준 준용(직전학기 12학점 이상 이수, 평량평균 2.36 이상)",
+            "quoteSha256": "39d5e4a26fd23299b82e3727bb93093dd18c17bde449a4fc8e303490f6ef4f9c",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "scholarship-guide",
+            "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "한국장학재단의 국가장학금 성적기준을 충족한 일정 소득분위 이하인 자",
+            "quoteSha256": "8de7e9476fdad90b3a6f708b1c28dfb4e8646c0a282ab9c67fe0b1cd2bc62b69",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "scholarship-guide",
+            "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "글로벌인재대학 학생은 소속대학에 확인",
+            "quoteSha256": "30b65538c75ceff37b4b389ea084b7f2ecb2cf4016d21cbc7fea6aa19aa27c23",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "continuationConditions": null,
+      "requiredDocuments": [],
+      "sourceEvidence": [
+        {
+          "documentId": "scholarship-guide",
+          "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "장학금 안내",
+          "quoteSha256": "a48dc3983fa54a93abcbdfd8cc3af7c3060a9ca4009c54710639d1a8c8e26d7c",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "적용 학기·모집 기간",
+        "평점 만점",
+        "세부 소득구간·예외 기준",
+        "2027학년도 변경 공지와 개인별 적용 관계"
+      ],
+      "attachmentIds": [],
+      "notes": [
+        "제도 안내이며 신청 가능 공고 아님",
+        "2027-1 변경 정책은 별도 레코드로 보관하며 자동 덮어쓰기하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944800",
+      "documentId": "notice-944800",
+      "scholarshipName": "연세장학금 2027-1 지원구간 변경",
+      "recordType": "policy_update",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "applicationStart": null,
+      "applicationDeadline": null,
+      "applicationMethod": null,
+      "eligibilityConditions": null,
+      "continuationConditions": null,
+      "requiredDocuments": [],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944800",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "한국장학재단이 국가장학금 지원구간 산정체계를 개편함에 따라, 2027학년도 1학기부터 연세장학금 지급 기준이 일부 변경됩니다.",
+          "quoteSha256": "110852a8ab2635f70b7144c7675efc75bcbac353c121ef3bb55176445d0192db",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "notice-944800",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "한국장학재단이 국가장학금 지원구간 산정체계를 개편함에 따라, 2027학년도 1학기부터 연세장학금 지급 기준이 일부 변경됩니다.",
+          "quoteSha256": "110852a8ab2635f70b7144c7675efc75bcbac353c121ef3bb55176445d0192db",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "notice-944800",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "- 신청 기간: 2026. 12. 22.(화) ~ 2027. 1. 15.(금) (예정)",
+          "quoteSha256": "91d7b29354b86cae6924ae0286e91a063b01b130a1ca8299828ec594225d6f3f",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "needs_review",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "이미지형 첨부의 기계 판독 본문",
+        "전액/부분 지급 조건을 신청 자격으로 해석할 수 없음",
+        "별도 모집 공고의 확정 신청 기간"
+      ],
+      "attachmentIds": [
+        "attachment-1015830"
+      ],
+      "notes": [
+        "본문의 2026-12-22~2027-01-15는 대학배정장학금(자유)의 예정 기간으로, 연세장학금 신청 기간이 아님",
+        "2027 named 구간과 종전 숫자 소득분위를 동일한 값으로 자동 비교하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944731",
+      "documentId": "notice-944731",
+      "scholarshipName": "2027년도 제35기 세아해암장학생",
+      "recordType": "recruitment",
+      "campus": "신촌",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "applicationStart": null,
+      "applicationDeadline": {
+        "date": "2026-12-06",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+            "quoteSha256": "4c84601a30962c96591140690d29b35f64ae41a39b37e68bf3b93575927bcded",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": {
+        "text": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+            "quoteSha256": "4c84601a30962c96591140690d29b35f64ae41a39b37e68bf3b93575927bcded",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": {
+        "id": "group-18",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-6",
+            "kind": "condition",
+            "profileField": "campus",
+            "operator": "eq",
+            "value": "신촌",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "title",
+                "sectionIndex": null,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "2027년도 제35기 세아해암장학생 추천(신촌캠퍼스, ~12/6까지)",
+                "quoteSha256": "24acb67b7c1637b65382524b4e7bfdc056a7ee7612d309e35141a28545572786",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-7",
+            "kind": "condition",
+            "profileField": "degreeLevel",
+            "operator": "eq",
+            "value": "학부",
+            "unit": null,
+            "period": {
+              "kind": "semester",
+              "semester": "2027-1",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+                "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-8",
+            "kind": "condition",
+            "profileField": "enrollmentStatus",
+            "operator": "eq",
+            "value": "재학",
+            "unit": null,
+            "period": {
+              "kind": "semester",
+              "semester": "2027-1",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+                "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-9",
+            "kind": "condition",
+            "profileField": "yearLevel",
+            "operator": "eq",
+            "value": 3,
+            "unit": "학년",
+            "period": {
+              "kind": "semester",
+              "semester": "2027-1",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+                "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-10",
+            "kind": "condition",
+            "profileField": "college",
+            "operator": "in",
+            "value": [
+              "이과대학",
+              "공과대학",
+              "인공지능융합대학",
+              "생명시스템대학"
+            ],
+            "unit": null,
+            "period": {
+              "kind": "semester",
+              "semester": "2027-1",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+                "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-11",
+            "kind": "condition",
+            "profileField": "cumulativeGpa",
+            "operator": "gte",
+            "value": 3.5,
+            "unit": "평점",
+            "period": {
+              "kind": "cumulative_through",
+              "semester": "2026-1",
+              "asOf": null
+            },
+            "gpaScale": 4.5,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "나. 2026-1학기까지 전체 성적이 3.5/4.5 이상인 학생",
+                "quoteSha256": "3b933530a57b9135657a1db721dd6fb9deaf84fa7fafc8bb62d203729e812ac4",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-12",
+            "kind": "condition",
+            "profileField": "financialAidBracket",
+            "operator": "lte",
+            "value": 8,
+            "unit": "구간",
+            "period": {
+              "kind": "semester",
+              "semester": "2026-2",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": "legacy_numeric_0_10",
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "다. 2026-2학기 기준 소득분위 8분위 이하인 학생",
+                "quoteSha256": "8383268be77e0091071d51c63a6296392460bf7964916abe232e56d629271e2d",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-13",
+            "kind": "condition",
+            "profileField": "plannedSemesterCredits",
+            "operator": "gte",
+            "value": 12,
+            "unit": "학점",
+            "period": {
+              "kind": "future_semester",
+              "semester": "2027-1",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "라. 2027년도 1학기 12학점 이상 수강 예정자",
+                "quoteSha256": "85cff042f81dbb61fb255a37d3d98717e25082609452bfdd5c478ec00f04e58c",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-14",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "마. 재단의 장학생 네트워크 활동에 적극 참여해 자기발전을 키워갈 인재",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "마. 재단의 장학생 네트워크 활동에 적극 참여해 자기발전을 키워갈 인재",
+                "quoteSha256": "3eee354db73506347e102173e8ac37e5f2b0a95fe5f75961f23165d9d35b9c69",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-15",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "바. 명확한 과학자 비전을 가진 우수 학생",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "바. 명확한 과학자 비전을 가진 우수 학생",
+                "quoteSha256": "00fdd8947acd2c92ea0b34c500c8cf6cabd93b81e084789a616c9823e41754a3",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-16",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "* 취업을 목표로 수학 중인 학생 제외",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "* 취업을 목표로 수학 중인 학생 제외",
+                "quoteSha256": "b69a96a8bc6a84fdcc4b31e780e2ab8128ec7178f212678e969512a827ccb9ed",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-17",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "네트워크 활동 등 공식 프로그램에 반드시 참석하겠습니다.",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015737/download.do",
+                "sourceType": "attachment",
+                "sectionIndex": null,
+                "partId": "page-1",
+                "pageNumber": 1,
+                "quote": "네트워크 활동 등 공식 프로그램에 반드시 참석하겠습니다.",
+                "quoteSha256": "f5b568c3617dfc2803a860aae93fa5715d0614c5d8d64840ba5ac9fabf299fcc",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "PDF 1쪽 시각 대조. 프로그램 참석·정당한 사유 판단은 수동"
+            ]
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "title",
+            "sectionIndex": null,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2027년도 제35기 세아해암장학생 추천(신촌캠퍼스, ~12/6까지)",
+            "quoteSha256": "24acb67b7c1637b65382524b4e7bfdc056a7ee7612d309e35141a28545572786",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+            "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+            "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+            "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 2027-1학기 기준 3학년 이과대학, 공과대학, 인공지능융합대학, 생명시스템대학 학부 재학생",
+            "quoteSha256": "3d2989704ba06217478f91693575bb1ed6d13706ccfa99f6b69b27c49c448fcc",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "나. 2026-1학기까지 전체 성적이 3.5/4.5 이상인 학생",
+            "quoteSha256": "3b933530a57b9135657a1db721dd6fb9deaf84fa7fafc8bb62d203729e812ac4",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "다. 2026-2학기 기준 소득분위 8분위 이하인 학생",
+            "quoteSha256": "8383268be77e0091071d51c63a6296392460bf7964916abe232e56d629271e2d",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "라. 2027년도 1학기 12학점 이상 수강 예정자",
+            "quoteSha256": "85cff042f81dbb61fb255a37d3d98717e25082609452bfdd5c478ec00f04e58c",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "마. 재단의 장학생 네트워크 활동에 적극 참여해 자기발전을 키워갈 인재",
+            "quoteSha256": "3eee354db73506347e102173e8ac37e5f2b0a95fe5f75961f23165d9d35b9c69",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "바. 명확한 과학자 비전을 가진 우수 학생",
+            "quoteSha256": "00fdd8947acd2c92ea0b34c500c8cf6cabd93b81e084789a616c9823e41754a3",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "* 취업을 목표로 수학 중인 학생 제외",
+            "quoteSha256": "b69a96a8bc6a84fdcc4b31e780e2ab8128ec7178f212678e969512a827ccb9ed",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015737/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "page-1",
+            "pageNumber": 1,
+            "quote": "네트워크 활동 등 공식 프로그램에 반드시 참석하겠습니다.",
+            "quoteSha256": "f5b568c3617dfc2803a860aae93fa5715d0614c5d8d64840ba5ac9fabf299fcc",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "continuationConditions": {
+        "id": "group-23",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-19",
+            "kind": "condition",
+            "profileField": "semesterGpa",
+            "operator": "gte",
+            "value": 3.5,
+            "unit": "평점",
+            "period": {
+              "kind": "previous_semester",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": 4.5,
+            "scheme": null,
+            "required": true,
+            "phase": "continuation",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 직전학기 성적 3.5/4.5 미만 -> 1회 중단(2회 누적 시 장학생 자격 상실)",
+                "quoteSha256": "7c934e8afa62fbd13501bdb4a2c0cdc54fead2f470239499611bb5807c23be43",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "기준 미달 1회 중단/2회 누적 상실을 단순 불합격으로 바꾸지 않음"
+            ]
+          },
+          {
+            "id": "exception-21",
+            "kind": "exception",
+            "when": {
+              "id": "manual-20",
+              "kind": "manual",
+              "profileField": null,
+              "operator": "manual_review",
+              "value": "나. 장학금 지원 학기 12학점 미만 수강자(졸업학기 수강자는 적용 예외)",
+              "unit": null,
+              "period": {
+                "kind": "unspecified",
+                "semester": null,
+                "asOf": null
+              },
+              "gpaScale": null,
+              "scheme": null,
+              "required": true,
+              "phase": "continuation",
+              "machineComparable": false,
+              "sourceEvidence": [
+                {
+                  "documentId": "notice-944731",
+                  "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                  "sourceType": "document",
+                  "sectionIndex": 0,
+                  "partId": null,
+                  "pageNumber": null,
+                  "quote": "나. 장학금 지원 학기 12학점 미만 수강자(졸업학기 수강자는 적용 예외)",
+                  "quoteSha256": "b0773525c0ed5021e2834e740eb83afb0a897d1fba51b9362f0e7960d4d63fe3",
+                  "verificationStatus": "reviewed_against_source"
+                }
+              ],
+              "verificationStatus": "reviewed_against_source",
+              "notes": [
+                "졸업학기 예외 확인"
+              ]
+            },
+            "override": null,
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "나. 장학금 지원 학기 12학점 미만 수강자(졸업학기 수강자는 적용 예외)",
+                "quoteSha256": "b0773525c0ed5021e2834e740eb83afb0a897d1fba51b9362f0e7960d4d63fe3",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "needs_review",
+            "notes": [
+              "12학점 기준은 계속지원 학기 기준이며 최초 신청의 예정 학점과 별도"
+            ]
+          },
+          {
+            "id": "manual-22",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "다. 계속지원 중 휴학하는 경우 장학생 자격 상실",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "continuation",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "다. 계속지원 중 휴학하는 경우 장학생 자격 상실",
+                "quoteSha256": "0e36ee8dfd09204356642f61dc4e2c2c1f47bdb54968e96da43b022038d590ce",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "학적 변동 검토"
+            ]
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 직전학기 성적 3.5/4.5 미만 -> 1회 중단(2회 누적 시 장학생 자격 상실)",
+            "quoteSha256": "7c934e8afa62fbd13501bdb4a2c0cdc54fead2f470239499611bb5807c23be43",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "나. 장학금 지원 학기 12학점 미만 수강자(졸업학기 수강자는 적용 예외)",
+            "quoteSha256": "b0773525c0ed5021e2834e740eb83afb0a897d1fba51b9362f0e7960d4d63fe3",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "다. 계속지원 중 휴학하는 경우 장학생 자격 상실",
+            "quoteSha256": "0e36ee8dfd09204356642f61dc4e2c2c1f47bdb54968e96da43b022038d590ce",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "partially_reviewed"
+      },
+      "requiredDocuments": [
+        {
+          "name": "자기소개서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "가. 자기소개서",
+              "quoteSha256": "708512f14b90337e747544f3ecf2c4a95050e1a6c032a19453681aa415aee963",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "포토에세이",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "나. 포토에세이",
+              "quoteSha256": "aa400f138821733808362d7efe412b27402674633250a5cc8a8b575b3bf23d75",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "과학탐구활동 실행 이력서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "다. 과학탐구활동 실행 이력서",
+              "quoteSha256": "78a32d5b9a7c62655dc11876f285829c1be2760ec53dfe1e17351fdbac686a0f",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "재단 공식 프로그램 참석 확약서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "라. 재단 공식 프로그램 참석 확약서",
+              "quoteSha256": "164090a1274774a518df1106cbe0587450945ecbcd9ede8d31d3dad77c5a243f",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "개인정보 제공 및 사용 동의서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "마. 개인정보 제공 및 사용 동의서",
+              "quoteSha256": "198575a5db83f9ccd57f207c31f2e9d07cb93cedd0768909bb516abb0c03740d",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944731",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 학교 추천 인원: 3명",
+          "quoteSha256": "6ce92c55782f0a03b976c2cb1fc8c717a6321aeb40d49dfa9ad24d31364f6ee8",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "신청 시작일 및 마감 시각",
+        "나머지 첨부 서식 4개 미확인",
+        "주관적 추천·비전·계속지원 예외의 해석"
+      ],
+      "attachmentIds": [
+        "attachment-1015717",
+        "attachment-1015718",
+        "attachment-1015719",
+        "attachment-1015736",
+        "attachment-1015737"
+      ],
+      "notes": [
+        "타 재단 미수혜자 우선은 추천 우선순위이며 필수 지원 자격으로 추가하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944799",
+      "documentId": "notice-944799",
+      "scholarshipName": "바로바로론 사랑나눔 장학금 (2026 하반기)",
+      "recordType": "recruitment",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "applicationStart": {
+        "date": "2026-12-09",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+            "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationDeadline": {
+        "date": "2026-12-12",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+            "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": {
+        "text": "- 위 제출서류를 작성 및 스캔하여, PDF 형태로 변환 후 하나의 파일로 압축하여 이메일 제출",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "body",
+            "pageNumber": null,
+            "quote": "- 위 제출서류를 작성 및 스캔하여, PDF 형태로 변환 후 하나의 파일로 압축하여 이메일 제출",
+            "quoteSha256": "81cb5074c9df7e86ad371c5a171824534cfaadafc2fc15075ba79a22eb960675",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": {
+        "id": "group-37",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-24",
+            "kind": "condition",
+            "profileField": "enrollmentStatus",
+            "operator": "eq",
+            "value": "재학",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+                "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "group-27",
+            "kind": "group",
+            "operator": "OR",
+            "children": [
+              {
+                "id": "condition-25",
+                "kind": "condition",
+                "profileField": "semesterGpa",
+                "operator": "gte",
+                "value": 3.8,
+                "unit": "평점",
+                "period": {
+                  "kind": "semester",
+                  "semester": "2026-1",
+                  "asOf": null
+                },
+                "gpaScale": 4.5,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": true,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944799",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                    "sourceType": "document",
+                    "sectionIndex": 0,
+                    "partId": null,
+                    "pageNumber": null,
+                    "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+                    "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+                    "verificationStatus": "reviewed_against_source"
+                  }
+                ],
+                "verificationStatus": "reviewed_against_source",
+                "notes": []
+              },
+              {
+                "id": "condition-26",
+                "kind": "condition",
+                "profileField": "semesterGpa",
+                "operator": "gte",
+                "value": 3.6,
+                "unit": "평점",
+                "period": {
+                  "kind": "semester",
+                  "semester": "2026-1",
+                  "asOf": null
+                },
+                "gpaScale": 4.3,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": true,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944799",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                    "sourceType": "document",
+                    "sectionIndex": 0,
+                    "partId": null,
+                    "pageNumber": null,
+                    "quote": "- 만점이 4.3점인 경우, 3.6/4.3점 이상",
+                    "quoteSha256": "396e6e2c631c3a96c35c0504ccfabad4c19c5de47ca2d8337f0d091a001a32a7",
+                    "verificationStatus": "reviewed_against_source"
+                  }
+                ],
+                "verificationStatus": "reviewed_against_source",
+                "notes": []
+              }
+            ],
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+                "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+                "verificationStatus": "reviewed_against_source"
+              },
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 만점이 4.3점인 경우, 3.6/4.3점 이상",
+                "quoteSha256": "396e6e2c631c3a96c35c0504ccfabad4c19c5de47ca2d8337f0d091a001a32a7",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "id": "condition-28",
+            "kind": "condition",
+            "profileField": "economicSupportCategory",
+            "operator": "in",
+            "value": [
+              "기초생활수급자",
+              "차상위복지급여수급자"
+            ],
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 기초생활수급자/ 차상위복지급여수급자 (※ 관련 증빙서류 제출 필수)",
+                "quoteSha256": "57e1b814b3289a807c90cb61f81d14d084d36df54fa9383f652c8379794ca140",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "exception-33",
+            "kind": "exception",
+            "when": {
+              "id": "manual-29",
+              "kind": "manual",
+              "profileField": null,
+              "operator": "manual_review",
+              "value": "- 복학생인 경우, 휴학 직전학기 성적 기준",
+              "unit": null,
+              "period": {
+                "kind": "unspecified",
+                "semester": null,
+                "asOf": null
+              },
+              "gpaScale": null,
+              "scheme": null,
+              "required": true,
+              "phase": "application",
+              "machineComparable": false,
+              "sourceEvidence": [
+                {
+                  "documentId": "notice-944799",
+                  "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                  "sourceType": "document",
+                  "sectionIndex": 0,
+                  "partId": null,
+                  "pageNumber": null,
+                  "quote": "- 복학생인 경우, 휴학 직전학기 성적 기준",
+                  "quoteSha256": "9b2be0a829d9b416e6773c777d8f0b2cb67395214ebbe5a0633025e1019e6d5d",
+                  "verificationStatus": "reviewed_against_source"
+                }
+              ],
+              "verificationStatus": "reviewed_against_source",
+              "notes": []
+            },
+            "override": {
+              "id": "group-32",
+              "kind": "group",
+              "operator": "OR",
+              "children": [
+                {
+                  "id": "condition-30",
+                  "kind": "condition",
+                  "profileField": "semesterGpa",
+                  "operator": "gte",
+                  "value": 3.8,
+                  "unit": "평점",
+                  "period": {
+                    "kind": "previous_enrolled_semester",
+                    "semester": null,
+                    "asOf": null
+                  },
+                  "gpaScale": 4.5,
+                  "scheme": null,
+                  "required": true,
+                  "phase": "application",
+                  "machineComparable": false,
+                  "sourceEvidence": [
+                    {
+                      "documentId": "notice-944799",
+                      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                      "sourceType": "document",
+                      "sectionIndex": 0,
+                      "partId": null,
+                      "pageNumber": null,
+                      "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+                      "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+                      "verificationStatus": "reviewed_against_source"
+                    }
+                  ],
+                  "verificationStatus": "reviewed_against_source",
+                  "notes": []
+                },
+                {
+                  "id": "condition-31",
+                  "kind": "condition",
+                  "profileField": "semesterGpa",
+                  "operator": "gte",
+                  "value": 3.6,
+                  "unit": "평점",
+                  "period": {
+                    "kind": "previous_enrolled_semester",
+                    "semester": null,
+                    "asOf": null
+                  },
+                  "gpaScale": 4.3,
+                  "scheme": null,
+                  "required": true,
+                  "phase": "application",
+                  "machineComparable": false,
+                  "sourceEvidence": [
+                    {
+                      "documentId": "notice-944799",
+                      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                      "sourceType": "document",
+                      "sectionIndex": 0,
+                      "partId": null,
+                      "pageNumber": null,
+                      "quote": "- 만점이 4.3점인 경우, 3.6/4.3점 이상",
+                      "quoteSha256": "396e6e2c631c3a96c35c0504ccfabad4c19c5de47ca2d8337f0d091a001a32a7",
+                      "verificationStatus": "reviewed_against_source"
+                    }
+                  ],
+                  "verificationStatus": "reviewed_against_source",
+                  "notes": []
+                }
+              ],
+              "sourceEvidence": [
+                {
+                  "documentId": "notice-944799",
+                  "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                  "sourceType": "document",
+                  "sectionIndex": 0,
+                  "partId": null,
+                  "pageNumber": null,
+                  "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+                  "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+                  "verificationStatus": "reviewed_against_source"
+                },
+                {
+                  "documentId": "notice-944799",
+                  "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                  "sourceType": "document",
+                  "sectionIndex": 0,
+                  "partId": null,
+                  "pageNumber": null,
+                  "quote": "- 만점이 4.3점인 경우, 3.6/4.3점 이상",
+                  "quoteSha256": "396e6e2c631c3a96c35c0504ccfabad4c19c5de47ca2d8337f0d091a001a32a7",
+                  "verificationStatus": "reviewed_against_source"
+                }
+              ],
+              "verificationStatus": "reviewed_against_source"
+            },
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 복학생인 경우, 휴학 직전학기 성적 기준",
+                "quoteSha256": "9b2be0a829d9b416e6773c777d8f0b2cb67395214ebbe5a0633025e1019e6d5d",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "needs_review",
+            "notes": [
+              "복학생의 마지막 재학 학기 및 만점별 대안을 수동 검토. 3.8만 강제 적용하지 않음"
+            ]
+          },
+          {
+            "id": "manual-34",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "※ 정규학기 내 재학생만 지원 가능 (건축학과 등 예외 인정 / 초과학기생 제외)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "※ 정규학기 내 재학생만 지원 가능 (건축학과 등 예외 인정 / 초과학기생 제외)",
+                "quoteSha256": "1cdb69522e2be780dd8908f30e220a4e5737172ab95be317203894319bef9716",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "건축학과 등 예외는 자동 판단하지 않음"
+            ]
+          },
+          {
+            "id": "manual-35",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+                "sourceType": "attachment",
+                "sectionIndex": null,
+                "partId": "body",
+                "pageNumber": null,
+                "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+                "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-36",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "※ 단, ‘바로크레디트대부 사랑나눔장학금’과는 중복 수혜 불가",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+                "sourceType": "attachment",
+                "sectionIndex": null,
+                "partId": "body",
+                "pageNumber": null,
+                "quote": "※ 단, ‘바로크레디트대부 사랑나눔장학금’과는 중복 수혜 불가",
+                "quoteSha256": "3afa90b4a7993ef20d6afe33f5f646442400b20f70d6717eb4f1b03531bc4199",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+            "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+            "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 만점이 4.3점인 경우, 3.6/4.3점 이상",
+            "quoteSha256": "396e6e2c631c3a96c35c0504ccfabad4c19c5de47ca2d8337f0d091a001a32a7",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 기초생활수급자/ 차상위복지급여수급자 (※ 관련 증빙서류 제출 필수)",
+            "quoteSha256": "57e1b814b3289a807c90cb61f81d14d084d36df54fa9383f652c8379794ca140",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 복학생인 경우, 휴학 직전학기 성적 기준",
+            "quoteSha256": "9b2be0a829d9b416e6773c777d8f0b2cb67395214ebbe5a0633025e1019e6d5d",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "※ 정규학기 내 재학생만 지원 가능 (건축학과 등 예외 인정 / 초과학기생 제외)",
+            "quoteSha256": "1cdb69522e2be780dd8908f30e220a4e5737172ab95be317203894319bef9716",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "body",
+            "pageNumber": null,
+            "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+            "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "body",
+            "pageNumber": null,
+            "quote": "※ 단, ‘바로크레디트대부 사랑나눔장학금’과는 중복 수혜 불가",
+            "quoteSha256": "3afa90b4a7993ef20d6afe33f5f646442400b20f70d6717eb4f1b03531bc4199",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "partially_reviewed"
+      },
+      "continuationConditions": null,
+      "requiredDocuments": [
+        {
+          "name": "자기소개서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "① 자기소개서 (파일명 : 1_자기소개서)",
+              "quoteSha256": "80a177781c6a9c3649ea1ed2cb01f14d4e9efe1ad229ec91ca2ba1d054cdb88a",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "개인정보 수집·이용 동의서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "② 개인정보 수집·이용 동의서 (파일명 : 2_개인정보 수집·이용 동의서)",
+              "quoteSha256": "779fb2632722dd4bfa6b0eed391dce8b27b3c1ae2e9290cf6e12853d7cc2ef4c",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "재학증명서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "③ 재학증명서 (파일명 : 3_재학증명서)",
+              "quoteSha256": "17055bdfae43f6c621a2ff4d62d820c27cb699d41cdb0afaa6a936e623aeb91d",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "성적증명서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "④ 성적증명서 (파일명 : 4_성적증명서)",
+              "quoteSha256": "aff0f5d6dabcd7ae406ba31d660bb2976a8f6abf8480aa2fd3bec5d4209b9e17",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "자격요건 증빙서류",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "⑤ 자격요건 증빙서류 – 건강보험 자격확인서 등 (파일명 : 5_자격요건증명서)",
+              "quoteSha256": "ca1bb451c21b1aca39a9560b5fed26a66a0d02964ef10db65fa4ae9225562870",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "name": "가족관계증명서 또는 주민등록등본",
+          "required": null,
+          "conditionNote": "부모님 명의 증빙인 경우",
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "※ 부모님 명의로 발급될 경우, 본인과 부모님의 관계가 명시된 가족관계증명서 or 주민등록등본과 함께 제출",
+              "quoteSha256": "59c1783ea4180ffae8161fc224cde6a95414e10e69af35e581004a70e8015e69",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944799",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 지원자격: 아래 두 가지 자격을 모두 충족하는 자",
+          "quoteSha256": "5644040dac65ac134e1c6a20bab3389141cdd85da078fdd8a7febcf8c3a8f549",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "이미지형 포스터 및 미확인 첨부 서식 2개",
+        "복학생·건축학과 등 예외 적용",
+        "시작·마감 시각 미명시"
+      ],
+      "attachmentIds": [
+        "attachment-1015826",
+        "attachment-1015827",
+        "attachment-1015828",
+        "attachment-1015829"
+      ],
+      "notes": [
+        "학교 게시글 제목의 하로바로본과 실제 DOCX의 바로바로론 명칭을 함께 확인",
+        "성적 두 기준은 AND가 아닌 만점별 OR",
+        "학적 상태의 기준일은 신청 시점으로 해석이 필요하므로 자동 확정하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944798",
+      "documentId": "notice-944798",
+      "scholarshipName": "IDH 제4차 북한배경대학생 어학교육지원",
+      "recordType": "recruitment",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "applicationStart": {
+        "date": "2026-12-01",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+            "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationDeadline": {
+        "date": "2026-12-15",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+            "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": {
+        "text": "4. 신청방법: 첨부된 포스터 내 QR코드 스캔 후 온라인 신청서 작성",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청방법: 첨부된 포스터 내 QR코드 스캔 후 온라인 신청서 작성",
+            "quoteSha256": "8e336787b867b7ed1ceb7884a5aa86eb0e1f4dda9cfe4ee3e8320d94a26a698a",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": {
+        "id": "group-45",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "group-40",
+            "kind": "group",
+            "operator": "OR",
+            "children": [
+              {
+                "id": "manual-38",
+                "kind": "manual",
+                "profileField": null,
+                "operator": "manual_review",
+                "value": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                "unit": null,
+                "period": {
+                  "kind": "unspecified",
+                  "semester": null,
+                  "asOf": null
+                },
+                "gpaScale": null,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944798",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                    "sourceType": "document",
+                    "sectionIndex": 0,
+                    "partId": null,
+                    "pageNumber": null,
+                    "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                    "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+                    "verificationStatus": "reviewed_against_source"
+                  }
+                ],
+                "verificationStatus": "reviewed_against_source",
+                "notes": [
+                  "민감한 출생/이탈 배경은 별도 수동 확인"
+                ]
+              },
+              {
+                "id": "manual-39",
+                "kind": "manual",
+                "profileField": null,
+                "operator": "manual_review",
+                "value": "나. 제3국 출생 등 북한배경을 가진 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                "unit": null,
+                "period": {
+                  "kind": "unspecified",
+                  "semester": null,
+                  "asOf": null
+                },
+                "gpaScale": null,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944798",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                    "sourceType": "document",
+                    "sectionIndex": 0,
+                    "partId": null,
+                    "pageNumber": null,
+                    "quote": "나. 제3국 출생 등 북한배경을 가진 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                    "quoteSha256": "7b800db455749ee7612e5c27518df92b781b149b3fae0cdfb869bda07f9f693b",
+                    "verificationStatus": "reviewed_against_source"
+                  }
+                ],
+                "verificationStatus": "reviewed_against_source",
+                "notes": [
+                  "다른 지원 경로. 첫 경로와 동시에 충족하도록 강제하지 않음"
+                ]
+              }
+            ],
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+                "verificationStatus": "reviewed_against_source"
+              },
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "나. 제3국 출생 등 북한배경을 가진 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                "quoteSha256": "7b800db455749ee7612e5c27518df92b781b149b3fae0cdfb869bda07f9f693b",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "id": "condition-41",
+            "kind": "condition",
+            "profileField": "specialProgramTargetConfirmed",
+            "operator": "eq",
+            "value": true,
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "대상 배경의 세부 개인정보를 수집하지 않고 별도 확인 필요"
+            ]
+          },
+          {
+            "id": "condition-42",
+            "kind": "condition",
+            "profileField": "enrollmentStatus",
+            "operator": "in",
+            "value": [
+              "학부생",
+              "휴학",
+              "졸업유예"
+            ],
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+                "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "학부생은 학위 범위와 학적 상태가 혼합된 원문으로 정규화 추가 검토"
+            ]
+          },
+          {
+            "id": "manual-43",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "나. 전체 오리엔테이션: 2026년 12월 28일(월) (※ 불참 시 장학사업 참여 불가, OT 내 수강 및 멘토링 신청 진행)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "나. 전체 오리엔테이션: 2026년 12월 28일(월) (※ 불참 시 장학사업 참여 불가, OT 내 수강 및 멘토링 신청 진행)",
+                "quoteSha256": "ff36a98d98172167767a22a9a196a96ba12fb6c410cbabf0b68886445051b103",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-44",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "가. 활동기간: 2027년 1월 1일 ~ 12월 31일 (1년간 활동, 방학기간 필수 수강)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "가. 활동기간: 2027년 1월 1일 ~ 12월 31일 (1년간 활동, 방학기간 필수 수강)",
+                "quoteSha256": "596868d9bc15cc6950db2e67c865677ba93998270fc5b7f8601e90852320659d",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+            "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "나. 제3국 출생 등 북한배경을 가진 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+            "quoteSha256": "7b800db455749ee7612e5c27518df92b781b149b3fae0cdfb869bda07f9f693b",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+            "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+            "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "나. 전체 오리엔테이션: 2026년 12월 28일(월) (※ 불참 시 장학사업 참여 불가, OT 내 수강 및 멘토링 신청 진행)",
+            "quoteSha256": "ff36a98d98172167767a22a9a196a96ba12fb6c410cbabf0b68886445051b103",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "가. 활동기간: 2027년 1월 1일 ~ 12월 31일 (1년간 활동, 방학기간 필수 수강)",
+            "quoteSha256": "596868d9bc15cc6950db2e67c865677ba93998270fc5b7f8601e90852320659d",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "continuationConditions": null,
+      "requiredDocuments": [],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944798",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "국제민주주의허브(IDH)는 DB김준기문화재단, 파고다어학원과 함께 북한배경대학생을 대상으로 '제4차 북한배경대학생 어학교육지원' 장학사업을 진행합니다.",
+          "quoteSha256": "03704feccf3c2388c180c9dfeddc86de939cbf8b71c86e4377ba593b8c40f92b",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "이미지 포스터 QR 신청 경로 및 추가 조건",
+        "제출 서류 전체",
+        "시작·마감 시각"
+      ],
+      "attachmentIds": [],
+      "notes": [
+        "2027 연간 활동 기간을 2027-1 신청 학기로 추정하지 않음",
+        "민감한 출생/이탈 배경을 필수 프로필로 요구하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944780",
+      "documentId": "notice-944780",
+      "scholarshipName": "2026-2 주거안정장학금 지급요청",
+      "recordType": "payment_request",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "applicationStart": null,
+      "applicationDeadline": null,
+      "applicationMethod": {
+        "text": "장학생 서약서 및 지급요청서는 한국장학재단 홈페이지에서 작성하실 수 있으며, 자세한 작성 요령은 첨부 파일 참고해 주시기 바랍니다.",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944780",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "장학생 서약서 및 지급요청서는 한국장학재단 홈페이지에서 작성하실 수 있으며, 자세한 작성 요령은 첨부 파일 참고해 주시기 바랍니다.",
+            "quoteSha256": "b6a6e8cb883d9b7500b17221e840e97fc3e9dccf6ba2034d202d721f30be55fd",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": null,
+      "continuationConditions": null,
+      "requiredDocuments": [],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944780",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "주거안정장학금 지급을 위한 지급요청서 작성에 대해 다음과 같이 안내드립니다.",
+          "quoteSha256": "64f1bc17b80c8671044ee01fb055b6dca7c8f39370d2c359747675cfdb96e35c",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "needs_review",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "신규 선발 공고가 아닌 지급요청 안내",
+        "1월8일·18일 복수 제출기한 및 요일 불일치",
+        "기존 수혜 상태와 월별 지급 요청 조건"
+      ],
+      "attachmentIds": [],
+      "notes": [
+        "원문의 2027.1.18.(금), 1.19.(토)는 실제 월·화요일과 달라 확정 일정으로 등록하지 않음",
+        "2027년 미운영 예정 문구를 모든 장학금에 적용하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944779",
+      "documentId": "notice-944779",
+      "scholarshipName": "2027 삼성드림클래스 대학생 멘토",
+      "recordType": "mentorship_recruitment",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "applicationStart": {
+        "date": "2026-12-01",
+        "time": "08:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944779",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2026.12.01.(화) 08:00 ~ 12.21(월) 22:00",
+            "quoteSha256": "44e0ffde02cfdbd7dcf5bfef22317d10aed50f751d18e97e9d98e4f4d18f3f81",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationDeadline": {
+        "date": "2026-12-21",
+        "time": "22:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944779",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2026.12.01.(화) 08:00 ~ 12.21(월) 22:00",
+            "quoteSha256": "44e0ffde02cfdbd7dcf5bfef22317d10aed50f751d18e97e9d98e4f4d18f3f81",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": null,
+      "eligibilityConditions": {
+        "id": "group-49",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-46",
+            "kind": "condition",
+            "profileField": "expectedGraduationMonth",
+            "operator": "neq",
+            "value": "2027-08",
+            "unit": "연월",
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944779",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "※ 2027년 8월 졸업예정자 지원 불가",
+                "quoteSha256": "0fac6d2ffe3c94b537c4bf3f477f8d7772a2de844a4cabf90b746bc6594b09bd",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-47",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "※ 약정기간 2028년 2월까지 대학교(원) 소속이라면 초과학기생, 수료생도 지원 가능",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944779",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "※ 약정기간 2028년 2월까지 대학교(원) 소속이라면 초과학기생, 수료생도 지원 가능",
+                "quoteSha256": "69cf4c667dc66a4454a5915f522ca6937e373ba5b2945327ae3c38b138ed7e55",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-48",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "※ 입학예정자 지원 가능(면접 시 합격통지서 제출 필요)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944779",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "※ 입학예정자 지원 가능(면접 시 합격통지서 제출 필요)",
+                "quoteSha256": "6002431d1a63f13dd6ebfeb94dbfd98c85bbc70fb6efbbeda1b9fcffdcfdff17",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944779",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "※ 2027년 8월 졸업예정자 지원 불가",
+            "quoteSha256": "0fac6d2ffe3c94b537c4bf3f477f8d7772a2de844a4cabf90b746bc6594b09bd",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944779",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "※ 약정기간 2028년 2월까지 대학교(원) 소속이라면 초과학기생, 수료생도 지원 가능",
+            "quoteSha256": "69cf4c667dc66a4454a5915f522ca6937e373ba5b2945327ae3c38b138ed7e55",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944779",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "※ 입학예정자 지원 가능(면접 시 합격통지서 제출 필요)",
+            "quoteSha256": "6002431d1a63f13dd6ebfeb94dbfd98c85bbc70fb6efbbeda1b9fcffdcfdff17",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "continuationConditions": null,
+      "requiredDocuments": [],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944779",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 지원자격:",
+          "quoteSha256": "315606ecfc2d590a3ab58422a29c92494864f870bcb83e4d6c47007dedf5dc8c",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "이미지형 선발공고 미추출",
+        "재단 홈페이지의 전체 조건·신청방법·제출서류"
+      ],
+      "attachmentIds": [
+        "attachment-1015795"
+      ],
+      "notes": [
+        "학년무관·전공무관은 제한 없음으로 유지하며 가상의 학년/전공 범위를 만들지 않음",
+        "학부생 부분만 지원; 대학원 자격 판단은 범위 밖"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944772",
+      "documentId": "notice-944772",
+      "scholarshipName": "2027-1 1차 국가근로장학금 신청",
+      "recordType": "recruitment",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "applicationStart": {
+        "date": "2026-11-24",
+        "time": "09:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944772",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+            "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationDeadline": {
+        "date": "2027-01-07",
+        "time": "18:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944772",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+            "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": {
+        "text": "3. 신청방법: 한국장학재단 홈페이지 및 모바일 어플을 이용하여 신청(첨부 파일 참고)",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944772",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "3. 신청방법: 한국장학재단 홈페이지 및 모바일 어플을 이용하여 신청(첨부 파일 참고)",
+            "quoteSha256": "b12f37b05f96d61054158671e6a0bb1f5440a046e72d897e08f4b1bf20313dd0",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": null,
+      "continuationConditions": null,
+      "requiredDocuments": [],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944772",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "2027년 1학기 국가근로장학금 사업의 1차 학생신청기간 및 신청 방법을 아래와 같이 안내해 드립니다.",
+          "quoteSha256": "2e8df9e62654304388b183d5f8ffe99a2e50e200fc9515ae0fe53178f197f0f4",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "이미지형 PDF 신청 안내 본문 미추출",
+        "성적·지원구간·개별 대상자 조건",
+        "제출 서류 상세"
+      ],
+      "attachmentIds": [
+        "attachment-1015785",
+        "attachment-1015786",
+        "attachment-1015787",
+        "attachment-1015788"
+      ],
+      "notes": [
+        "가구원 동의/서류 마감 2027-01-14 18:00은 학생 신청 마감 2027-01-07과 분리해 일정으로 저장"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944768",
+      "documentId": "notice-944768",
+      "scholarshipName": "2026 겨울 국가근로 희망근로지 1차 신청",
+      "recordType": "recruitment",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-겨울",
+      "applicationStart": {
+        "date": "2026-12-02",
+        "time": "15:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+            "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationDeadline": {
+        "date": "2026-12-03",
+        "time": "14:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+            "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": {
+        "text": "3. 신청방법: 학사포탈시스템(http://portal.yonsei.ac.kr) -> 학사정보시스템 -> 장학 -> 국가근로장학희망부서신청",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "3. 신청방법: 학사포탈시스템(http://portal.yonsei.ac.kr) -> 학사정보시스템 -> 장학 -> 국가근로장학희망부서신청",
+            "quoteSha256": "e9f8c6009c3d2fdebe24d1807e3922350b348550f98ebc56977d4c8b28caabeb",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": {
+        "id": "group-58",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-50",
+            "kind": "condition",
+            "profileField": "nationalWorkApplied",
+            "operator": "eq",
+            "value": true,
+            "unit": null,
+            "period": {
+              "kind": "semester",
+              "semester": "2026-2",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+                "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-51",
+            "kind": "condition",
+            "profileField": "semesterPercentile",
+            "operator": "gte",
+            "value": 70,
+            "unit": "백분위 점수",
+            "period": {
+              "kind": "previous_semester",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+                "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "70점은 평점 70이 아님"
+            ]
+          },
+          {
+            "id": "condition-52",
+            "kind": "condition",
+            "profileField": "financialAidBracket",
+            "operator": "between",
+            "value": [
+              0,
+              9
+            ],
+            "unit": "구간",
+            "period": {
+              "kind": "semester",
+              "semester": "2026-2",
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": "legacy_numeric_0_10",
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+                "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-53",
+            "kind": "condition",
+            "profileField": "workCampusAvailability",
+            "operator": "contains_any",
+            "value": [
+              "신촌",
+              "국제"
+            ],
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+                "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "학생 소속 캠퍼스가 아니라 근로 가능 캠퍼스 조건"
+            ]
+          },
+          {
+            "id": "condition-54",
+            "kind": "condition",
+            "profileField": "enrollmentStatus",
+            "operator": "not_in",
+            "value": [
+              "휴학",
+              "학기수료"
+            ],
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "(단, 휴학생 및 소득분위 없는 학생, 학기수료자 제외)",
+                "quoteSha256": "7df875c5256ac7bd83a5b8cbebfaeac0fe045cd2371e3aeab44e342ecc35ea5e",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "condition-55",
+            "kind": "condition",
+            "profileField": "receivedWorkInvitation",
+            "operator": "eq",
+            "value": true,
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "* 학생지원팀에서 문자 안내를 받은 경우에만 신청 가능",
+                "quoteSha256": "d9f8fc06e8c0e35edeb353d0569130cb92d5fcfc8b53d1aa8e40719bac1cead8",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-56",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "마. 국가근로 또는 기타 교내근로와 중복 불가합니다.(한 부서에서만 근로 가능)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "마. 국가근로 또는 기타 교내근로와 중복 불가합니다.(한 부서에서만 근로 가능)",
+                "quoteSha256": "de0a8b1f13cca343af37af956018b49875abf355fc041cadb3bfdfdccdfa3458",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "manual-57",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "바. 근무 시간과 수업 시간표가 절대로 중복되어서는 안 됩니다.(한국장학재단에 수업 시간표를 반드시 등록해야 합니다.)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "바. 근무 시간과 수업 시간표가 절대로 중복되어서는 안 됩니다.(한국장학재단에 수업 시간표를 반드시 등록해야 합니다.)",
+                "quoteSha256": "f9a7ba22c98aa40bb7865f2a4a3406f174e67a98b05e2dd5628bb403c2ab9bc1",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+            "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+            "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+            "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+            "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "(단, 휴학생 및 소득분위 없는 학생, 학기수료자 제외)",
+            "quoteSha256": "7df875c5256ac7bd83a5b8cbebfaeac0fe045cd2371e3aeab44e342ecc35ea5e",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "* 학생지원팀에서 문자 안내를 받은 경우에만 신청 가능",
+            "quoteSha256": "d9f8fc06e8c0e35edeb353d0569130cb92d5fcfc8b53d1aa8e40719bac1cead8",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "마. 국가근로 또는 기타 교내근로와 중복 불가합니다.(한 부서에서만 근로 가능)",
+            "quoteSha256": "de0a8b1f13cca343af37af956018b49875abf355fc041cadb3bfdfdccdfa3458",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "바. 근무 시간과 수업 시간표가 절대로 중복되어서는 안 됩니다.(한국장학재단에 수업 시간표를 반드시 등록해야 합니다.)",
+            "quoteSha256": "f9a7ba22c98aa40bb7865f2a4a3406f174e67a98b05e2dd5628bb403c2ab9bc1",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "continuationConditions": null,
+      "requiredDocuments": [
+        {
+          "name": "별도 신청서 제출 불필요",
+          "required": false,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944768",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "다. 학사포탈시스템 신청만으로 신청 완료(신청서 별도 제출 불필요)",
+              "quoteSha256": "9c13180a77923f8bf866cc537615ba2720972064d2690576efa8fd428009d981",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944768",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+          "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "국가근로 선행 신청 자격 상세와 학적 상태 확인",
+        "개인 시간표·근로 중복·예외 및 최종 부서 배정"
+      ],
+      "attachmentIds": [],
+      "notes": [
+        "조건 일부 충족은 선발 보장이 아님",
+        "계속근로자도 반드시 신청해야 함"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    },
+    {
+      "id": "scholarship-notice-944761",
+      "documentId": "notice-944761",
+      "scholarshipName": "2027년도 제14기 운해장학생",
+      "recordType": "recruitment",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "applicationStart": {
+        "date": "2026-11-30",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+            "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationDeadline": {
+        "date": "2026-12-28",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+            "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "applicationMethod": {
+        "text": "(우편 접수, 12월 28일자 우체국 소인까지 유효)",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "(우편 접수, 12월 28일자 우체국 소인까지 유효)",
+            "quoteSha256": "341d29b5988b05b104fd34ba16ffad0895e45e2909af030d883e0c4be883ca1a",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "reviewed_against_source"
+      },
+      "eligibilityConditions": {
+        "id": "group-72",
+        "kind": "group",
+        "operator": "AND",
+        "children": [
+          {
+            "id": "condition-59",
+            "kind": "condition",
+            "profileField": "enrollmentStatus",
+            "operator": "eq",
+            "value": "재학",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "4. 신청자격: - 2026년 12월 현재 기준 재학중인 대학교 1,2,3학년생으로서",
+                "quoteSha256": "2b3112ca28bfbc1177bcd5ef31006d44dbb77067985914fe854be1fc8cf3cf22",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "12월 현재를 특정 날짜로 고정하지 않음"
+            ]
+          },
+          {
+            "id": "condition-60",
+            "kind": "condition",
+            "profileField": "yearLevel",
+            "operator": "in",
+            "value": [
+              1,
+              2,
+              3
+            ],
+            "unit": "학년",
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "4. 신청자격: - 2026년 12월 현재 기준 재학중인 대학교 1,2,3학년생으로서",
+                "quoteSha256": "2b3112ca28bfbc1177bcd5ef31006d44dbb77067985914fe854be1fc8cf3cf22",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": [
+              "5·6년제의 4학년 예외가 있으므로 단독 판단 불가"
+            ]
+          },
+          {
+            "id": "condition-61",
+            "kind": "condition",
+            "profileField": "ageOnReferenceDate",
+            "operator": "lt",
+            "value": 27,
+            "unit": "만 나이",
+            "period": {
+              "kind": "as_of",
+              "semester": null,
+              "asOf": "2026-12-31"
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": true,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 2026년 12월 31일 기준 만 27세 미만인 자(2000년 1월 1일 이후 출생자)",
+                "quoteSha256": "d15c58f8a9cd0686829de74e9ba898133f2b5cd6d8c88ee4745c55f84e8c0f18",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "group-65",
+            "kind": "group",
+            "operator": "OR",
+            "children": [
+              {
+                "id": "condition-62",
+                "kind": "condition",
+                "profileField": "semesterGpa",
+                "operator": "gte",
+                "value": 4,
+                "unit": "평점",
+                "period": {
+                  "kind": "semester",
+                  "semester": "2026-1",
+                  "asOf": null
+                },
+                "gpaScale": 4.5,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944761",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+                    "sourceType": "attachment",
+                    "sectionIndex": null,
+                    "partId": "BodyText/Section0",
+                    "pageNumber": null,
+                    "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+                    "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+                    "verificationStatus": "extracted_unreviewed"
+                  }
+                ],
+                "verificationStatus": "extracted_unreviewed",
+                "notes": [
+                  "HWP 표의 열 배치 시각 대조 미완료"
+                ]
+              },
+              {
+                "id": "condition-63",
+                "kind": "condition",
+                "profileField": "semesterGpa",
+                "operator": "gte",
+                "value": 3.82,
+                "unit": "평점",
+                "period": {
+                  "kind": "semester",
+                  "semester": "2026-1",
+                  "asOf": null
+                },
+                "gpaScale": 4.3,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944761",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+                    "sourceType": "attachment",
+                    "sectionIndex": null,
+                    "partId": "BodyText/Section0",
+                    "pageNumber": null,
+                    "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+                    "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+                    "verificationStatus": "extracted_unreviewed"
+                  }
+                ],
+                "verificationStatus": "extracted_unreviewed",
+                "notes": [
+                  "HWP 표의 열 배치 시각 대조 미완료"
+                ]
+              },
+              {
+                "id": "condition-64",
+                "kind": "condition",
+                "profileField": "semesterGpa",
+                "operator": "gte",
+                "value": 3.56,
+                "unit": "평점",
+                "period": {
+                  "kind": "semester",
+                  "semester": "2026-1",
+                  "asOf": null
+                },
+                "gpaScale": 4,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944761",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+                    "sourceType": "attachment",
+                    "sectionIndex": null,
+                    "partId": "BodyText/Section0",
+                    "pageNumber": null,
+                    "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+                    "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+                    "verificationStatus": "extracted_unreviewed"
+                  }
+                ],
+                "verificationStatus": "extracted_unreviewed",
+                "notes": [
+                  "HWP 표의 열 배치 시각 대조 미완료"
+                ]
+              }
+            ],
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+                "sourceType": "attachment",
+                "sectionIndex": null,
+                "partId": "BodyText/Section0",
+                "pageNumber": null,
+                "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+                "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+                "verificationStatus": "extracted_unreviewed"
+              },
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+                "sourceType": "attachment",
+                "sectionIndex": null,
+                "partId": "BodyText/Section0",
+                "pageNumber": null,
+                "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+                "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+                "verificationStatus": "extracted_unreviewed"
+              },
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+                "sourceType": "attachment",
+                "sectionIndex": null,
+                "partId": "BodyText/Section0",
+                "pageNumber": null,
+                "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+                "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+                "verificationStatus": "extracted_unreviewed"
+              }
+            ],
+            "verificationStatus": "partially_reviewed"
+          },
+          {
+            "id": "exception-67",
+            "kind": "exception",
+            "when": {
+              "id": "manual-66",
+              "kind": "manual",
+              "profileField": null,
+              "operator": "manual_review",
+              "value": "※ 5년제 또는 6년제 전공을 하는 경우는 4학년생 신청 가능",
+              "unit": null,
+              "period": {
+                "kind": "unspecified",
+                "semester": null,
+                "asOf": null
+              },
+              "gpaScale": null,
+              "scheme": null,
+              "required": true,
+              "phase": "application",
+              "machineComparable": false,
+              "sourceEvidence": [
+                {
+                  "documentId": "notice-944761",
+                  "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                  "sourceType": "document",
+                  "sectionIndex": 0,
+                  "partId": null,
+                  "pageNumber": null,
+                  "quote": "※ 5년제 또는 6년제 전공을 하는 경우는 4학년생 신청 가능",
+                  "quoteSha256": "1bbf19d286de3a921dde924d1a6469882b6997fd22a70be7ee39275c4e41bb1e",
+                  "verificationStatus": "reviewed_against_source"
+                }
+              ],
+              "verificationStatus": "reviewed_against_source",
+              "notes": []
+            },
+            "override": null,
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "※ 5년제 또는 6년제 전공을 하는 경우는 4학년생 신청 가능",
+                "quoteSha256": "1bbf19d286de3a921dde924d1a6469882b6997fd22a70be7ee39275c4e41bb1e",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "needs_review",
+            "notes": [
+              "4학년 예외를 정규 4년제에게 적용하지 않음"
+            ]
+          },
+          {
+            "id": "manual-68",
+            "kind": "manual",
+            "profileField": null,
+            "operator": "manual_review",
+            "value": "※ 2027년도 1학기 성적증명서 및 2학기 등록서류를 제출할 수 없는 경우 신청 불가(복학생, 전학, 휴학, 해외 교환학생, 군입대 및 해외연수 예정자 등)",
+            "unit": null,
+            "period": {
+              "kind": "unspecified",
+              "semester": null,
+              "asOf": null
+            },
+            "gpaScale": null,
+            "scheme": null,
+            "required": true,
+            "phase": "application",
+            "machineComparable": false,
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "※ 2027년도 1학기 성적증명서 및 2학기 등록서류를 제출할 수 없는 경우 신청 불가(복학생, 전학, 휴학, 해외 교환학생, 군입대 및 해외연수 예정자 등)",
+                "quoteSha256": "1761e2885a630bb7ecca4779b9c3c520a97a643d9572abe8c58609f1730eb83b",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source",
+            "notes": []
+          },
+          {
+            "id": "group-71",
+            "kind": "group",
+            "operator": "OR",
+            "children": [
+              {
+                "id": "manual-69",
+                "kind": "manual",
+                "profileField": null,
+                "operator": "manual_review",
+                "value": "- 이공계 전문 학생(2026년 1학기 평점평균 기준 이상)으로 자기 전문분야에서 탁월한 능력이 있다고 판단되는 학생으로 대학교 총장의 추천을 받은 학생",
+                "unit": null,
+                "period": {
+                  "kind": "unspecified",
+                  "semester": null,
+                  "asOf": null
+                },
+                "gpaScale": null,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944761",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                    "sourceType": "document",
+                    "sectionIndex": 0,
+                    "partId": null,
+                    "pageNumber": null,
+                    "quote": "- 이공계 전문 학생(2026년 1학기 평점평균 기준 이상)으로 자기 전문분야에서 탁월한 능력이 있다고 판단되는 학생으로 대학교 총장의 추천을 받은 학생",
+                    "quoteSha256": "495d21c5bba86e23b932742435fbac036a24f786413932f16a7f0454790d47bb",
+                    "verificationStatus": "reviewed_against_source"
+                  }
+                ],
+                "verificationStatus": "reviewed_against_source",
+                "notes": []
+              },
+              {
+                "id": "manual-70",
+                "kind": "manual",
+                "profileField": null,
+                "operator": "manual_review",
+                "value": "- 학업성적이 우수(2026년 1학기 평점평균 기준 이상)하나 가정형편 때문에 학업에 곤란함을 겪는 학생으로 대학교 총장의 추천을 받은 학생",
+                "unit": null,
+                "period": {
+                  "kind": "unspecified",
+                  "semester": null,
+                  "asOf": null
+                },
+                "gpaScale": null,
+                "scheme": null,
+                "required": true,
+                "phase": "application",
+                "machineComparable": false,
+                "sourceEvidence": [
+                  {
+                    "documentId": "notice-944761",
+                    "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                    "sourceType": "document",
+                    "sectionIndex": 0,
+                    "partId": null,
+                    "pageNumber": null,
+                    "quote": "- 학업성적이 우수(2026년 1학기 평점평균 기준 이상)하나 가정형편 때문에 학업에 곤란함을 겪는 학생으로 대학교 총장의 추천을 받은 학생",
+                    "quoteSha256": "6f4bbb65e56218a734cdafdba7b6301c32badde501764e72f0fff03ce719110a",
+                    "verificationStatus": "reviewed_against_source"
+                  }
+                ],
+                "verificationStatus": "reviewed_against_source",
+                "notes": []
+              }
+            ],
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 이공계 전문 학생(2026년 1학기 평점평균 기준 이상)으로 자기 전문분야에서 탁월한 능력이 있다고 판단되는 학생으로 대학교 총장의 추천을 받은 학생",
+                "quoteSha256": "495d21c5bba86e23b932742435fbac036a24f786413932f16a7f0454790d47bb",
+                "verificationStatus": "reviewed_against_source"
+              },
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "- 학업성적이 우수(2026년 1학기 평점평균 기준 이상)하나 가정형편 때문에 학업에 곤란함을 겪는 학생으로 대학교 총장의 추천을 받은 학생",
+                "quoteSha256": "6f4bbb65e56218a734cdafdba7b6301c32badde501764e72f0fff03ce719110a",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ],
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청자격: - 2026년 12월 현재 기준 재학중인 대학교 1,2,3학년생으로서",
+            "quoteSha256": "2b3112ca28bfbc1177bcd5ef31006d44dbb77067985914fe854be1fc8cf3cf22",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청자격: - 2026년 12월 현재 기준 재학중인 대학교 1,2,3학년생으로서",
+            "quoteSha256": "2b3112ca28bfbc1177bcd5ef31006d44dbb77067985914fe854be1fc8cf3cf22",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 2026년 12월 31일 기준 만 27세 미만인 자(2000년 1월 1일 이후 출생자)",
+            "quoteSha256": "d15c58f8a9cd0686829de74e9ba898133f2b5cd6d8c88ee4745c55f84e8c0f18",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "BodyText/Section0",
+            "pageNumber": null,
+            "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+            "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+            "verificationStatus": "extracted_unreviewed"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "BodyText/Section0",
+            "pageNumber": null,
+            "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+            "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+            "verificationStatus": "extracted_unreviewed"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+            "sourceType": "attachment",
+            "sectionIndex": null,
+            "partId": "BodyText/Section0",
+            "pageNumber": null,
+            "quote": "4.5 만점\n4.3 만점\n4.0 만점\n평점평균 기준\n4.0 이상\n3.82 이상\n3.56 이상",
+            "quoteSha256": "9eea6c3ac7dd22c36a2865df1d69ff7e423a8ba9e4bfb0bfdb4b5e39cf8009a0",
+            "verificationStatus": "extracted_unreviewed"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "※ 5년제 또는 6년제 전공을 하는 경우는 4학년생 신청 가능",
+            "quoteSha256": "1bbf19d286de3a921dde924d1a6469882b6997fd22a70be7ee39275c4e41bb1e",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "※ 2027년도 1학기 성적증명서 및 2학기 등록서류를 제출할 수 없는 경우 신청 불가(복학생, 전학, 휴학, 해외 교환학생, 군입대 및 해외연수 예정자 등)",
+            "quoteSha256": "1761e2885a630bb7ecca4779b9c3c520a97a643d9572abe8c58609f1730eb83b",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 이공계 전문 학생(2026년 1학기 평점평균 기준 이상)으로 자기 전문분야에서 탁월한 능력이 있다고 판단되는 학생으로 대학교 총장의 추천을 받은 학생",
+            "quoteSha256": "495d21c5bba86e23b932742435fbac036a24f786413932f16a7f0454790d47bb",
+            "verificationStatus": "reviewed_against_source"
+          },
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "- 학업성적이 우수(2026년 1학기 평점평균 기준 이상)하나 가정형편 때문에 학업에 곤란함을 겪는 학생으로 대학교 총장의 추천을 받은 학생",
+            "quoteSha256": "6f4bbb65e56218a734cdafdba7b6301c32badde501764e72f0fff03ce719110a",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ],
+        "verificationStatus": "partially_reviewed"
+      },
+      "continuationConditions": null,
+      "requiredDocuments": [
+        {
+          "name": "장학금 신청지원서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(1) 장학금 신청지원서 : 본 재단 홈페이지에서 다운로드",
+              "quoteSha256": "e5a9be4b9d2298c4d9f9a5c445d5165eb476b9650c430f655a743780f8972e6d",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "자기소개서 및 학업계획서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(2) 자기소개서 및 학업계획서 : 본 재단 홈페이지에서 다운로드",
+              "quoteSha256": "03cb8e782293cc40c091ac90279ee5844c8b3248261f6f4095e9187395c5b1a2",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "2026-1 성적증명서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(3) 성적증명서 1부 - 신청지원하는 시점의 직전학기(2026년도 1학기) 성적증명서",
+              "quoteSha256": "8bdc93d19217dee9fba735b5b7cc47e2a4af85ee96b8c61510c8ed352de6d0d4",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "해당자 증명서",
+          "required": null,
+          "conditionNote": "해당 학생에 한함",
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(4) 기초생활수급자증명서, 차상위계층증명서, 한부모증명서, 장애인증명서",
+              "quoteSha256": "3cb077b1a34364b205d4594d95a493f23a3eed1c215915fd24552276f2d6cd36",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "지방세 세목별 과세증명서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(5) 부모 및 학비 부담자의 2026년도분 지방세 세목별 과세증명서<재산세> 1부",
+              "quoteSha256": "c9c524addff6bef1030c5ef7d63159be1c56844a0acb8157eeab7085b5fbe425",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "주민등록등본 또는 가족관계증명서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(6) 주민등록등본 혹은 가족관계증명서 1부(주민등록번호는 앞 6자리만)",
+              "quoteSha256": "e5b5eda7d8a0bb3295b217f5e423d5bba56c29cb52fdeb404e0ac067ac82ee1e",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "총장 추천/직인",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(7) 대학교 총장의 추천서 1부",
+              "quoteSha256": "396bd5ec5406153104da2597a4f497fa30ae15c26f565cee94459294c8d2a38b",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "name": "개인정보 수집 및 이용 동의서",
+          "required": true,
+          "conditionNote": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015777/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "BodyText/Section0",
+              "pageNumber": null,
+              "quote": "(8) 개인정보 수집 및 이용 동의서",
+              "quoteSha256": "52743354675da723322c8135c43cbf9cf8a7121c53977dc0018674525865aa10",
+              "verificationStatus": "extracted_unreviewed"
+            }
+          ],
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944761",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 선발인원: 800명",
+          "quoteSha256": "fcf4ed8bef8f9c65aae1cafb64955c096f935e5e7d2d552bf8d06b111a1d3919",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "partially_reviewed",
+      "completenessStatus": "partial",
+      "missingInformation": [
+        "HWP 표 배치 및 전체 예외의 추가 검토",
+        "정량 기준 이외 추천·학업 곤란 판단",
+        "우편 마감 시각 미명시"
+      ],
+      "attachmentIds": [
+        "attachment-1015776",
+        "attachment-1015777"
+      ],
+      "notes": [
+        "지원서의 평점 입력란 4.5 표기는 선발요강의 다른 만점 지원자 기준을 없애는 근거가 아님",
+        "양식의 신상 입력칸은 CampusBuddy 프로필 필수 항목으로 복제하지 않음"
+      ],
+      "decisionPolicy": {
+        "allowPositiveDecision": false,
+        "missingFieldResult": "unknown",
+        "requiresAllMandatoryConditions": true,
+        "requiresConfirmedWindow": true,
+        "selectionNotGuaranteed": true
+      }
+    }
+  ]
+}

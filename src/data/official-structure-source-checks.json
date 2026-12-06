@@ -1,0 +1,162 @@
+{
+  "checkedAt": "2026-12-05T16:32:42.752Z",
+  "robotsUrl": "https://www.yonsei.ac.kr/robots.txt",
+  "minimumIntervalMs": 1600,
+  "requestCount": 27,
+  "documents": [
+    {
+      "documentId": "notice-943527",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/943527/artclView.do",
+      "checkedAt": "2026-12-05T16:32:02.591Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "81d73d070b80f6202c838c1929dba0bc7f81babf09abc2e95ae113d2db86bf09"
+    },
+    {
+      "documentId": "scholarship-guide",
+      "sourceUrl": "https://www.yonsei.ac.kr/sc/292/subview.do",
+      "checkedAt": "2026-12-05T16:32:04.222Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "a627632728f0c663d055a055026b22abd1368e83b801feeeff0173e891ecd588"
+    },
+    {
+      "documentId": "notice-944800",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+      "checkedAt": "2026-12-05T16:32:05.812Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "c83d5a3808871fe691bb9fec86d2b53c2e16a940b0f6be26d24917be50bb0c3a"
+    },
+    {
+      "documentId": "notice-944731",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+      "checkedAt": "2026-12-05T16:32:07.410Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "6b3089f5c4a14fa7b6a5baf4bd7697c6fa4645e3a160016efe899dc96638c85d"
+    },
+    {
+      "documentId": "notice-944799",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+      "checkedAt": "2026-12-05T16:32:09.011Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "dc889904150f3a940ded78bc0b24d256a9cd7ff6f684493a42011b593dcf3933"
+    },
+    {
+      "documentId": "notice-944798",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+      "checkedAt": "2026-12-05T16:32:10.620Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "7e7a798d539efb4fdd054fb2ab9234cddc419e9439841b26fc155ad792aae563"
+    },
+    {
+      "documentId": "notice-944780",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+      "checkedAt": "2026-12-05T16:32:12.230Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "294392d2439c77d376234d453eda6709961cd61a2367015f71e00d80d78aa77e"
+    },
+    {
+      "documentId": "notice-944779",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+      "checkedAt": "2026-12-05T16:32:13.840Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "aeb17960b363f78faaf322f16fc38e1d347c011b0a142d32c203b54ba85284d2"
+    },
+    {
+      "documentId": "notice-944772",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+      "checkedAt": "2026-12-05T16:32:15.440Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "3c4045ebcbb46103fdc0e9ee9df71ce8325e699a323601e8b14a1b7a2ba59e4b"
+    },
+    {
+      "documentId": "notice-944768",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+      "checkedAt": "2026-12-05T16:32:17.038Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "3703dc50f1cfeb059878e9979e4498d3ec543e4f988e399c5a53f6187ecc0134"
+    },
+    {
+      "documentId": "notice-944761",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+      "checkedAt": "2026-12-05T16:32:18.638Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "8cfa992c50d1f9190f38be8522295446d2b7887b654a53ef50ec216e52f8c870"
+    },
+    {
+      "documentId": "calendar-2026-2",
+      "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "checkedAt": "2026-12-05T16:32:20.359Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "178c20f63ba45f00f7e88008a885f5ee8d0e8e9e5bbfb90cbb5fd99e120f45cc"
+    },
+    {
+      "documentId": "notice-943876",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+      "checkedAt": "2026-12-05T16:32:21.950Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "0980d331cfa90de740b5bf94bd38a8f3d5843fcdd04d8ac125d19067577ef747"
+    },
+    {
+      "documentId": "notice-944360",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+      "checkedAt": "2026-12-05T16:32:23.458Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "dd43d4687d3c3d70d28a192e0dc8def28ea119e58832b4bf94298ace64a135a1"
+    },
+    {
+      "documentId": "notice-944806",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+      "checkedAt": "2026-12-05T16:32:25.158Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "5740c990c174ad6e1376d9a77881365a752cd3434c0b9eb1d0164b22606b9c24"
+    },
+    {
+      "documentId": "notice-943747",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/943747/artclView.do",
+      "checkedAt": "2026-12-05T16:32:26.700Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "8143217d555f78a4379afcc2a58cec50bfc988abeb1f5334a567f5a745056680"
+    },
+    {
+      "documentId": "calendar-2027-1",
+      "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "checkedAt": "2026-12-05T16:32:28.292Z",
+      "status": "checked",
+      "titleMatches": true,
+      "sectionsMatch": true,
+      "sectionsSha256": "367089ee94c5c03221b1b40520e84a4c3566e294dfe8d47df7496b3ae7c95e4d"
+    }
+  ],
+  "sourceDatasetSha256": "b920428ae2debac199c3edf880cf9197de5a2117be99b395a8006be4d2653f2c"
+}

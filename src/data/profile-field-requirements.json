@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "scope": "설계 메타데이터만 제공. 사용자 프로필·증빙파일을 수집/저장하지 않음",
+  "fields": [
+    {
+      "field": "semesterGpa",
+      "label": "학기 평점",
+      "dataType": "{semester, value: number, scale: number}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-scholarship-guide",
+        "scholarship-notice-944731",
+        "scholarship-notice-944799",
+        "scholarship-notice-944761"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": [
+        "평점과 만점을 같은 학기/누적 기준으로 묶어 입력",
+        "단순 비례 환산 금지"
+      ]
+    },
+    {
+      "field": "semesterCredits",
+      "label": "직전 학기 이수 학점",
+      "dataType": "{semester, earned: number}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-scholarship-guide"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "campus",
+      "label": "캠퍼스",
+      "dataType": "신촌 | 국제 | 미래",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731"
+      ],
+      "sensitivity": "low",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "degreeLevel",
+      "label": "학위 구분",
+      "dataType": "학부 | 대학원",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731"
+      ],
+      "sensitivity": "low",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "enrollmentStatus",
+      "label": "학적 상태",
+      "dataType": "학기별 재학/휴학/수료/입학예정 등; 원문 혼합 표기는 수동 확인",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731",
+        "scholarship-notice-944799",
+        "scholarship-notice-944798",
+        "scholarship-notice-944768",
+        "scholarship-notice-944761"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "yearLevel",
+      "label": "학년",
+      "dataType": "{semester, year: integer}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731",
+        "scholarship-notice-944761"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "college",
+      "label": "소속 단과대학",
+      "dataType": "{semester, value: string}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "cumulativeGpa",
+      "label": "누적 평점",
+      "dataType": "{throughSemester, value: number, scale: number}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": [
+        "평점과 만점을 같은 학기/누적 기준으로 묶어 입력",
+        "단순 비례 환산 금지"
+      ]
+    },
+    {
+      "field": "financialAidBracket",
+      "label": "학자금 지원구간",
+      "dataType": "{semester, scheme: legacy_numeric_0_10, value: integer}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731",
+        "scholarship-notice-944768"
+      ],
+      "sensitivity": "sensitive_financial",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": [
+        "2027 가·나·다·라·마 구간을 종전 숫자 구간으로 자동 변환하지 않음"
+      ]
+    },
+    {
+      "field": "plannedSemesterCredits",
+      "label": "수강 예정 학점",
+      "dataType": "{semester, planned: number}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944731"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "economicSupportCategory",
+      "label": "경제적 지원 유형",
+      "dataType": "선택형: 기초생활수급자 | 차상위복지급여수급자 | 해당없음 | 응답안함",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944799"
+      ],
+      "sensitivity": "sensitive_financial",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "specialProgramTargetConfirmed",
+      "label": "특수 장학사업 대상 확인 여부",
+      "dataType": "boolean | unknown; 세부 출생/이탈 이력 저장 안 함",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944798"
+      ],
+      "sensitivity": "highly_sensitive_optional",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "expectedGraduationMonth",
+      "label": "졸업 예정 연월",
+      "dataType": "YYYY-MM | unknown",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944779"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "nationalWorkApplied",
+      "label": "국가근로 선행 신청 여부",
+      "dataType": "{semester, value: boolean}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944768"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "semesterPercentile",
+      "label": "직전 학기 백분위",
+      "dataType": "{semester, value: number(0..100)}",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944768"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "workCampusAvailability",
+      "label": "근로 가능 캠퍼스",
+      "dataType": "array<신촌 | 국제>",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944768"
+      ],
+      "sensitivity": "low",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "receivedWorkInvitation",
+      "label": "학생지원팀 신청 안내 수신 여부",
+      "dataType": "boolean (전화번호 자체 수집 안 함)",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944768"
+      ],
+      "sensitivity": "academic",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    },
+    {
+      "field": "ageOnReferenceDate",
+      "label": "기준일 만 나이",
+      "dataType": "{referenceDate, age: integer}; 생년월일 대신 선택 입력",
+      "inputRequirement": "선택 입력; 해당 공고를 검토할 때만 필요한 필드 요청",
+      "usedBy": [
+        "scholarship-notice-944761"
+      ],
+      "sensitivity": "personal",
+      "missingBehavior": "unknown; 충족으로 간주하지 않음",
+      "notes": []
+    }
+  ],
+  "notRequested": [
+    "학번",
+    "이름",
+    "전화번호",
+    "정확한 생년월일",
+    "주소",
+    "계좌번호",
+    "가족 실명",
+    "증빙 서류 업로드"
+  ],
+  "notYetNeeded": [
+    "누적 이수 학점: 현재 정량 조건 없음",
+    "학과/전공: 현재 단과대학 또는 수동 예외만 확인됨",
+    "2027 지원구간: 정책 변경 안내이며 자격 조건 확정 안 됨"
+  ]
+}

@@ -1,0 +1,2670 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T16:32:42.752Z",
+  "sourceDatasetSha256": "b920428ae2debac199c3edf880cf9197de5a2117be99b395a8006be4d2653f2c",
+  "datasetType": "academic-events",
+  "records": [
+    {
+      "id": "event-fe5fb37cb495f91b",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 휴학 접수 시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-03",
+      "endDate": "2026-08-03",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "03 (Mon) : 2026-2학기 휴학 접수 시작",
+          "quoteSha256": "b97e84e18de8cd695421d031112e9861d0053de139d2ad27e012053602c0be75",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-5db9581cd765d7f3",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-10",
+      "endDate": "2026-08-14",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "10 (Mon) ~ 14 (Fri) : 2026-2학기 수강신청",
+          "quoteSha256": "cd60953a91370a1c589d609db4b1ba172074700233ed233d29cf8d2141a8a0b4",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-025a3427dd641e3c",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 등록",
+      "category": "등록금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-21",
+      "endDate": "2026-08-27",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "21 (Fri) ~ 27 (Thu) : 2026-2학기 등록",
+          "quoteSha256": "a328e5b8fa4199d4676a091b8f858491fdb844ca4e49e218eee1082622584b74",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-f5ce4f8cdf29f413",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 복학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-24",
+      "endDate": "2026-08-24",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "24 (Mon) : 2026-2학기 복학 접수 마감",
+          "quoteSha256": "2c127542f3da6c5f7d0283d8be519ff7a8701e4780b135b0a4eee7061a4130b1",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-5ae4f8e56f44bb38",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 신입생 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-25",
+      "endDate": "2026-08-25",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "25 (Tue) : 2026-2학기 신입생 수강신청",
+          "quoteSha256": "5b0eedeb8cd6ee667083addd133f05f73c3e1bce6e588ad3e2521512643fefe6",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-f82d2999b3f8d09f",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 2차 복학생 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-27",
+      "endDate": "2026-08-27",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Thu) : 2026-2학기 2차 복학생 수강신청",
+          "quoteSha256": "4d347352cf77f840f4264b9c57710c931ad5e6f2cc5e3cc4a6e84f23b2d5e1e2",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-c17492d4695e947a",
+      "documentId": "calendar-2026-2",
+      "title": "학위수여식",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-08-28",
+      "endDate": "2026-08-28",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "28 (Fri) : 학위수여식",
+          "quoteSha256": "b2049ee2fb83a1311604030fc855f6dd5517033235486cd24a25ab66ce53147f",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-d06d0ee75cc0258a",
+      "documentId": "calendar-2026-2",
+      "title": "개강",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-09-01",
+      "endDate": "2026-09-01",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "01 (Tue) : 개강",
+          "quoteSha256": "a56582a4510ebad2b256764cf4b78dd7876346a1dcb5839cf487d24a9291ff14",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 9월September",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-565b747bd8274ee5",
+      "documentId": "calendar-2026-2",
+      "title": "수강신청 확인 및 변경",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-09-03",
+      "endDate": "2026-09-07",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "03 (Thu) ~ 07 (Mon) : 수강신청 확인 및 변경",
+          "quoteSha256": "be6d7888a2bbb8307ddcd7edc8a64bf1825ba9be485c0ecd0aaa43af141bde2b",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 9월September",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-419794febe82d5eb",
+      "documentId": "calendar-2026-2",
+      "title": "2026-2학기 추가등록",
+      "category": "등록금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-09-10",
+      "endDate": "2026-09-14",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "10 (Thu) ~ 14 (Mon) : 2026-2학기 추가등록",
+          "quoteSha256": "914b53af3b197e8ada3bf6a93d9d61f46f7459d2488d1701b86cc9396dd4f223",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 9월September",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-da6e25dcca16dba1",
+      "documentId": "calendar-2026-2",
+      "title": "미등록자 일반휴학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-09-14",
+      "endDate": "2026-09-14",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "14 (Mon) : 미등록자 일반휴학 접수 마감",
+          "quoteSha256": "d805e4cceb546ff836eba09b5b32b83bbd0492039911638e8e01c06eceef1508",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 9월September",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-5cbd13332afb99b1",
+      "documentId": "calendar-2026-2",
+      "title": "조기졸업 신청",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-09-14",
+      "endDate": "2026-09-18",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "14 (Mon) ~ 18 (Fri) : 조기졸업 신청",
+          "quoteSha256": "09589e18234c40a5ee22b069841cded4786918e795c662ebb7cfdb979faa7a0d",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 9월September",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-155c02063a6d8c5e",
+      "documentId": "calendar-2026-2",
+      "title": "수강철회",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-10-13",
+      "endDate": "2026-10-15",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "13 (Tue) ~ 15 (Thu) : 수강철회",
+          "quoteSha256": "3d8d49ccbb97633f464d3f771b132b65dc5e89e93b60481fbb872db2a4fae17d",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 10월October",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-ea956a9db2335f2a",
+      "documentId": "calendar-2026-2",
+      "title": "중간시험",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-10-20",
+      "endDate": "2026-10-26",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "20 (Tue) ~ 26 (Mon) : 중간시험",
+          "quoteSha256": "222cfa5840d12658b91b08cb5342b7c7d142b3ede50215e7dbb27cb76f608870",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 10월October",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-42d4d95f6e425048",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 캠퍼스내 소속변경 신청",
+      "category": "전공 신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2026-10-27",
+      "endDate": "2026-11-02",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Tue) ~ 02 (Mon) : 2027-1학기 캠퍼스내 소속변경 신청",
+          "quoteSha256": "8a209fb461f73cfc2793114737d24835e1bdfc38f1c4716f40ea9c29f2b9a13b",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Tue) ~ 02 (Mon) : 2027-1학기 캠퍼스내 소속변경 신청",
+          "quoteSha256": "8a209fb461f73cfc2793114737d24835e1bdfc38f1c4716f40ea9c29f2b9a13b",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 10월October",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-802530512a7ac09c",
+      "documentId": "calendar-2026-2",
+      "title": "학기 2/3선, 일반휴학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-13",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "13 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
+          "quoteSha256": "e96d1ca9e576deb1bf464e47ed0bd6cc070ff480bdab95fb8c6f9679d20dae19",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 11월November",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-0b744bce9f164b90",
+      "documentId": "calendar-2026-2",
+      "title": "질병휴학 접수시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-11-16",
+      "endDate": "2026-11-16",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "16 (Mon) : 질병휴학 접수시작",
+          "quoteSha256": "41ec1d155ff8a9b5ad2f8246c663aa9a7e04b8b1128a3539fcb73596facfe9de",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 11월November",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-8cdf51471bd57093",
+      "documentId": "calendar-2026-2",
+      "title": "2027학년도 캠퍼스간 소속변경 신청",
+      "category": "전공 신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-30",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "24 (Tue) ~ 30 (Mon) : 2027학년도 캠퍼스간 소속변경 신청",
+          "quoteSha256": "0c0c03222292ba01123fec10427ad2548b1b8f304e057160569e7cb6f904c24d",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 11월November",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-ec4e90799c2efd72",
+      "documentId": "calendar-2026-2",
+      "title": "학기말 시험",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-21",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Tue) ~ 21 (Mon) : 학기말 시험",
+          "quoteSha256": "898f9d66be5720b7f16fba577a209bccfb0b9a18de51c73e8e99593d415952b5",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 12월December",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-fbf03fd471db0d8f",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 캠퍼스내 복수전공·융복합전공·융합심화전공 신청",
+      "category": "전공 신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-28",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Tue) ~ 28 (Mon) : 2027-1학기 캠퍼스내 복수전공·융복합전공·융합심화전공 신청",
+          "quoteSha256": "56da765c85648b5c923124d277e5e94dcaecf254f721a16c6919a44f956046c1",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 12월December",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-a6fd876c8c5a23b2",
+      "documentId": "calendar-2026-2",
+      "title": "겨울방학시작",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-22",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Tue) : 겨울방학시작",
+          "quoteSha256": "6b0fc2f94549533b35567b14da54653b80efb8197e2c6f58dd85d81e558f4448",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 12월December",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-c69fd3974f6b9552",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 복학 접수 시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-11",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 5,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "11 (Mon) : 2027-1학기 복학 접수 시작",
+          "quoteSha256": "15e67d5c89ce4e4028deb8832a583865b8716d36946439570d206d05278d0f83",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 1월January",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-4fd919aceb499347",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 휴학 접수 시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-01",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "01 (Mon) : 2027-1학기 휴학 접수 시작",
+          "quoteSha256": "1d53d4491107b7627943d94c6884af9c5a4de1053d83f21c772ab93d537ec7d4",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-b71592c5cf520d06",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-19",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 19 (Fri) : 2027-1학기 수강신청",
+          "quoteSha256": "e7b7285d19082369049d79365bcf1e2985f3587f77d8830526c9676d624f3e27",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 19 (Fri) : 2027-1학기 수강신청",
+          "quoteSha256": "e7b7285d19082369049d79365bcf1e2985f3587f77d8830526c9676d624f3e27",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-422be449ea76064e",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 졸업신청(1차)",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-26",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
+          "quoteSha256": "fe379f28ccc75b01dca8a922287ca3052535cce08efddc012d65d154fb15625a",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
+          "quoteSha256": "fe379f28ccc75b01dca8a922287ca3052535cce08efddc012d65d154fb15625a",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-cd097baf5f180a7d",
+      "documentId": "calendar-2026-2",
+      "title": "졸업예배",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2027-02-21",
+      "endDate": "2027-02-21",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "21 (Sun) : 졸업예배",
+          "quoteSha256": "3a14f75ad3ae6c93ed0bd5f566ef9d2cfe4d02329c868cfada98f4d1b1193b72",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "21 (Sun) : 졸업예배",
+          "quoteSha256": "3a14f75ad3ae6c93ed0bd5f566ef9d2cfe4d02329c868cfada98f4d1b1193b72",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-79a2a67018a02393",
+      "documentId": "calendar-2026-2",
+      "title": "학위수여식, 2027-1학기 복학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-22",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Mon) : 학위수여식, 2027-1학기 복학 접수 마감",
+          "quoteSha256": "8ab0be1155e9e8afa575c53d403a09bb4e132ccae969bed687b54b8ecc611ddd",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Mon) : 학위수여식, 2027-1학기 복학 접수 마감",
+          "quoteSha256": "8ab0be1155e9e8afa575c53d403a09bb4e132ccae969bed687b54b8ecc611ddd",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-ad69b7772af476c8",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 등록",
+      "category": "등록금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-02-22",
+      "endDate": "2027-02-26",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Mon) ~ 26 (Fri) : 2027-1학기 등록",
+          "quoteSha256": "395fce714e5d0196edb25719c6ad166f3f4bd7f4d812d9867894e479bde9a3a3",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Mon) ~ 26 (Fri) : 2027-1학기 등록",
+          "quoteSha256": "395fce714e5d0196edb25719c6ad166f3f4bd7f4d812d9867894e479bde9a3a3",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-251b527995f819a2",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 신입생 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-02-23",
+      "endDate": "2027-02-23",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "23 (Tue) : 2027-1학기 신입생 수강신청",
+          "quoteSha256": "334a8b4f96171f930f028ab93f9cb0b7573db7c6e329d78531a6774fcb3b064c",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "23 (Tue) : 2027-1학기 신입생 수강신청",
+          "quoteSha256": "334a8b4f96171f930f028ab93f9cb0b7573db7c6e329d78531a6774fcb3b064c",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-8927fd52f49092f7",
+      "documentId": "calendar-2026-2",
+      "title": "2027-1학기 2차 복학생 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-25",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "25 (Thu) : 2027-1학기 2차 복학생 수강신청",
+          "quoteSha256": "cab25867657911012417ba46a05c8fa2a13f73a633db42cb00b6df848afa100d",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "25 (Thu) : 2027-1학기 2차 복학생 수강신청",
+          "quoteSha256": "cab25867657911012417ba46a05c8fa2a13f73a633db42cb00b6df848afa100d",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2026년 2학기 · 2월February",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-9489da7f442cd708",
+      "documentId": "calendar-2027-1",
+      "title": "개강",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-03-02",
+      "endDate": "2027-03-02",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "02 (Tue) : 개강",
+          "quoteSha256": "3ec3f71f3eb0dc8d466e4e5af675a16282e74a8dfaac7c3e308a9dc8022bafb1",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 3월March",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-41858eca3ec03f98",
+      "documentId": "calendar-2027-1",
+      "title": "수강신청 확인 및 변경",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-03-04",
+      "endDate": "2027-03-08",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "04 (Thu) ~ 08 (Mon) : 수강신청 확인 및 변경",
+          "quoteSha256": "97233fa1844c7d7313b1f123d50335fb4377056cc74dda426dcf93189976a491",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 3월March",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-e676960ee506ce83",
+      "documentId": "calendar-2027-1",
+      "title": "2027-1학기 추가등록",
+      "category": "등록금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-03-10",
+      "endDate": "2027-03-12",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "10 (Wed) ~ 12 (Fri) : 2027-1학기 추가등록",
+          "quoteSha256": "ca8f0378b96acdf3bbe75a531e48b9751c570bd6f5c81e4a0334ef47debb30d5",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 3월March",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-a5e50e32f6881e0d",
+      "documentId": "calendar-2027-1",
+      "title": "미등록자 일반휴학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-15",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) : 미등록자 일반휴학 접수 마감",
+          "quoteSha256": "d24fc498a4959778b732514eb5a7b465d58c0cdb73ed1559730a95a393efc98e",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 3월March",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-a0d8fc71f2616c23",
+      "documentId": "calendar-2027-1",
+      "title": "조기졸업 신청",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-03-15",
+      "endDate": "2027-03-19",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Mon) ~ 19 (Fri) : 조기졸업 신청",
+          "quoteSha256": "53e6396bff4f7609a2c5e8987e8233087c58db08c343d7cebcb7bf082b546402",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 3월March",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-7bb20293b4ec1617",
+      "documentId": "calendar-2027-1",
+      "title": "수강철회",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-04-13",
+      "endDate": "2027-04-15",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "13 (Tue) ~ 15 (Thu) : 수강철회",
+          "quoteSha256": "3d8d49ccbb97633f464d3f771b132b65dc5e89e93b60481fbb872db2a4fae17d",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 4월April",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-244116e1b5e59ab1",
+      "documentId": "calendar-2027-1",
+      "title": "중간시험",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-04-20",
+      "endDate": "2027-04-26",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "20 (Tue) ~ 26 (Mon) : 중간시험",
+          "quoteSha256": "222cfa5840d12658b91b08cb5342b7c7d142b3ede50215e7dbb27cb76f608870",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 4월April",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-885049a404fc50c4",
+      "documentId": "calendar-2027-1",
+      "title": "2027-1학기 졸업신청(2차)",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-04-27",
+      "endDate": "2027-05-03",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Tue) ~ 03 (Mon) : 2027-1학기 졸업신청(2차)",
+          "quoteSha256": "676939a624bf90f3988b4f0b7759b74217535ee4bd5afdd95376fd67e552ef44",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Tue) ~ 03 (Mon) : 2027-1학기 졸업신청(2차)",
+          "quoteSha256": "676939a624bf90f3988b4f0b7759b74217535ee4bd5afdd95376fd67e552ef44",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 4월April",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-db81184dc240cfce",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 캠퍼스내 소속변경 신청",
+      "category": "전공 신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-04-27",
+      "endDate": "2027-05-04",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 2,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Tue) ~ 04 (Tue) : 2027-2학기 캠퍼스내 소속변경 신청",
+          "quoteSha256": "b93e9fdc0a4f3b47aff9a25c381f6adae0adc68f0ab0740a71e8df6ed25fa783",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Tue) ~ 04 (Tue) : 2027-2학기 캠퍼스내 소속변경 신청",
+          "quoteSha256": "b93e9fdc0a4f3b47aff9a25c381f6adae0adc68f0ab0740a71e8df6ed25fa783",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 4월April",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-5f323c28461632e8",
+      "documentId": "calendar-2027-1",
+      "title": "학기 2/3선, 일반휴학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-05-14",
+      "endDate": "2027-05-14",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "14 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
+          "quoteSha256": "50c1c0f52a13b9be39243255af5182a032b20a6c2dabb78c5d2284807b9533b4",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 5월May",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-cf9197fda04ce7d5",
+      "documentId": "calendar-2027-1",
+      "title": "질병휴학 접수시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-05-17",
+      "endDate": "2027-05-17",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 3,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "17 (Mon) : 질병휴학 접수시작",
+          "quoteSha256": "5797e77a231eee8397b62947d62ad3a3dfba0c82dc3a2f83c6dd7dd2b97996fc",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 5월May",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-c8df4e046ebf97bb",
+      "documentId": "calendar-2027-1",
+      "title": "2027-1학기 질병휴학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-06-01",
+      "endDate": "2027-06-01",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "01 (Tue) : 2027-1학기 질병휴학 접수 마감",
+          "quoteSha256": "e2d345ac2ff96e248c405feaf788069b4c78ab073cfad1ec1752c16b33fb75fc",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 6월June",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-0abc1de0f56dcfa8",
+      "documentId": "calendar-2027-1",
+      "title": "학기말 시험",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-06-15",
+      "endDate": "2027-06-21",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "15 (Tue) ~ 21 (Mon) : 학기말 시험",
+          "quoteSha256": "898f9d66be5720b7f16fba577a209bccfb0b9a18de51c73e8e99593d415952b5",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 6월June",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-b0f29db37926783c",
+      "documentId": "calendar-2027-1",
+      "title": "여름방학 시작",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-06-22",
+      "endDate": "2027-06-22",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Tue) : 여름방학 시작",
+          "quoteSha256": "6a9092c99033bff931fe77ab886feef85028157d091b912bf31c920e29a5fb27",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 6월June",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-68a3aead37378e91",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 캠퍼스내 복수전공 · 융복합전공 · 융합심화전공 신청",
+      "category": "전공 신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-06-22",
+      "endDate": "2027-06-28",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "22 (Tue) ~ 28 (Mon) : 2027-2학기 캠퍼스내 복수전공 · 융복합전공 · 융합심화전공 신청",
+          "quoteSha256": "5e94468a93cec2c7ec05f5c00090fd3ec4b52bd0f7abf7cf7e2c8fe2b688679d",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 6월June",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-98e2ae3ceb5b473a",
+      "documentId": "calendar-2027-1",
+      "title": "2027-1학기 졸업신청(최종)",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2027-06-29",
+      "endDate": "2027-07-06",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 4,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "29 (Tue) ~ 06 (Tue) : 2027-1학기 졸업신청(최종)",
+          "quoteSha256": "e3c9f41c498029ba9c79fd6caef898c8127de911a8b6898afba0147aa2c3c2fb",
+          "verificationStatus": "extracted_unreviewed"
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 5,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "29 (Tue) ~ 06 (Tue) : 2027-1학기 졸업신청(최종)",
+          "quoteSha256": "e3c9f41c498029ba9c79fd6caef898c8127de911a8b6898afba0147aa2c3c2fb",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 6월June",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-c310a8abb8abde4c",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 복학 접수 시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-07-12",
+      "endDate": "2027-07-12",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 5,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "12 (Mon) : 2027-2학기 복학 접수 시작",
+          "quoteSha256": "35578b425e980ecb9287b79d46a0558580007009110743ffbc21fb90395f64ca",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 7월July",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-b61c0f6cc149bfa7",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 휴학 접수 시작",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-02",
+      "endDate": "2027-08-02",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "02 (Mon) : 2027-2학기 휴학 접수 시작",
+          "quoteSha256": "b229669012792a44872e2c11d07361e5bf984768f94ff4d1066eb232e02eb572",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-37a2eb7da8208c61",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-09",
+      "endDate": "2027-08-13",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "09 (Mon) ~ 13 (Fri) : 2027-2학기 수강신청",
+          "quoteSha256": "7734fb10e5e57f8df1030447205fe1236f5d8bce1063c51f230c62b9e774e808",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-8a8826ef5fbb5884",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 졸업신청(1차)",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-09",
+      "endDate": "2027-08-27",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "09 (Mon) ~ 27 (Fri) : 2027-2학기 졸업신청(1차)",
+          "quoteSha256": "ac9fd99dfa5a22b39b2c49d887744ce08e70471b3d49629cec5d5f009e599712",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-4a2b8901eec8c990",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 등록",
+      "category": "등록금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-20",
+      "endDate": "2027-08-26",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "20 (Fri) ~ 26 (Thu) : 2027-2학기 등록",
+          "quoteSha256": "02d122999467651ee2142ae8f12b4f476efb4f1622b6c765d29d639a47d896b8",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-048521ae7f90e5bb",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 복학 접수 마감",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-23",
+      "endDate": "2027-08-23",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "23 (Mon) : 2027-2학기 복학 접수 마감",
+          "quoteSha256": "01fe35950d2af26f33c81da035a7587e4f15845086f16a771980399dadf6193c",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-7ec1259cca426783",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 신입생 및 1학년 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-24",
+      "endDate": "2027-08-24",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "24 (Tue) : 2027-2학기 신입생 및 1학년 수강신청",
+          "quoteSha256": "d1d0aad23dfd35785eb5039f3620e8db992bccc12d9545a43410319065a0f8e0",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-e87439be09456a01",
+      "documentId": "calendar-2027-1",
+      "title": "2027-2학기 2차 복학생 수강신청",
+      "category": "수강신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-2",
+      "startDate": "2027-08-26",
+      "endDate": "2027-08-26",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "26 (Thu) : 2027-2학기 2차 복학생 수강신청",
+          "quoteSha256": "8278f6d86b8a14d27ef3091cbb25d78976d31060872b3b71a5c8f1f5823b2326",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-a8a90824787d4b98",
+      "documentId": "calendar-2027-1",
+      "title": "학위수여식",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2027-08-27",
+      "endDate": "2027-08-27",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "calendar-2027-1",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 6,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "27 (Fri) : 학위수여식",
+          "quoteSha256": "a412ed1d4d21548660124252bd7176978202d04b022563c2078901102b7d95d0",
+          "verificationStatus": "extracted_unreviewed"
+        }
+      ],
+      "verificationStatus": "extracted_unreviewed",
+      "status": "needs_confirmation",
+      "supersedes": null,
+      "readyForPlanner": false,
+      "notes": [
+        "공식 월 제목: 2027년 1학기 · 8월August",
+        "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+      ]
+    },
+    {
+      "id": "event-121f3dc124f98007",
+      "documentId": "notice-944731",
+      "title": "2027년도 제35기 세아해암장학생 제출 마감",
+      "category": "장학금",
+      "campus": "신촌",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944731",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+          "quoteSha256": "4c84601a30962c96591140690d29b35f64ae41a39b37e68bf3b93575927bcded",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "시작일·마감 시각 미명시. 마감 당일 신청 가능으로 단정하지 않음"
+      ]
+    },
+    {
+      "id": "event-1e73d74f878c4f04",
+      "documentId": "notice-944799",
+      "title": "바로바로론 사랑나눔 장학금 (2026 하반기) 신청",
+      "category": "장학금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-12",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "공고의 지원 자격·대상 확인 필요. 기간 내라는 사실은 신청 자격/선발을 보장하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944799",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+          "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "이미지형 포스터 및 미확인 첨부 서식 2개",
+        "복학생·건축학과 등 예외 적용",
+        "시작·마감 시각 미명시"
+      ]
+    },
+    {
+      "id": "event-7dc977e2085afffa",
+      "documentId": "notice-944798",
+      "title": "IDH 제4차 북한배경대학생 어학교육지원 신청",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-15",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "공고의 지원 자격·대상 확인 필요. 기간 내라는 사실은 신청 자격/선발을 보장하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944798",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+          "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "이미지 포스터 QR 신청 경로 및 추가 조건",
+        "제출 서류 전체",
+        "시작·마감 시각"
+      ]
+    },
+    {
+      "id": "event-1f841b5a1594d86e",
+      "documentId": "notice-944779",
+      "title": "2027 삼성드림클래스 대학생 멘토 신청",
+      "category": "학사일정",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-21",
+      "startTime": "08:00",
+      "endTime": "22:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "공고의 지원 자격·대상 확인 필요. 기간 내라는 사실은 신청 자격/선발을 보장하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944779",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944779/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "2026.12.01.(화) 08:00 ~ 12.21(월) 22:00",
+          "quoteSha256": "44e0ffde02cfdbd7dcf5bfef22317d10aed50f751d18e97e9d98e4f4d18f3f81",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "이미지형 선발공고 미추출",
+        "재단 홈페이지의 전체 조건·신청방법·제출서류"
+      ]
+    },
+    {
+      "id": "event-01b372d2de421bcd",
+      "documentId": "notice-944772",
+      "title": "2027-1 1차 국가근로장학금 신청",
+      "category": "장학금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2026-11-24",
+      "endDate": "2027-01-07",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "공고의 지원 자격·대상 확인 필요. 기간 내라는 사실은 신청 자격/선발을 보장하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944772",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+          "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "이미지형 PDF 신청 안내 본문 미추출",
+        "성적·지원구간·개별 대상자 조건",
+        "제출 서류 상세"
+      ]
+    },
+    {
+      "id": "event-aeeb79b6853a54a9",
+      "documentId": "notice-944768",
+      "title": "2026 겨울 국가근로 희망근로지 1차 신청",
+      "category": "장학금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-겨울",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-03",
+      "startTime": "15:00",
+      "endTime": "14:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "공고의 지원 자격·대상 확인 필요. 기간 내라는 사실은 신청 자격/선발을 보장하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944768",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+          "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "국가근로 선행 신청 자격 상세와 학적 상태 확인",
+        "개인 시간표·근로 중복·예외 및 최종 부서 배정"
+      ]
+    },
+    {
+      "id": "event-14eabe309baf517a",
+      "documentId": "notice-944761",
+      "title": "2027년도 제14기 운해장학생 신청",
+      "category": "장학금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-28",
+      "startTime": null,
+      "endTime": null,
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "공고의 지원 자격·대상 확인 필요. 기간 내라는 사실은 신청 자격/선발을 보장하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944761",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+          "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "HWP 표 배치 및 전체 예외의 추가 검토",
+        "정량 기준 이외 추천·학업 곤란 판단",
+        "우편 마감 시각 미명시"
+      ]
+    },
+    {
+      "id": "event-2af75931fed49f68",
+      "documentId": "notice-944772",
+      "title": "2027-1 1차 국가근로 서류제출·가구원 동의",
+      "category": "장학금",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2026-11-24",
+      "endDate": "2027-01-14",
+      "startTime": "09:00",
+      "endTime": "18:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944772",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "2. 서류제출 및 가구원 동의기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 14.(목) 18시까지",
+          "quoteSha256": "3eeb3f83692e332f1a36e0b44f27978dc2f698edbddd16436244520839069ad0",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "학생 신청 마감 1월7일과 다른 절차"
+      ]
+    },
+    {
+      "id": "event-2662bba6c98b2a2d",
+      "documentId": "notice-943876",
+      "title": "2027년 2월 졸업 신청 (학사학위수료자)",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-09-01",
+      "endDate": "2027-01-31",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "학사학위수료자",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-943876",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "2. 신청 기간: 2026. 9. 1.(화) 09:00 ~ 2027. 1. 31.(일) 17:00",
+          "quoteSha256": "1f39c52586cb68f45aca3e581d1de40dfcbcf7109484bd93d7359e2925e3ab4e",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "졸업 연도와 신청 학기를 동일시하지 않아 applicableSemester:null"
+      ]
+    },
+    {
+      "id": "event-aa261fab21258366",
+      "documentId": "notice-944360",
+      "title": "2027년 2월 학부 졸업 신청·변경 (2차)",
+      "category": "졸업",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": null,
+      "startDate": "2026-10-27",
+      "endDate": "2026-11-02",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944360",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "1. 졸업 신청 및 변경 기간(2차) : 2026. 10. 27.(화) 09:00 ~ 11. 2.(월) 17:00",
+          "quoteSha256": "842e5e8077a939f8433bbc58638c5d805bd5ceb5a6983f210269f0e428e1593f",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": []
+    },
+    {
+      "id": "event-89e59dae4a13e015",
+      "documentId": "notice-944806",
+      "title": "2027-1 캠퍼스내 복수전공 신청",
+      "category": "전공 신청",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2027-1",
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-28",
+      "startTime": "09:00",
+      "endTime": "17:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944806",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "2026.12.22.(화) 09:00 ~ 12.28.(월) 17:00",
+          "quoteSha256": "4adf0dcb1068f54721b20763b1c6e360d75af0d0c6a2b6eae76e05d08c6f2692",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "학사일정의 세 전공 통합 일정과 별도 절차. 서로 다른 제도로 통합하지 않음"
+      ]
+    },
+    {
+      "id": "event-e3db27de8a47b752",
+      "documentId": "notice-943527",
+      "title": "2026-2 일반휴학 신청·승인 (등록금 납부 여부 무관)",
+      "category": "휴학·복학",
+      "campus": "신촌·국제",
+      "degreeLevel": "학부",
+      "applicableSemester": "2026-2",
+      "startDate": "2026-08-03",
+      "endDate": "2026-09-14",
+      "startTime": "10:00",
+      "endTime": "17:00",
+      "timeZone": "Asia/Seoul",
+      "targetStudents": "신촌·국제캠퍼스 학부: 개인별 적용 대상 추가 확인",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-943527",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1013719/download.do",
+          "sourceType": "attachment",
+          "sectionIndex": null,
+          "partId": "page-1",
+          "pageNumber": 1,
+          "quote": "2026. 8. 3.(월) 10:00 ~ 등록금 납부 여부와 관계없이\n수업료 전액\n9. 14.(월) 17:00 휴학 신청 가능",
+          "quoteSha256": "4834252996e237de79113fa1c243168cab14adf30873f21e954b5b7cde982e44",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ],
+      "verificationStatus": "reviewed_against_source",
+      "status": "scheduled",
+      "supersedes": null,
+      "readyForPlanner": true,
+      "notes": [
+        "PDF 1쪽의 첫 표 행을 시각 대조. 다른 등록 상태·질병 예외 기간으로 확장하지 않음"
+      ]
+    }
+  ],
+  "unresolvedItems": [
+    {
+      "id": "housing-weekday-conflict",
+      "documentId": "notice-944780",
+      "reason": "2027.1.18.(금)/1.19.(토)의 요일 불일치 및 지급 절차별 복수 기한. 확정 일정 등록 보류",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944780",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "▶ 2027.1.18.(금) : 2027년 2월 중 지급",
+          "quoteSha256": "c252c81807164146044239c863a95100e2e2d2c350a000608400dbf45b9ffff4",
+          "verificationStatus": "needs_review"
+        },
+        {
+          "documentId": "notice-944780",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "* 2027.1.19.(토) 이후에 작성 시 장학금은 지급되지 않습니다.",
+          "quoteSha256": "038ff21252bcfb9ab96085512b1408a2446e1ca104f8474c359eaf558d149d33",
+          "verificationStatus": "needs_review"
+        }
+      ]
+    },
+    {
+      "id": "return-tuition-scope-conflict",
+      "documentId": "notice-943527",
+      "reason": "복학 PDF의 초과학기 등록 9월8~10일과 공통 학사일정 추가등록 9월10~14일은 대상별 차이 또는 충돌 가능. 일반 납부 기간으로 자동 대체하지 않음",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-943527",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1013718/download.do",
+          "sourceType": "attachment",
+          "sectionIndex": null,
+          "partId": "page-1",
+          "pageNumber": 1,
+          "quote": "※ 초과학기 학생은 복학 차수에 관계없이 추가 등록기간(2026. 9.8.(화)09:30~9.10.(목)17:00)에만 등록금을",
+          "quoteSha256": "643e00cf2061a7f82c45ea9c4d458be1258183fe8292be03dee880c70ecd1870",
+          "verificationStatus": "reviewed_against_source"
+        },
+        {
+          "documentId": "calendar-2026-2",
+          "sourceUrl": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "sourceType": "document",
+          "sectionIndex": 1,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "10 (Thu) ~ 14 (Mon) : 2026-2학기 추가등록",
+          "quoteSha256": "914b53af3b197e8ada3bf6a93d9d61f46f7459d2488d1701b86cc9396dd4f223",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    },
+    {
+      "id": "policy-tentative-window",
+      "documentId": "notice-944800",
+      "reason": "대학배정장학금 자유의 기간은 예정이며 연세장학금 모집 기간이 아님. 확정 일정 등록 안 함",
+      "sourceEvidence": [
+        {
+          "documentId": "notice-944800",
+          "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+          "sourceType": "document",
+          "sectionIndex": 0,
+          "partId": null,
+          "pageNumber": null,
+          "quote": "- 신청 기간: 2026. 12. 22.(화) ~ 2027. 1. 15.(금) (예정)",
+          "quoteSha256": "91d7b29354b86cae6924ae0286e91a063b01b130a1ca8299828ec594225d6f3f",
+          "verificationStatus": "reviewed_against_source"
+        }
+      ]
+    }
+  ]
+}
