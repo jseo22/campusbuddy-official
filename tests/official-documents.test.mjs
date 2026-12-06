@@ -22,7 +22,7 @@ test('saved dataset passes schema validation and contains real new bodies', () =
 });
 test('both semester calendar views exist and are not copies', () => {
   const calendars=documents.filter(d=>d.category==='학사일정');
-  assert.deepEqual(calendars.map(d=>d.applicableSemester).sort(),['2026-2','2027-1']);
+  assert.deepEqual(calendars.map(d=>d.applicableSemester).sort(),['2026-1','2026-2','2027-1','2027-2']);
   assert.notDeepEqual(calendars[0].sections,calendars[1].sections);
   for(const d of calendars) assert.ok(d.sections.every(s=>s.heading.includes(d.applicableSemester.replace('-','년 ')+'학기')));
 });

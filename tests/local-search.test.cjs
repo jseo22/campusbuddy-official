@@ -22,7 +22,7 @@ test('unsupported campus, graduate rules and unrelated topics do not borrow unde
 const {requestedSemester,searchCoverage}=require('../.test-local/lib/local-search.js');
 const {browserEvidence,validateBrowserAnswer}=require('../.test-local/lib/browser-rag.js');
 const now=new Date('2026-12-06T01:00:00+09:00');
-test('all saved documents, paragraphs and attachments are indexed',()=>assert.deepEqual(searchCoverage,{documents:27,sections:67,attachments:47}));
+test('all saved documents, paragraphs and attachments are indexed',()=>assert.deepEqual(searchCoverage,{documents:41,sections:179,attachments:55}));
 test('seven categories return real source material',()=>{
  for(const [q,c]of [['장학금 종류','장학금'],['2027학년도 1학기 학사 일정','학사일정'],['복학 신청 방법','휴학·복학'],['수강신청 변경 방법','수강신청'],['졸업과 수료의 차이','졸업'],['복수전공 신청 방법','전공 신청'],['등록금 납부 방법','등록금']]){
  const a=searchOfficialDocuments(q,'신촌·국제',now);assert.equal(a.status,'answered',q);assert.ok(a.excerpts.some(e=>e.category===c),q);
@@ -55,5 +55,7 @@ test('application RAG cannot select cancellation instead of application',()=>{
 test('every saved document can be retrieved by its exact official title, with unchanged attachment metadata',()=>{
  const documents=require('../src/data/official-documents.json');let attachments=0;
  for(const d of documents){const a=searchOfficialDocuments(d.title,'신촌·국제',now);const e=a.excerpts.find(e=>e.documentId===d.id);assert.ok(e,d.id);assert.deepEqual(e.attachments,d.attachments||[]);attachments+=e.attachments.length;}
- assert.equal(attachments,47);
+ assert.equal(attachments,55);
 });
+
+test('period RAG offers only dated official lines and rejects a method-only selection',()=>{const q='2026학년도 2학기 캠퍼스내 복수전공 신청 기간은 지났나?';const r=searchOfficialDocuments(q,'신촌',now),chunks=browserEvidence(r,q);assert.ok(chunks.flatMap(c=>c.lines).some(t=>/2026.6.23/.test(t)));assert.ok(chunks.flatMap(c=>c.lines).every(t=>!/포탈서비스/.test(t)));const sample=chunks[0];assert.equal(validateBrowserAnswer('L1',[{...sample,text:'연세포탈서비스에서 신청합니다',lines:['연세포탈서비스에서 신청합니다']}],q),null);});

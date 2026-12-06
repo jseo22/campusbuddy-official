@@ -14,8 +14,8 @@ const cloned=()=>structuredClone([scholarships,events]);
 const record=id=>scholarships.records.find(r=>r.documentId===id);
 function nodes(node){if(!node)return[];return[node,...(node.children||[]).flatMap(nodes),...nodes(node.when),...nodes(node.override)];}
 test('JSON Schema and every quote/source reference validate against the frozen data',()=>{
- assert.deepEqual(validateStructuredDatasets(scholarships,events,context),{scholarships:10,events:67});
- assert.equal(documents.length,27);assert.equal(documents.reduce((n,d)=>n+d.sections.length,0),67);assert.equal(documents.reduce((n,d)=>n+(d.attachments?.length||0),0),47);
+ assert.deepEqual(validateStructuredDatasets(scholarships,events,context),{scholarships:10,events:74});
+ assert.equal(documents.length,41);assert.equal(documents.reduce((n,d)=>n+d.sections.length,0),179);assert.equal(documents.reduce((n,d)=>n+(d.attachments?.length||0),0),55);
  assert.equal(scholarships.sourceDatasetSha256,createHash('sha256').update(JSON.stringify(documents)).digest('hex'));
 });
 test('forged quote, URL, unsupported numeric threshold and unknown field fail validation',()=>{
@@ -55,8 +55,8 @@ test('missing conditions/unread attachments cannot yield complete positive eligi
  const[s,e]=cloned();s.records[2].completenessStatus='complete';assert.throws(()=>validateStructuredDatasets(s,e,context),/Incomplete/);
 });
 test('selected attachment signatures and extraction failures are recorded separately',()=>{
- assert.equal(attachments.length,47);assert.equal(attachments.filter(a=>a.downloadStatus==='downloaded').length,9);
- assert.equal(attachments.filter(a=>a.extractionStatus==='extracted').length,6);assert.equal(attachments.filter(a=>a.extractionStatus==='no_readable_text').length,3);
+ assert.equal(attachments.length,48);assert.equal(attachments.filter(a=>a.downloadStatus==='downloaded').length,12);
+ assert.equal(attachments.filter(a=>a.extractionStatus==='extracted').length,9);assert.equal(attachments.filter(a=>a.extractionStatus==='no_readable_text').length,3);
  const unread=attachments.find(a=>a.id==='attachment-1015830');assert.ok(unread.parts.every(p=>!p.text));assert.equal(unread.verificationStatus,'unreviewed');
  const[s,e]=cloned();s.records[1].sourceEvidence[0]={...s.records[1].sourceEvidence[0],sourceType:'attachment',sourceUrl:unread.sourceUrl,partId:'page-1',pageNumber:1};assert.throws(()=>validateStructuredDatasets(s,e,context),/Unread attachment/);
 });
@@ -73,7 +73,7 @@ test('publication dates, unknown semesters and related deadlines are not substit
  assert.equal(record('notice-944800').applicationStart,null);assert.equal(record('notice-944780').applicationDeadline,null);
 });
 test('unreviewed/cancelled events never become ready planner entries',()=>{
- assert.equal(events.records.filter(e=>e.readyForPlanner).length,22);
+ assert.equal(events.records.filter(e=>e.readyForPlanner).length,29);
  assert.ok(events.records.filter(e=>e.verificationStatus!=='reviewed_against_source').every(e=>!e.readyForPlanner));
  const[s,e]=cloned();e.records[0].readyForPlanner=true;assert.throws(()=>validateStructuredDatasets(s,e,context),/Unreviewed/);
  const[s2,e2]=cloned();const active=e2.records.find(e=>e.readyForPlanner);active.status='cancelled';assert.throws(()=>validateStructuredDatasets(s2,e2,context),/cancelled/);
@@ -82,7 +82,7 @@ test('STEP 22 date-only reviews retain provenance and do not enable planner auto
  const audit=JSON.parse(readFileSync(new URL('../src/data/personalization-data-review.json',import.meta.url),'utf8'));
  assert.equal(audit.previouslyReviewedReconfirmed,22);
  assert.equal(audit.additionalDateReviews.length,20);
- assert.equal(events.records.filter(e=>e.verificationStatus==='reviewed_against_source').length,42);
+ assert.equal(events.records.filter(e=>e.verificationStatus==='reviewed_against_source').length,49);
  for(const checked of audit.additionalDateReviews){const event=events.records.find(e=>e.id===checked.eventId);assert.equal(event.startDate,checked.startDate);assert.equal(event.endDate,checked.endDate);assert.equal(event.readyForPlanner,false);assert.ok(event.sourceEvidence.length);}
  assert.equal(audit.scholarshipReviews.length,3);
  assert.ok(audit.scholarshipReviews.every(s=>s.completenessStatus==='partial'&&s.remaining.length));

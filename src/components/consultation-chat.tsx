@@ -27,7 +27,7 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
     // A semester without a notice can still have a general procedure. Never reuse another semester's notice.
     const general=scopeResult(await retrieve(generalQuery(next),controller.signal),next,true);
     if(general.excerpts?.length){
-     if(result.retrieval?.status!=='available')result=general;
+     if(!result.excerpts?.length)result=general;
      else {const excerpts=[...(result.excerpts??[]),...(general.excerpts??[])].filter((e,i,all)=>all.findIndex(x=>x.url===e.url&&x.heading===e.heading)===i);result={...result,excerpts,sources:[...new Map(excerpts.map(e=>[e.url,{url:e.url,title:e.title}])).values()]};}
     }
    }

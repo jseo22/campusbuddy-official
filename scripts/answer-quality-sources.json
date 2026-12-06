@@ -1,0 +1,118 @@
+[
+  {
+    "id": "notice-943397",
+    "category": "전공 신청",
+    "applicableSemester": "2026-2",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944804",
+    "category": "전공 신청",
+    "applicableSemester": "2027-1",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "minor-guide",
+    "category": "전공 신청",
+    "applicableSemester": null,
+    "url": "https://www.yonsei.ac.kr/sc/384/subview.do",
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "title": "연세대학교 학사행정 · 부전공"
+  },
+  {
+    "id": "affiliation-guide",
+    "category": "전공 신청",
+    "applicableSemester": null,
+    "url": "https://www.yonsei.ac.kr/sc/378/subview.do",
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do",
+    "title": "연세대학교 학사행정 · 캠퍼스 내 소속변경"
+  },
+  {
+    "id": "notice-944304",
+    "category": "전공 신청",
+    "applicableSemester": "2027-1",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944304/artclView.do",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944702",
+    "category": "전공 신청",
+    "applicableSemester": "2027-1",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944702/artclView.do",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-943470",
+    "category": "등록금",
+    "applicableSemester": "2026-2",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "notice-944085",
+    "category": "등록금",
+    "applicableSemester": "2026-2",
+    "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+    "kind": "notice",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/254/subview.do"
+  },
+  {
+    "id": "calendar-2026-1",
+    "category": "학사일정",
+    "applicableSemester": "2026-1",
+    "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+    "kind": "academic-calendar",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/373/subview.do",
+    "title": "연세대학교 2026-1 학사일정",
+    "method": "POST",
+    "parameters": {
+      "kind": "preHalf",
+      "year": "2026",
+      "half": "second"
+    }
+  },
+  {
+    "id": "calendar-2027-2",
+    "category": "학사일정",
+    "applicableSemester": "2027-2",
+    "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+    "kind": "academic-calendar",
+    "campus": "신촌·국제",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/373/subview.do",
+    "title": "연세대학교 2027-2 학사일정",
+    "method": "POST",
+    "parameters": {
+      "year": "2027",
+      "half": "second",
+      "kind": ""
+    }
+  },
+  {
+    "id": "intra-major-guide",
+    "title": "연세대학교 학사행정 · 캠퍼스내 복수전공",
+    "category": "전공 신청",
+    "applicableSemester": null,
+    "kind": "general-guidance",
+    "campus": "신촌·국제",
+    "url": "https://www.yonsei.ac.kr/sc/383/subview.do",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/384/subview.do"
+  }
+]

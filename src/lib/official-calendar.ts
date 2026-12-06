@@ -1,3 +1,4 @@
+import documents from '../data/official-documents.json';
 import {academicEventData,scholarshipData,type AcademicEvent,type Scholarship,type Evidence} from './administrative-data';
 import {validDate,todayKst,categoryKey} from './calendar-utils';
 export type SourceRef={officialKind:'academic'|'scholarship';officialEventId:string};
@@ -38,13 +39,18 @@ export const sourceSnapshot=(source:OfficialPlanSource)=>JSON.stringify(source);
 export function eventPhase(event:Pick<AcademicEvent,'startDate'|'endDate'>,day=todayKst()) {
  return event.endDate<day?'past':event.startDate>day?'upcoming':'ongoing';
 }
+export function academicCategory(event:AcademicEvent){
+ const doc=documents.find(d=>d.id===event.documentId);
+ return doc?.category==='장학금'||/장학|국가근로|외부.*재단|멘토|어학.*지원|지원사업|IDH/.test(event.title)?'장학금':event.category;
+}
+export function isCoreAcademicEvent(event:AcademicEvent){return academicCategory(event)!=='장학금'&&/개강|종강|시험|고사|수강|휴학|복학|전공|소속변경|등록|납부|졸업|수료/.test(event.title);}
 export function homeUpcomingEvents(events:AcademicEvent[],day=todayKst()){
  const nextDate=(e:AcademicEvent)=>e.startDate<day?e.endDate:e.startDate;
- return events.filter(e=>!!academicSource(e)&&e.endDate>=day).sort((a,b)=>nextDate(a).localeCompare(nextDate(b))||a.id.localeCompare(b.id)).slice(0,3);
+ return events.filter(e=>isCoreAcademicEvent(e)&&!!academicSource(e)&&e.endDate>=day).sort((a,b)=>nextDate(a).localeCompare(nextDate(b))||a.id.localeCompare(b.id)).slice(0,4);
 }
 export type CalendarFilter={category?:string;semester?:string;period?:string;from?:string;to?:string;interestsOnly?:boolean;interests?:string[]};
 export function filterEvents(events:AcademicEvent[],filter:CalendarFilter,day=todayKst()) {
  if(filter.from&&!validDate(filter.from)||filter.to&&!validDate(filter.to)||filter.from&&filter.to&&filter.from>filter.to)return [];
  const periodMatches=(e:AcademicEvent)=>!filter.period||filter.period==='all'||(filter.period==='future'?e.endDate>=day:eventPhase(e,day)===filter.period);
- return events.filter(e=>(!filter.category||filter.category==='all'||categoryKey(e.category)===categoryKey(filter.category))&&(!filter.semester||filter.semester==='all'||(e.applicableSemester??'unknown')===filter.semester)&&(!filter.from||e.endDate>=filter.from)&&(!filter.to||e.startDate<=filter.to)&&(!filter.interestsOnly||filter.interests?.some(i=>categoryKey(i)===categoryKey(e.category)))&&periodMatches(e)).sort((a,b)=>a.startDate.localeCompare(b.startDate)||a.id.localeCompare(b.id));
+ return events.filter(e=>(!filter.category||filter.category==='all'||categoryKey(academicCategory(e))===categoryKey(filter.category))&&(!filter.semester||filter.semester==='all'||(e.applicableSemester??'unknown')===filter.semester)&&(!filter.from||e.endDate>=filter.from)&&(!filter.to||e.startDate<=filter.to)&&(!filter.interestsOnly||filter.interests?.some(i=>categoryKey(i)===categoryKey(e.category)))&&periodMatches(e)).sort((a,b)=>a.startDate.localeCompare(b.startDate)||a.id.localeCompare(b.id));
 }
