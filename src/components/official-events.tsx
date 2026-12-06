@@ -3,6 +3,8 @@ import {useEffect,useState} from 'react';
 import {academicEventData,type AcademicEvent} from '@/lib/administrative-data';
 import {academicSource,eventPhase,filterEvents,homeUpcomingEvents,type OfficialPlanSource} from '@/lib/official-calendar';
 import {scheduleCategories,studentScheduleOrder} from '@/lib/student-presentation';
+import {planForDocument} from '@/lib/smart-planner';
+import {PreparationButton} from './preparation-button';
 import {todayKst} from '@/lib/calendar-utils';
 import {hasOfficialTask} from '@/lib/planner-store';
 import {useLocalPlanner} from './use-local-planner';
@@ -16,7 +18,7 @@ export function AddOfficialButton({source}:{source:OfficialPlanSource|null}){
 }
 function EventCard({event,day}:{event:AcademicEvent;day:string}){
  const phase=eventPhase(event,day),source=academicSource(event);
- return <article className="official-event" aria-label={event.title}><div className="event-main"><div><h3>{event.title}</h3><p><time>{event.startDate}</time>{event.endDate!==event.startDate&&<> ~ <time>{event.endDate}</time></>} · {event.status==='cancelled'?'취소':source?(phase==='past'?'마감':phase==='ongoing'?'진행 중':'예정'):'날짜·대상 확인 필요'}</p></div><AddOfficialButton source={source}/></div><div className="event-links">{event.sourceEvidence[0]&&<a href={event.sourceEvidence[0].sourceUrl} target="_blank" rel="noreferrer">공식 안내 ↗</a>}</div></article>;
+ return <article className="official-event" aria-label={event.title}><div className="event-main"><div><h3>{event.title}</h3><p><time>{event.startDate}</time>{event.endDate!==event.startDate&&<> ~ <time>{event.endDate}</time></>} · {event.status==='cancelled'?'취소':source?(phase==='past'?'마감':phase==='ongoing'?'진행 중':'예정'):'날짜·대상 확인 필요'}</p></div><AddOfficialButton source={source}/></div><div className="event-links">{event.sourceEvidence[0]&&<a href={event.sourceEvidence[0].sourceUrl} target="_blank" rel="noreferrer">공식 안내 ↗</a>}</div>{planForDocument(event.documentId)&&<PreparationButton planId={planForDocument(event.documentId)!.id}/>}</article>;
 }
 export function OfficialEvents({compact=false}:{compact?:boolean}){
  const [day,setDay]=useState(''),[category,setCategory]=useState('all'),[semester,setSemester]=useState('all'),[period,setPeriod]=useState('future'),[from,setFrom]=useState(''),[to,setTo]=useState(''),[interestsOnly,setInterestsOnly]=useState(false);

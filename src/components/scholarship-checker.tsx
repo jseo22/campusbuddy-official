@@ -5,6 +5,8 @@ import {PROFILE_KEY,loadProfile,type Profile} from '@/lib/profile';
 import {evaluateScholarship} from '@/lib/scholarship-eligibility';
 import './scholarship-checker.css';
 import {studentConditions,studentComparisons,studentMissingFields,scholarshipLinks,hasStudentInformation} from '@/lib/student-presentation';
+import {PreparationButton} from './preparation-button';
+import {planForDocument} from '@/lib/smart-planner';
 import {AddOfficialButton} from './official-events';
 import {scholarshipSource} from '@/lib/official-calendar';
 
@@ -31,7 +33,7 @@ export function ScholarshipChecker() {
  const links=scholarshipLinks(r);
  return <article key={r.id} className="scholarship-card" aria-label={r.scholarshipName}><h3>{r.scholarshipName}</h3>{group==='recruitment'&&<p className="period-chip" data-period={result.period.status}>{periodLabels[result.period.status]}{r.applicationStart?.date||r.applicationDeadline?.date?` · ${r.applicationStart?.date??'시작일 확인 필요'} ~ ${r.applicationDeadline?.date??'마감일 확인 필요'}`:''}</p>}
  {!!comparison.length&&<p className="scholarship-comparison">{comparison.some(c=>c.status==='unsatisfied')?'맞지 않는 항목이 있어요':'입력한 항목은 조건에 맞아요'} · 최종 자격 확인 필요</p>}
- <div className="scholarship-card-actions"><AddOfficialButton source={scholarshipSource(r)}/></div><details><summary>상세 정보 보기</summary><p>{types[r.recordType]}{r.applicableSemester?' · '+r.applicableSemester:''}</p>
+ <div className="scholarship-card-actions">{planForDocument(r.documentId)&&<PreparationButton planId={planForDocument(r.documentId)!.id}/>}<AddOfficialButton source={scholarshipSource(r)}/></div><details><summary>상세 정보 보기</summary><p>{types[r.recordType]}{r.applicableSemester?' · '+r.applicableSemester:''}</p>
  {conditions.length>0&&<section className="student-conditions"><h4>지원 대상·신청 조건</h4>{conditions.map((block,i)=><div key={i}>{block.heading&&<p className="condition-heading">{block.heading}</p>}<ul>{block.lines.map((line,j)=><li key={j}>{line}</li>)}</ul></div>)}</section>}
  {r.applicationMethod?.text&&<section><h4>신청 방법</h4><p>{r.applicationMethod.text}</p></section>}
  {!!r.requiredDocuments.length&&<section><h4>제출 서류</h4><ul>{r.requiredDocuments.map((d,i)=><li key={i}>{d.name}{d.conditionNote?' — '+d.conditionNote:''}</li>)}</ul></section>}

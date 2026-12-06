@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": 1,
+  "source": "curated-stored-official-evidence",
+  "plans": [
+    {
+      "id": "prep-notice-944731",
+      "documentId": "notice-944731",
+      "scholarshipId": "scholarship-notice-944731",
+      "title": "2027년도 제35기 세아해암장학생",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+      "applicableSemester": "2027-1",
+      "officialStart": null,
+      "officialDeadline": {
+        "date": "2026-12-06",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944731",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+            "quoteSha256": "4c84601a30962c96591140690d29b35f64ae41a39b37e68bf3b93575927bcded",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "eligibility",
+          "title": "공고의 지원 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "title",
+              "sectionIndex": null,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "2027년도 제35기 세아해암장학생 추천(신촌캠퍼스, ~12/6까지)",
+              "quoteSha256": "24acb67b7c1637b65382524b4e7bfdc056a7ee7612d309e35141a28545572786",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": null
+        },
+        {
+          "id": "document-0",
+          "title": "자기소개서 작성",
+          "type": "writing",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "가. 자기소개서",
+              "quoteSha256": "708512f14b90337e747544f3ecf2c4a95050e1a6c032a19453681aa415aee963",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 4,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do"
+        },
+        {
+          "id": "document-1",
+          "title": "포토에세이 작성",
+          "type": "writing",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "나. 포토에세이",
+              "quoteSha256": "aa400f138821733808362d7efe412b27402674633250a5cc8a8b575b3bf23d75",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 4,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do"
+        },
+        {
+          "id": "document-2",
+          "title": "과학탐구활동 실행 이력서 작성",
+          "type": "writing",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "다. 과학탐구활동 실행 이력서",
+              "quoteSha256": "78a32d5b9a7c62655dc11876f285829c1be2760ec53dfe1e17351fdbac686a0f",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 4,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do"
+        },
+        {
+          "id": "document-3",
+          "title": "재단 공식 프로그램 참석 확약서 작성",
+          "type": "document",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "라. 재단 공식 프로그램 참석 확약서",
+              "quoteSha256": "164090a1274774a518df1106cbe0587450945ecbcd9ede8d31d3dad77c5a243f",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do"
+        },
+        {
+          "id": "document-4",
+          "title": "개인정보 제공 및 사용 동의서 작성",
+          "type": "document",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "마. 개인정보 제공 및 사용 동의서",
+              "quoteSha256": "198575a5db83f9ccd57f207c31f2e9d07cb93cedd0768909bb516abb0c03740d",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do"
+        },
+        {
+          "id": "submit",
+          "title": "신청 서류를 스캔·압축하여 이메일 제출",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944731",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+              "quoteSha256": "4c84601a30962c96591140690d29b35f64ae41a39b37e68bf3b93575927bcded",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": {
+            "date": "2026-12-06",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944731",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)",
+                "quoteSha256": "4c84601a30962c96591140690d29b35f64ae41a39b37e68bf3b93575927bcded",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [
+            "eligibility",
+            "document-0",
+            "document-1",
+            "document-2",
+            "document-3",
+            "document-4"
+          ],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944731/artclView.do",
+          "detail": "7. 지원방법: 2026. 12. 6.(일)까지 scholar2@yonsei.ac.kr로 제출 (이메일 제목: [세아해암_학번_학과_이름]으로 제출 필수)"
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944799",
+      "documentId": "notice-944799",
+      "scholarshipId": "scholarship-notice-944799",
+      "title": "바로바로론 사랑나눔 장학금 (2026 하반기)",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+      "applicableSemester": null,
+      "officialStart": {
+        "date": "2026-12-09",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+            "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "officialDeadline": {
+        "date": "2026-12-12",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944799",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+            "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "eligibility",
+          "title": "공고의 지원 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "- 국내 4년제 대학교 재학생으로서, 26-1학기 성적의 평균이 3.8/4.5점 이상",
+              "quoteSha256": "e95a920bdda0af1bb4821e0767777bd3c42e517e6cf860c5f851e6cd5fce3270",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": null
+        },
+        {
+          "id": "document-0",
+          "title": "자기소개서 작성",
+          "type": "writing",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "① 자기소개서 (파일명 : 1_자기소개서)",
+              "quoteSha256": "80a177781c6a9c3649ea1ed2cb01f14d4e9efe1ad229ec91ca2ba1d054cdb88a",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 4,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do"
+        },
+        {
+          "id": "document-1",
+          "title": "개인정보 수집·이용 동의서 작성",
+          "type": "document",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "② 개인정보 수집·이용 동의서 (파일명 : 2_개인정보 수집·이용 동의서)",
+              "quoteSha256": "779fb2632722dd4bfa6b0eed391dce8b27b3c1ae2e9290cf6e12853d7cc2ef4c",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do"
+        },
+        {
+          "id": "document-2",
+          "title": "재학증명서 준비",
+          "type": "document",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "③ 재학증명서 (파일명 : 3_재학증명서)",
+              "quoteSha256": "17055bdfae43f6c621a2ff4d62d820c27cb699d41cdb0afaa6a936e623aeb91d",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do"
+        },
+        {
+          "id": "document-3",
+          "title": "성적증명서 준비",
+          "type": "document",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "④ 성적증명서 (파일명 : 4_성적증명서)",
+              "quoteSha256": "aff0f5d6dabcd7ae406ba31d660bb2976a8f6abf8480aa2fd3bec5d4209b9e17",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do"
+        },
+        {
+          "id": "document-4",
+          "title": "자격요건 증빙서류 준비",
+          "type": "document",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "⑤ 자격요건 증빙서류 – 건강보험 자격확인서 등 (파일명 : 5_자격요건증명서)",
+              "quoteSha256": "ca1bb451c21b1aca39a9560b5fed26a66a0d02964ef10db65fa4ae9225562870",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do"
+        },
+        {
+          "id": "document-5",
+          "title": "가족관계증명서 또는 주민등록등본 준비",
+          "type": "document",
+          "requirement": "conditional",
+          "condition": "부모님 명의 증빙인 경우",
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "※ 부모님 명의로 발급될 경우, 본인과 부모님의 관계가 명시된 가족관계증명서 or 주민등록등본과 함께 제출",
+              "quoteSha256": "59c1783ea4180ffae8161fc224cde6a95414e10e69af35e581004a70e8015e69",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do"
+        },
+        {
+          "id": "submit",
+          "title": "신청 서류를 스캔·압축하여 이메일 제출",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944799",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+              "sourceType": "attachment",
+              "sectionIndex": null,
+              "partId": "body",
+              "pageNumber": null,
+              "quote": "- 위 제출서류를 작성 및 스캔하여, PDF 형태로 변환 후 하나의 파일로 압축하여 이메일 제출",
+              "quoteSha256": "81cb5074c9df7e86ad371c5a171824534cfaadafc2fc15075ba79a22eb960675",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": {
+            "date": "2026-12-09",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+                "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "officialDeadline": {
+            "date": "2026-12-12",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944799",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944799/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "4. 신청기간: 2026.12.09 (수) ~ 12.12 (토)",
+                "quoteSha256": "90b54d70f1b0df16029e759b842a0d8d6f0feed8709c665b9bd69c5ccec100f0",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [
+            "eligibility",
+            "document-0",
+            "document-1",
+            "document-2",
+            "document-3",
+            "document-4",
+            "document-5"
+          ],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/1015826/download.do",
+          "detail": "- 위 제출서류를 작성 및 스캔하여, PDF 형태로 변환 후 하나의 파일로 압축하여 이메일 제출"
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944798",
+      "documentId": "notice-944798",
+      "scholarshipId": "scholarship-notice-944798",
+      "title": "IDH 제4차 북한배경대학생 어학교육지원",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+      "applicableSemester": null,
+      "officialStart": {
+        "date": "2026-12-01",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+            "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "officialDeadline": {
+        "date": "2026-12-15",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944798",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+            "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "eligibility",
+          "title": "공고의 지원 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944798",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "가. 북한 출생 북한이탈주민 대학생 (학부생, 휴학생, 졸업유예생 포함)",
+              "quoteSha256": "8ea06fd1fc14aaca223f18424b4873d41c3ad14c9260c6ea24d4a060031c32e0",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": null
+        },
+        {
+          "id": "submit",
+          "title": "포스터 QR코드로 온라인 신청서 작성",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944798",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "4. 신청방법: 첨부된 포스터 내 QR코드 스캔 후 온라인 신청서 작성",
+              "quoteSha256": "8e336787b867b7ed1ceb7884a5aa86eb0e1f4dda9cfe4ee3e8320d94a26a698a",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": {
+            "date": "2026-12-01",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+                "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "officialDeadline": {
+            "date": "2026-12-15",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944798",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "3. 신청기간: 2026년 12월 1일(화) ~ 12월 15일(화)",
+                "quoteSha256": "1db5db3b5f37da652c55e218732313743586b74e450a756b03c4abd6de5697cd",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [
+            "eligibility"
+          ],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+          "detail": "4. 신청방법: 첨부된 포스터 내 QR코드 스캔 후 온라인 신청서 작성"
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944780",
+      "documentId": "notice-944780",
+      "scholarshipId": "scholarship-notice-944780",
+      "title": "2026-2 주거안정장학금 지급요청",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+      "applicableSemester": "2026-2",
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "submit",
+          "title": "장학생 서약서·지급요청서 작성",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944780",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "장학생 서약서 및 지급요청서는 한국장학재단 홈페이지에서 작성하실 수 있으며, 자세한 작성 요령은 첨부 파일 참고해 주시기 바랍니다.",
+              "quoteSha256": "b6a6e8cb883d9b7500b17221e840e97fc3e9dccf6ba2034d202d721f30be55fd",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 1,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944780/artclView.do",
+          "detail": "장학생 서약서 및 지급요청서는 한국장학재단 홈페이지에서 작성하실 수 있으며, 자세한 작성 요령은 첨부 파일 참고해 주시기 바랍니다."
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944772",
+      "documentId": "notice-944772",
+      "scholarshipId": "scholarship-notice-944772",
+      "title": "2027-1 1차 국가근로장학금 신청",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+      "applicableSemester": "2027-1",
+      "officialStart": {
+        "date": "2026-11-24",
+        "time": "09:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944772",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+            "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "officialDeadline": {
+        "date": "2027-01-07",
+        "time": "18:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944772",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+            "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "submit",
+          "title": "안내된 방법으로 신청",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944772",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "3. 신청방법: 한국장학재단 홈페이지 및 모바일 어플을 이용하여 신청(첨부 파일 참고)",
+              "quoteSha256": "b12f37b05f96d61054158671e6a0bb1f5440a046e72d897e08f4b1bf20313dd0",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": {
+            "date": "2026-11-24",
+            "time": "09:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944772",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+                "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "officialDeadline": {
+            "date": "2027-01-07",
+            "time": "18:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944772",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "1. 학생신청기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 7.(목) 18시까지",
+                "quoteSha256": "48d4af0b2bce21a2a01ef3d87248ae969681a234cba63dc63fb05a1f2b23e124",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "detail": "3. 신청방법: 한국장학재단 홈페이지 및 모바일 어플을 이용하여 신청(첨부 파일 참고)"
+        },
+        {
+          "id": "additional-documents",
+          "title": "서류 제출·가구원 동의 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944772",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "2. 서류제출 및 가구원 동의기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 14.(목) 18시까지",
+              "quoteSha256": "3eeb3f83692e332f1a36e0b44f27978dc2f698edbddd16436244520839069ad0",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": {
+            "date": "2027-01-14",
+            "time": "18:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944772",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "2. 서류제출 및 가구원 동의기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 14.(목) 18시까지",
+                "quoteSha256": "3eeb3f83692e332f1a36e0b44f27978dc2f698edbddd16436244520839069ad0",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "detail": "2. 서류제출 및 가구원 동의기간: 2026. 11. 24.(화) 9시 ~ 2027. 1. 14.(목) 18시까지"
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944768",
+      "documentId": "notice-944768",
+      "scholarshipId": "scholarship-notice-944768",
+      "title": "2026 겨울 국가근로 희망근로지 1차 신청",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+      "applicableSemester": "2026-겨울",
+      "officialStart": {
+        "date": "2026-12-02",
+        "time": "15:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+            "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "officialDeadline": {
+        "date": "2026-12-03",
+        "time": "14:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944768",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+            "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "eligibility",
+          "title": "공고의 지원 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944768",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "1. 신청대상: 2026-2학기 한국장학재단 국가근로 신청자 중 직전 학기 성적 70점 이상 소득분위 0분위~9분위까지, 신촌캠퍼스 및 국제캠퍼스 근로 가능자",
+              "quoteSha256": "0952a00c8a1119e4554154c4b7a7f57160e742308e6cc4296385c3cc8aa98e1b",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": null
+        },
+        {
+          "id": "submit",
+          "title": "안내된 방법으로 신청",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944768",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "3. 신청방법: 학사포탈시스템(http://portal.yonsei.ac.kr) -> 학사정보시스템 -> 장학 -> 국가근로장학희망부서신청",
+              "quoteSha256": "e9f8c6009c3d2fdebe24d1807e3922350b348550f98ebc56977d4c8b28caabeb",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": {
+            "date": "2026-12-02",
+            "time": "15:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+                "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "officialDeadline": {
+            "date": "2026-12-03",
+            "time": "14:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944768",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "2. 신청기간: 2026. 12. 2.(수) 15:00 ~ 12. 3.(목) 14:00까지",
+                "quoteSha256": "2a32376471cf00f904731b02501fc9299f0ca32731b6215a4dc8d5e29bfd7fd9",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [
+            "eligibility"
+          ],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+          "detail": "3. 신청방법: 학사포탈시스템(http://portal.yonsei.ac.kr) -> 학사정보시스템 -> 장학 -> 국가근로장학희망부서신청"
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944761",
+      "documentId": "notice-944761",
+      "scholarshipId": "scholarship-notice-944761",
+      "title": "2027년도 제14기 운해장학생",
+      "category": "장학금",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+      "applicableSemester": null,
+      "officialStart": {
+        "date": "2026-11-30",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+            "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "officialDeadline": {
+        "date": "2026-12-28",
+        "time": null,
+        "timeZone": "Asia/Seoul",
+        "precision": "date",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944761",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+            "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "eligibility",
+          "title": "공고의 지원 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "4. 신청자격: - 2026년 12월 현재 기준 재학중인 대학교 1,2,3학년생으로서",
+              "quoteSha256": "2b3112ca28bfbc1177bcd5ef31006d44dbb77067985914fe854be1fc8cf3cf22",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": null
+        },
+        {
+          "id": "submit",
+          "title": "우편으로 신청 서류 제출",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944761",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "(우편 접수, 12월 28일자 우체국 소인까지 유효)",
+              "quoteSha256": "341d29b5988b05b104fd34ba16ffad0895e45e2909af030d883e0c4be883ca1a",
+              "verificationStatus": "reviewed_against_source"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": {
+            "date": "2026-11-30",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+                "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "officialDeadline": {
+            "date": "2026-12-28",
+            "time": null,
+            "timeZone": "Asia/Seoul",
+            "precision": "date",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944761",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "5. 신청기간: 2026.11.30.(월)~2026.12.28.(월)",
+                "quoteSha256": "e408667de90853506bb576b792e292ec60b9d66f27fb82a8ef05954865d2a880",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [
+            "eligibility"
+          ],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944761/artclView.do",
+          "detail": "(우편 접수, 12월 28일자 우체국 소인까지 유효)"
+        }
+      ]
+    },
+    {
+      "id": "prep-leave",
+      "documentId": "leave",
+      "scholarshipId": null,
+      "title": "일반휴학 준비",
+      "category": "휴학·복학",
+      "sourceUrl": "https://www.yonsei.ac.kr/sc/376/subview.do",
+      "applicableSemester": null,
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "check",
+          "title": "내 휴학 가능 학기 조회",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "leave",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/376/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 3,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "본인의 최대 휴학가능 학기 및 사용학기는 연세포탈시스템에서 조회 가능함",
+              "quoteSha256": "f332e09b7d4737acd1134484008223eac6efd294225e9beb9596ec091b3f1105",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/376/subview.do"
+        },
+        {
+          "id": "return",
+          "title": "반납할 장학금·도서 확인",
+          "type": "procedure",
+          "requirement": "conditional",
+          "condition": "반납할 장학금이나 미납도서가 있는 경우",
+          "sourceEvidence": [
+            {
+              "documentId": "leave",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/376/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 3,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "장학금과 미납도서 반납 후 휴학신청 할 수 있음",
+              "quoteSha256": "f6d0be267e0c5b81c6727214ad301919fd4d4470139cc930b6096dc1ae63e602",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/376/subview.do"
+        },
+        {
+          "id": "submit",
+          "title": "포탈에서 일반휴학 신청",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "leave",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/376/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청",
+              "quoteSha256": "5165407413463458a9aa785dc0fb6d563995b37e15b25ec988536645b443eaae",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 1,
+          "dependsOn": [
+            "check",
+            "return"
+          ],
+          "link": "https://www.yonsei.ac.kr/sc/376/subview.do"
+        }
+      ]
+    },
+    {
+      "id": "prep-return",
+      "documentId": "return",
+      "scholarshipId": null,
+      "title": "복학 신청 준비",
+      "category": "휴학·복학",
+      "sourceUrl": "https://www.yonsei.ac.kr/sc/377/subview.do",
+      "applicableSemester": null,
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "check",
+          "title": "해당 학기 복학·수강신청 일정 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "return",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/377/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "신청기간 : 매년 1월 중순~2월 간 또는 7월 중순~8월에 있으며, 1월 또는 7월초 학교 홈페이지 및 연세포탈시스템 휴/복학 공지사항을 통해 안내. 복학 일자에 따라 수강신청 및 등록기간이 달라짐",
+              "quoteSha256": "7e9312639f13557cd93737f2b70bf221a545bdbc2663ccd856688365d50678e9",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/377/subview.do"
+        },
+        {
+          "id": "submit",
+          "title": "포탈에서 복학 신청",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "return",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/377/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청",
+              "quoteSha256": "5165407413463458a9aa785dc0fb6d563995b37e15b25ec988536645b443eaae",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 1,
+          "dependsOn": [
+            "check"
+          ],
+          "link": "https://www.yonsei.ac.kr/sc/377/subview.do"
+        }
+      ]
+    },
+    {
+      "id": "prep-course-guide",
+      "documentId": "course-guide",
+      "scholarshipId": null,
+      "title": "수강신청 준비",
+      "category": "수강신청",
+      "sourceUrl": "https://www.yonsei.ac.kr/sc/276/subview.do",
+      "applicableSemester": null,
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "check",
+          "title": "마일리지와 대기순번 방식 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "course-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/276/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "교과목에 대한 학생의 요구를 반영하는 마일리지 수강신청과, 수강정원 초과교과목에 대한 대기순번제 수강신청을 병행 운영함",
+              "quoteSha256": "ef05f5d10bc0573a3ae51d3171fedaa50adb20f9a8efc73684bb9ce5cf87d538",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/276/subview.do"
+        },
+        {
+          "id": "choose",
+          "title": "희망 과목별 마일리지 배분",
+          "type": "procedure",
+          "requirement": "conditional",
+          "condition": "마일리지 선택제로 수강신청하는 경우",
+          "sourceEvidence": [
+            {
+              "documentId": "course-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/276/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 1,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "수강을 희망하는 정도 만큼 과목별로 마일리지를 배분",
+              "quoteSha256": "08641a6598bac156748dc4d324469393f08c1e09167d322c12796bad7a6538ff",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/276/subview.do"
+        },
+        {
+          "id": "result",
+          "title": "수강신청 결과 조회",
+          "type": "procedure",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "course-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/276/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 1,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "별도의 신청결과 조회 시간을 두어 추가 수강신청에 대비할 수 있도록 함",
+              "quoteSha256": "2ef31e455bdee9bbd5fffed6cdad8332aaa1d93f231a5b35136000c0ddad5663",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [
+            "choose"
+          ],
+          "link": "https://www.yonsei.ac.kr/sc/276/subview.do"
+        }
+      ]
+    },
+    {
+      "id": "prep-graduation-guide",
+      "documentId": "graduation-guide",
+      "scholarshipId": null,
+      "title": "졸업·수료 신청 준비",
+      "category": "졸업",
+      "sourceUrl": "https://www.yonsei.ac.kr/sc/379/subview.do",
+      "applicableSemester": null,
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "choose",
+          "title": "졸업·수료·졸업연기 중 신청 유형 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "graduation-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/379/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "8학기 이상 등록한 재학생은 수강신청 전 졸업, 수료 또는 졸업연기를 신청해야 하며, 신청을 하지 않으면 수강신청을 할 수 없음",
+              "quoteSha256": "c4525be6b0e0a48222f6ff13c988784f168e95c838e832cc0808da376087e9f3",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/379/subview.do"
+        },
+        {
+          "id": "major",
+          "title": "함께 인정받을 부전공·추가 전공 확인",
+          "type": "procedure",
+          "requirement": "conditional",
+          "condition": "해당 전공을 이수한 경우",
+          "sourceEvidence": [
+            {
+              "documentId": "graduation-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/379/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 1,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "부전공, 3전공, 마이크로 전공, 심화전공 이수자는 졸업 및 수료 신청 시 해당 전공을 신청하여야 하며(복수 부전공도 가능), 부전공, 3전공, 마이크로 전공, 심화전공을 신청하지 않으면 요건을 모두 충족하였어도 해당자격이 부여되지 않음",
+              "quoteSha256": "f374bdc9179a3b663681f4b34ed456862181c49e21af4f2df85f0dd59ff39f00",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/379/subview.do"
+        },
+        {
+          "id": "submit",
+          "title": "수강신청 전 졸업·수료 유형 신청",
+          "type": "submission",
+          "requirement": "conditional",
+          "condition": "8학기 이상 등록한 재학생",
+          "sourceEvidence": [
+            {
+              "documentId": "graduation-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/379/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "8학기 이상 등록한 재학생은 수강신청 전 졸업, 수료 또는 졸업연기를 신청해야 하며, 신청을 하지 않으면 수강신청을 할 수 없음",
+              "quoteSha256": "c4525be6b0e0a48222f6ff13c988784f168e95c838e832cc0808da376087e9f3",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 1,
+          "dependsOn": [
+            "choose",
+            "major"
+          ],
+          "link": "https://www.yonsei.ac.kr/sc/379/subview.do"
+        }
+      ]
+    },
+    {
+      "id": "prep-notice-944806",
+      "documentId": "notice-944806",
+      "scholarshipId": null,
+      "title": "2027-1 캠퍼스내 복수전공 준비",
+      "category": "전공 신청",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+      "applicableSemester": "2027-1",
+      "officialStart": {
+        "date": "2026-12-22",
+        "time": "09:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944806",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2026.12.22.(화) 09:00 ~ 12.28.(월) 17:00",
+            "quoteSha256": "4adf0dcb1068f54721b20763b1c6e360d75af0d0c6a2b6eae76e05d08c6f2692",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "officialDeadline": {
+        "date": "2026-12-28",
+        "time": "17:00",
+        "timeZone": "Asia/Seoul",
+        "precision": "minute",
+        "verificationStatus": "reviewed_against_source",
+        "sourceEvidence": [
+          {
+            "documentId": "notice-944806",
+            "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "sourceType": "document",
+            "sectionIndex": 0,
+            "partId": null,
+            "pageNumber": null,
+            "quote": "2026.12.22.(화) 09:00 ~ 12.28.(월) 17:00",
+            "quoteSha256": "4adf0dcb1068f54721b20763b1c6e360d75af0d0c6a2b6eae76e05d08c6f2692",
+            "verificationStatus": "reviewed_against_source"
+          }
+        ]
+      },
+      "partial": true,
+      "items": [
+        {
+          "id": "check",
+          "title": "지원 전공명과 지원 대상 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944806",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "※ 지원하는 전공(학과)명을 반드시 확인할 것",
+              "quoteSha256": "58fc36768298bd0af939f88d8e1959ec22fd9e8e295c0f32f1cc313febf52013",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do"
+        },
+        {
+          "id": "write",
+          "title": "지원동기·진로희망·학업계획서 작성",
+          "type": "writing",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944806",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청",
+              "quoteSha256": "5ddad609be1e58d91e99c82784aa67d73c36b6ea96bc7360ea4eb3f20bd3e71d",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 4,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do"
+        },
+        {
+          "id": "submit",
+          "title": "포탈에서 지원 전공 선택 후 신청",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "notice-944806",
+              "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청",
+              "quoteSha256": "5ddad609be1e58d91e99c82784aa67d73c36b6ea96bc7360ea4eb3f20bd3e71d",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": {
+            "date": "2026-12-22",
+            "time": "09:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944806",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "2026.12.22.(화) 09:00 ~ 12.28.(월) 17:00",
+                "quoteSha256": "4adf0dcb1068f54721b20763b1c6e360d75af0d0c6a2b6eae76e05d08c6f2692",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "officialDeadline": {
+            "date": "2026-12-28",
+            "time": "17:00",
+            "timeZone": "Asia/Seoul",
+            "precision": "minute",
+            "verificationStatus": "reviewed_against_source",
+            "sourceEvidence": [
+              {
+                "documentId": "notice-944806",
+                "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+                "sourceType": "document",
+                "sectionIndex": 0,
+                "partId": null,
+                "pageNumber": null,
+                "quote": "2026.12.22.(화) 09:00 ~ 12.28.(월) 17:00",
+                "quoteSha256": "4adf0dcb1068f54721b20763b1c6e360d75af0d0c6a2b6eae76e05d08c6f2692",
+                "verificationStatus": "reviewed_against_source"
+              }
+            ]
+          },
+          "leadDays": 1,
+          "dependsOn": [
+            "check",
+            "write"
+          ],
+          "link": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do"
+        }
+      ]
+    },
+    {
+      "id": "prep-tuition-guide",
+      "documentId": "tuition-guide",
+      "scholarshipId": null,
+      "title": "등록금 납부 준비",
+      "category": "등록금",
+      "sourceUrl": "https://www.yonsei.ac.kr/sc/393/subview.do",
+      "applicableSemester": null,
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "account",
+          "title": "포탈에서 가상계좌·등록금액 확인",
+          "type": "check",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "tuition-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/393/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "학사포탈시스템(https://portal.yonsei.ac.kr)을 통하여 가상계좌 및 등록금액을 확인하여 이체 실행",
+              "quoteSha256": "a8b7888ff7c6afa04581abe056b03e9a38e63939ea60cecb73b87323e237aefd",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/393/subview.do"
+        },
+        {
+          "id": "limit",
+          "title": "내 일일 이체 한도 확인",
+          "type": "check",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "tuition-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/393/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "등록금 총액을 정확하게 전액 입금 (금액을 나누어서 입금할 수 없으니, 반드시 미리 본인의 일일 이체 한도를 확인)",
+              "quoteSha256": "1a5c8fdbed0f383449b60bb19f28b976d911360f17ab35b836072cc7a8dbfd28",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://www.yonsei.ac.kr/sc/393/subview.do"
+        },
+        {
+          "id": "pay",
+          "title": "확인한 계좌로 등록금 전액 납부",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "tuition-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/393/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "등록금 총액을 정확하게 전액 입금 (금액을 나누어서 입금할 수 없으니, 반드시 미리 본인의 일일 이체 한도를 확인)",
+              "quoteSha256": "1a5c8fdbed0f383449b60bb19f28b976d911360f17ab35b836072cc7a8dbfd28",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 1,
+          "dependsOn": [
+            "account",
+            "limit"
+          ],
+          "link": "https://www.yonsei.ac.kr/sc/393/subview.do"
+        },
+        {
+          "id": "receipt",
+          "title": "포탈에서 등록금 납부 내역 확인",
+          "type": "procedure",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "tuition-guide",
+              "sourceUrl": "https://www.yonsei.ac.kr/sc/393/subview.do",
+              "sourceType": "document",
+              "sectionIndex": 3,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "연세포탈(https://portal.yonsei.ac.kr) 접속 → 학사정보시스템 → 로그인 → 학사행정 → 등록 → 등록금납부확인서 출력 → 해당 학년도 학기 선택 → 국문/영문선택 → 출력",
+              "quoteSha256": "264823db2074ef1030c7efed65cc0b5c805bd166ba8afa7effa9a60e1b501bb6",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [
+            "pay"
+          ],
+          "link": "https://www.yonsei.ac.kr/sc/393/subview.do"
+        }
+      ]
+    }
+  ]
+}
