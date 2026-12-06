@@ -1,0 +1,11 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {conciseAnswer}=require('../.test-local/lib/concise-answer.js');const {searchOfficialDocuments}=require('../.test-local/lib/local-search.js');
+const get=q=>conciseAnswer(searchOfficialDocuments(q,'신촌·국제'),q);
+test('method answers contain the real portal instruction, never a period or cancellation instruction',()=>{const r=get('복학 신청은 어디에서 해야 해?');assert.equal(r.length,1);assert.match(r[0].text,/신청방법.*포탈/);assert.doesNotMatch(r[0].text,/신청기간|취소/);});
+test('missing method does not promote unrelated mileage rules into an answer',()=>assert.deepEqual(get('수강신청을 변경하려면 어떻게 해야 해?'),[]));
+test('calendar answer preserves the source year and month next to the exact date line',()=>{const r=get('2026학년도 2학기 기말고사 기간은 언제야?');assert.match(r[0].heading,/2026.*12월/);assert.match(r[0].text,/15.*21.*학기말 시험/);});
+test('graduation comparison includes both definitions and the restriction in the source',()=>{const r=get('졸업과 수료의 차이는 뭐야?');assert.deepEqual(r.map(x=>x.heading),['졸업','수료']);assert.match(r[1].text,/취소.*없음/);});
+test('scholarship types are literal table labels, not personalized eligibility claims',()=>{const r=get('학부생이 받을 수 있는 장학금 종류');assert.ok(r[0].text.includes('장학금'));assert.ok(r[0].text.split('\n').length<=6);assert.doesNotMatch(r[0].text,/신청 가능/);});
+test('unsupported scope, unspecified admission type and absent semesters cannot become concise answers',()=>{for(const q of ['미래캠퍼스 장학금','대학원생 휴학 방법','일반휴학은 최대 몇 학기까지 가능해?','2030학년도 1학기 수강신청 기간은 언제야?'])assert.deepEqual(get(q),[]);});
+test('all displayed excerpts remain exact stored source text and official URLs',()=>{for(const q of ['복학 신청은 어디에서 해야 해?','졸업과 수료의 차이는 뭐야?','복수전공을 신청하려면 어떻게 해야 해?','다음 학기 등록금 납부 기간은 언제야?']){const result=searchOfficialDocuments(q,'신촌·국제');for(const answer of conciseAnswer(result,q)){assert.ok(result.excerpts.some(e=>e.url===answer.url&&e.text===answer.text||e.url===answer.url&&e.text.includes(answer.text)));assert.match(answer.url,/^https:\/\/[^/]*yonsei\.ac\.kr\//);}}});
+
+test('a general academic calendar question shows a short set of real schedule entries',()=>{const rows=get('2027학년도 1학기 학사 일정을 알려줘.');assert.equal(rows.length,3);assert.ok(rows.every(r=>r.heading.includes('2027')&&r.text.includes(':')));});

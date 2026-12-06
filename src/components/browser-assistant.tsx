@@ -4,13 +4,17 @@ import { BrowserModel, probeWebGPU, type ModelPhase, type WorkerPort } from "@/l
 import { MODES, type Result } from "@/lib/browser-ai/protocol";
 import { browserEvidence, validateBrowserAnswer, type BrowserEvidence, type CheckedBrowserAnswer } from "@/lib/browser-rag";
 import type { SearchAnswer } from "@/lib/ai-contract";
-import styles from "./browser-assistant.module.css";
+import "./browser-assistant.css";
+import {ExecutionPolicy} from "@/lib/browser-ai/execution-policy";
 
 type FileProgress = { loaded: number; total: number; done: boolean };
 const sec = (n: number | null) => n === null ? "—" : `${(n / 1000).toFixed(2)}초`;
 export function BrowserAssistant({ question, result }: { question: string; result: SearchAnswer | null }) {
   const modelRef = useRef<BrowserModel | null>(null);
   const alive = useRef(false);
+  const execution=useRef(new ExecutionPolicy());
+  const [confirm,setConfirm]=useState(false);
+  const [automatic,setAutomatic]=useState(true);
   const context = useRef<{ result: SearchAnswer; chunks: BrowserEvidence[] } | null>(null);
   const last = useRef<SearchAnswer | null>(null);
   const [phase, setPhase] = useState<ModelPhase>("idle");
@@ -41,7 +45,7 @@ export function BrowserAssistant({ question, result }: { question: string; resul
         const validated = snapshot ? validateBrowserAnswer(event.result.text, snapshot.chunks, event.result.question) : null;
         setDraft(""); setMetrics(event.result); setChecked(validated); setCheckedFor(snapshot?.result || null);
         setStatus(validated ? "원문 문장·숫자·출처 대조를 통과했습니다. 적용 맥락은 원문에서 확인하세요." : "AI 초안을 원문과 대조하지 못해 폐기했습니다. 아래 공식 검색 결과를 확인하세요.");
-      } else if (event.type === "error") { setDraft(""); setChecked(null); setError(event.message); setStatus("AI 실행 실패 · 공식 자료 검색은 계속 사용할 수 있어요."); }
+      } else if (event.type === "error") { setDraft(""); setChecked(null); setError(event.message); setStatus("AI를 실행하지 못했어요. 공식 검색 결과는 그대로 이용할 수 있어요."); const fallback=execution.current.failed(event.mode??""); if(fallback)queueMicrotask(()=>{if(alive.current&&execution.current.active)load(fallback);}); }
       else if (event.type === "cancelled") { setDraft(""); setStatus("AI 실행을 취소하고 모델 메모리를 해제했어요. 공식 검색 결과는 유지됩니다."); }
     });
     modelRef.current = model;
@@ -65,24 +69,16 @@ export function BrowserAssistant({ question, result }: { question: string; resul
     setEnabled(true); setMode(target); setFiles({}); setError(""); setChecked(null); setDraft(""); setMetrics(null); setStatus("모델을 준비하고 있습니다…"); last.current = null;
     void modelRef.current?.load(target);
   }
-  function cancel() { last.current = result; modelRef.current?.cancel(); }
+  function cancel() { execution.current.cancel(); last.current = result; modelRef.current?.cancel(); }
   const busy = phase === "loading" || phase === "generating";
-  return <section className={styles.panel} aria-label="브라우저 AI 안내">
-    <div className={styles.heading}><strong>선택형 브라우저 AI · 베타</strong><span>{MODES[mode].label}</span></div>
-    <p>공식 자료를 먼저 검색하고, AI는 관련 원문 문장을 골라 안내합니다. 개인 신청 자격은 판단하지 않아요. 활성화하면 모델 관련 파일 약 539MiB를 내려받을 수 있으며 캐시가 유지되면 재사용합니다.</p>
-    <div className={styles.actions}>
-      <button className="text-button" disabled={busy || gpu !== true || (enabled && phase === "ready" && mode === "webgpu-q8")} onClick={() => load("webgpu-q8")}>브라우저 AI 켜기 (WebGPU)</button>
-      <button className="text-button" disabled={busy || (enabled && phase === "ready" && mode === "wasm-q8")} onClick={() => load("wasm-q8")}>CPU 대체 사용 (WASM·Q8)</button>
-      {(enabled || busy) && <button className="text-button" onClick={() => { cancel(); setEnabled(false); }}>AI 끄기·메모리 해제</button>}
-      {busy && <button className="text-button" onClick={cancel}>AI 실행 취소</button>}
-    </div>
-    <p className={styles.note}>GPU adapter: {gpu === null ? "확인 중" : gpu ? "사용 가능" : "사용 불가 · WASM 대체 가능"}. WASM은 답변에 수십 초~수분이 걸릴 수 있어요. 모델을 받지 않아도 기본 검색은 동작합니다.</p>
-    <p role="status">{enabled && result && !browserEvidence(result).length ? result.retrieval?.message || "질문에 답할 공식 근거가 없어 AI를 호출하지 않습니다." : status}</p>
-    {phase === "loading" && <ul className={styles.files}>{Object.entries(files).map(([name, file]) => <li key={name}><span>{name} · {file.done ? "완료" : file.total ? `${(file.loaded / file.total * 100).toFixed(0)}%` : "준비 중"}</span><progress aria-label={`${name} 다운로드`} max={file.total || 1} value={file.done ? file.total || 1 : file.total ? file.loaded : undefined}/></li>)}</ul>}
-    {phase === "generating" && <div className={styles.draft}><strong>AI 초안 · 검증 전</strong><p aria-live="polite">{draft || "첫 토큰을 기다리는 중…"}</p><small>관련 문장 ID를 선택하는 중입니다. 완료 후 원문 문장과 출처를 조립하며, 확인하지 못한 초안은 폐기합니다.</small></div>}
-    {checked && checkedFor === result && <div className={styles.answer} aria-label="원문 대조를 통과한 AI 안내"><strong>공식 원문 문장으로 구성한 AI 안내</strong>{checked.lines.map((line, i) => <article key={i}><p>{line.text}</p><a href={line.url} target="_blank" rel="noreferrer">{line.title} · {line.heading} · 원문 ↗</a><small>자료 수집: {new Date(line.fetchedAt).toLocaleString("ko-KR", { timeZone: "Asia/Seoul" })}</small></article>)}<p>원문 일치는 질문 적합성·최신성·모든 예외 조건의 확인을 보장하지 않습니다. 일반 안내이며 해당 학기 공지를 확인하세요.</p></div>}
-    {metrics && checkedFor === result && <p className={styles.note}>실제 실행: {MODES[metrics.mode].label} · 로딩 {sec(metrics.loadMs)} · TTFT {sec(metrics.ttftMs)} · 생성 {sec(metrics.elapsedMs)} · 입력 {metrics.inputTokens ?? "—"}토큰</p>}
-    {error && <p role="alert" className={styles.error}>{error} WebGPU가 실패하면 CPU 대체 사용을 선택할 수 있어요.</p>}
-    <p className={styles.note}><a href="https://ai.google.dev/gemma/terms">Gemma 이용 조건</a> · <a href="https://ai.google.dev/gemma/prohibited_use_policy">사용 제한</a>. 질문과 근거는 브라우저 모델에서 처리하며 유료 AI API를 호출하지 않습니다.</p>
-  </section>;
+  const loaded=Object.values(files).reduce((n,f)=>n+f.loaded,0);
+  const total=Object.values(files).reduce((n,f)=>n+f.total,0);
+  const message=!enabled?'필요할 때 AI가 관련 공식 문장을 찾아드려요.':phase==='loading'?'AI를 준비하고 있어요.':phase==='generating'?'공식 자료에서 답변을 확인하고 있어요.':phase==='failed'?'AI를 실행하지 못했어요. 기본 검색을 이용해 주세요.':checked&&checkedFor===result?'공식 자료에서 찾은 안내예요.':phase==='ready'?'AI가 준비됐어요.': 'AI 실행을 멈췄어요.';
+  function start(){setConfirm(false);load(execution.current.begin(automatic,gpu,mode));}
+  return <section className="browser-assistant" aria-label="브라우저 AI 안내"><div className="ai-toolbar"><strong>AI로 확인하기</strong>{!busy&&<button className="text-button" onClick={()=>enabled?start():setConfirm(true)}>{enabled?'다시 확인':'AI 사용'}</button>}{busy&&<button className="text-button" onClick={cancel}>AI 실행 취소</button>}{enabled&&<button className="text-button" onClick={()=>{cancel();setEnabled(false);}}>AI 끄기</button>}</div><p role="status">{message}</p>
+  {confirm&&<div className="ai-consent"><p>처음에는 약 540MB를 다운로드해요. 기기에 따라 답변에 수십 초 이상 걸릴 수 있어요. 다운로드한 모델은 다음에도 재사용해요.</p><button className="primary" disabled={automatic&&gpu===null} onClick={start}>다운로드하고 시작</button> <button className="text-button" onClick={()=>setConfirm(false)}>취소</button></div>}
+  {phase==='loading'&&<div><progress aria-label="AI 준비 진행률" max={total||1} value={total?loaded:undefined}/><span>{total?Math.min(100,Math.round(loaded/total*100))+'%':'다운로드 준비 중'}</span></div>}
+  {checked&&checkedFor===result&&<div className="ai-checked" aria-label="원문 대조를 통과한 AI 안내">{checked.lines.map((line,i)=><article key={i}><p>{line.text}</p><a href={line.url} target="_blank" rel="noreferrer">공식 출처 ↗</a></article>)}</div>}
+  {error&&phase==='failed'&&<p role="alert">AI를 사용할 수 없어 공식 검색 결과로 안내해요. 다시 시도하거나 고급 설정에서 실행 방식을 바꿔 주세요.</p>}
+  <details><summary>고급 설정</summary><label>실행 방식 <select disabled={busy} value={automatic?'auto':mode} onChange={e=>{setAutomatic(e.target.value==='auto');if(e.target.value!=='auto')setMode(e.target.value as 'webgpu-q8'|'wasm-q8');}}><option value="auto">자동 선택</option><option value="webgpu-q8" disabled={gpu!==true}>WebGPU · Q8</option><option value="wasm-q8">WASM · Q8</option></select></label><p>GPU adapter: {gpu===null?'확인 중':gpu?'사용 가능':'미지원'}. 자동 선택은 GPU 실패 시 CPU로 다시 시도해요. CPU 실행은 수분이 걸릴 수 있어요.</p><p>{status}</p>{phase==='generating'&&<p>검증 전 선택 결과: {draft||'생성 중'}</p>}{metrics&&checkedFor===result&&<p>{MODES[metrics.mode].label} · 로딩 {sec(metrics.loadMs)} · 첫 응답 {sec(metrics.ttftMs)} · 생성 {sec(metrics.elapsedMs)}</p>}{error&&<p>{error}</p>}<ul>{Object.entries(files).map(([name,file])=><li key={name}>{name}: {file.done?'완료':file.total?Math.round(file.loaded/file.total*100)+'%':'준비 중'}</li>)}</ul><p>AI는 원문 문장을 선택해요. 원문 일치만으로 모든 조건과 최신성을 보장하지는 않아요. 질문과 공식 근거는 이 기기에서 처리해요.</p><p><a href="https://ai.google.dev/gemma/terms">Gemma 이용 조건</a> · <a href="https://ai.google.dev/gemma/prohibited_use_policy">사용 제한</a></p></details></section>;
 }

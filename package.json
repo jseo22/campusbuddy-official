@@ -17,7 +17,9 @@
     "test:rag": "tsc src/lib/local-search.ts src/lib/ollama-rag.ts src/lib/provider-config.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/ollama-rag.test.cjs",
     "test:browser": "tsc src/app/api/chat/route.ts src/lib/browser-rag.ts src/lib/browser-ai/client.ts --outDir .test-browser --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/browser-rag.test.cjs",
     "test:profile": "tsc src/lib/profile.ts --outDir .test-profile --module commonjs --target es2022 --skipLibCheck && node --test tests/profile.test.cjs",
-    "test:eligibility": "tsc src/lib/scholarship-eligibility.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/scholarship-eligibility.test.cjs"
+    "test:eligibility": "tsc src/lib/scholarship-eligibility.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/scholarship-eligibility.test.cjs",
+    "test:service": "tsc src/lib/planner-store.ts src/lib/official-calendar.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/service-integration.test.cjs",
+    "test:ux": "tsc src/lib/concise-answer.ts src/lib/browser-ai/execution-policy.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/concise-answer.test.cjs tests/execution-policy.test.cjs"
   },
   "dependencies": {
     "@huggingface/transformers": "4.3.2",
