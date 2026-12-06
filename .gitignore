@@ -151,3 +151,8 @@ vite.config.ts.timestamp-*
 .turbo
 .test-browser/
 .test-profile/
+
+# Local feedback responses (never commit)
+.local-data/
+.test-experience/
+.test-engagement/

@@ -1,0 +1,164 @@
+{
+  "executedAt": "2026-12-06T12:01:56.841Z",
+  "seoulDate": "söndag 6 december 2026",
+  "state": {
+    "intent": "major",
+    "semester": "2026-2",
+    "subtype": "캠퍼스내 복수전공",
+    "major": "경제학과",
+    "root": "2026-2 학기 신청 기간은 지났나?",
+    "stage": "ready",
+    "general": false,
+    "relative": false,
+    "campus": "신촌·국제"
+  },
+  "query": "2026학년도 2학기 캠퍼스내 복수전공 경제학과 2026-2 학기 신청 기간은 지났나? 신청 방법과 신청 기간",
+  "result": {
+    "status": "answered",
+    "mode": "documents",
+    "blocks": [],
+    "sources": [
+      {
+        "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+        "title": "연세대학교 2026-2 학사일정"
+      }
+    ],
+    "searchedAt": "2026-12-06T12:01:56.826Z",
+    "excerpts": [
+      {
+        "documentId": "calendar-2026-2",
+        "title": "연세대학교 2026-2 학사일정",
+        "heading": "2026년 2학기 · 8월August",
+        "text": "03 (Mon) : 2026-2학기 휴학 접수 시작\n10 (Mon) ~ 14 (Fri) : 2026-2학기 수강신청\n15 (Sat) : 광복절\n17 (Mon) : 대체 휴일\n21 (Fri) ~ 27 (Thu) : 2026-2학기 등록\n24 (Mon) : 2026-2학기 복학 접수 마감\n25 (Tue) : 2026-2학기 신입생 수강신청\n27 (Thu) : 2026-2학기 2차 복학생 수강신청\n28 (Fri) : 학위수여식",
+        "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+        "fetchedAt": "2026-12-05T15:38:07.027Z",
+        "category": "학사일정",
+        "kind": "academic-calendar",
+        "applicableSemester": "2026-2",
+        "publishedAt": null,
+        "updatedAt": null,
+        "attachments": [],
+        "warnings": [
+          "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+        ],
+        "scopeNote": null,
+        "periodStatus": "unknown",
+        "collectionRequest": {
+          "method": "POST",
+          "parameters": {
+            "year": "2026",
+            "half": "second",
+            "kind": ""
+          }
+        }
+      },
+      {
+        "documentId": "calendar-2026-2",
+        "title": "연세대학교 2026-2 학사일정",
+        "heading": "2026년 2학기 · 9월September",
+        "text": "01 (Tue) : 개강\n03 (Thu) : 교무위원회\n03 (Thu) ~ 07 (Mon) : 수강신청 확인 및 변경\n10 (Thu) ~ 14 (Mon) : 2026-2학기 추가등록\n14 (Mon) : 미등록자 일반휴학 접수 마감\n14 (Mon) ~ 18 (Fri) : 조기졸업 신청\n24 (Thu) ~ 26 (Sat) : 추석 연휴",
+        "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+        "fetchedAt": "2026-12-05T15:38:07.027Z",
+        "category": "학사일정",
+        "kind": "academic-calendar",
+        "applicableSemester": "2026-2",
+        "publishedAt": null,
+        "updatedAt": null,
+        "attachments": [],
+        "warnings": [
+          "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+        ],
+        "scopeNote": null,
+        "periodStatus": "unknown",
+        "collectionRequest": {
+          "method": "POST",
+          "parameters": {
+            "year": "2026",
+            "half": "second",
+            "kind": ""
+          }
+        }
+      },
+      {
+        "documentId": "calendar-2026-2",
+        "title": "연세대학교 2026-2 학사일정",
+        "heading": "2026년 2학기 · 10월October",
+        "text": "01 (Thu) : 교무위원회\n03 (Sat) : 개천절\n05 (Mon) : 대체 휴일\n07 (Wed) : 학기 1/3선\n09 (Fri) : 한글날\n13 (Tue) ~ 15 (Thu) : 수강철회\n20 (Tue) ~ 26 (Mon) : 중간시험\n27 (Tue) ~ 29 (Thu) : S/U평가 신청",
+        "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+        "fetchedAt": "2026-12-05T15:38:07.027Z",
+        "category": "학사일정",
+        "kind": "academic-calendar",
+        "applicableSemester": "2026-2",
+        "publishedAt": null,
+        "updatedAt": null,
+        "attachments": [],
+        "warnings": [
+          "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+        ],
+        "scopeNote": null,
+        "periodStatus": "unknown",
+        "collectionRequest": {
+          "method": "POST",
+          "parameters": {
+            "year": "2026",
+            "half": "second",
+            "kind": ""
+          }
+        }
+      },
+      {
+        "documentId": "calendar-2026-2",
+        "title": "연세대학교 2026-2 학사일정",
+        "heading": "2026년 2학기 · 11월November",
+        "text": "05 (Thu) : 교무위원회\n13 (Fri) : 학기 2/3선, 일반휴학 접수 마감\n15 (Sun) : 추수감사절\n16 (Mon) : 질병휴학 접수시작\n24 (Tue) ~ 30 (Mon) : 2027학년도 캠퍼스간 소속변경 신청",
+        "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+        "fetchedAt": "2026-12-05T15:38:07.027Z",
+        "category": "학사일정",
+        "kind": "academic-calendar",
+        "applicableSemester": "2026-2",
+        "publishedAt": null,
+        "updatedAt": null,
+        "attachments": [],
+        "warnings": [
+          "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+        ],
+        "scopeNote": null,
+        "periodStatus": "unknown",
+        "collectionRequest": {
+          "method": "POST",
+          "parameters": {
+            "year": "2026",
+            "half": "second",
+            "kind": ""
+          }
+        }
+      }
+    ],
+    "coverage": {
+      "documents": 27,
+      "sections": 67,
+      "attachments": 47
+    },
+    "retrieval": {
+      "status": "available",
+      "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+    }
+  },
+  "scoped": {
+    "status": "no_evidence",
+    "mode": "documents",
+    "blocks": [],
+    "sources": [],
+    "searchedAt": "2026-12-06T12:01:56.826Z",
+    "excerpts": [],
+    "coverage": {
+      "documents": 27,
+      "sections": 67,
+      "attachments": 47
+    },
+    "retrieval": {
+      "status": "insufficient",
+      "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+    }
+  }
+}

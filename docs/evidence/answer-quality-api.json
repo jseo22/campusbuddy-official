@@ -1,0 +1,1947 @@
+{
+  "origin": "http://127.0.0.1:3010",
+  "executedAt": "2026-12-06T12:34:16.157Z",
+  "timeZone": "Asia/Seoul",
+  "results": [
+    {
+      "question": "캠퍼스내 복수전공",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "캠퍼스내 복수전공",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 전공 신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      }
+    },
+    {
+      "question": "2026-2 학기 신청 기간은 지났나?",
+      "checkedAt": "2026-12-06T12:34:15.402Z",
+      "state": {
+        "intent": "major",
+        "semester": "2026-2",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "2026-2 학기 신청 기간은 지났나?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2026학년도 2학기 캠퍼스내 복수전공  2026-2 학기 신청 기간은 지났나?",
+      "httpStatus": 200,
+      "apiMs": 92,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-943397",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "4. 신청 방법",
+          "text": "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "fetchedAt": "2026-12-06T12:05:54.813Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-05",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026학년도 2학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013499/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-943397",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "5. 전형일정",
+          "text": "5. 전형일정\n구분\n|\n일정\n|\n방법\n|\n신청\n|\n2026.6.23.(화) 09:00 ~ 6.29.(월) 17:00\n|\n학사포탈 시스템에서 신청\n|\n합격자 발표\n|\n2026.7.24.(금)\n|\n학사포탈 시스템에서 확인\n|",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "fetchedAt": "2026-12-06T12:05:54.813Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-05",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026학년도 2학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013499/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-943397",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "fetchedAt": "2026-12-06T12:05:54.813Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-05",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026학년도 2학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013499/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-943397",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "2. 모집학과",
+          "text": "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "fetchedAt": "2026-12-06T12:05:54.813Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-05",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026학년도 2학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013499/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "신청 기간이 종료되었어요.",
+        "lines": [
+          "2026-2 캠퍼스내 복수전공 신청: 2026-06-23 09:00 ~ 2026-06-29 17:00"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+            "title": "2026-2 캠퍼스내 복수전공 신청"
+          },
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027-1 캠퍼스내 복수전공 신청"
+          }
+        ],
+        "next": "다음 2027-1학기 신청 일정은 2026-12-22 09:00 ~ 2026-12-28 17:00예요. 공고에서 대상과 준비 항목을 확인해 주세요."
+      }
+    },
+    {
+      "question": "다음 학기에는 언제 신청할 수 있어?",
+      "checkedAt": "2026-12-06T12:34:15.499Z",
+      "state": {
+        "intent": "major",
+        "semester": "2027-1",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "다음 학기에는 언제 신청할 수 있어?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 캠퍼스내 복수전공  다음 학기에는 언제 신청할 수 있어?",
+      "httpStatus": 200,
+      "apiMs": 56,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "4. 신청 방법",
+          "text": "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "5. 전형일정",
+          "text": "5. 전형일정\n구분\n|\n일정\n|\n방법\n|\n신청\n|\n2026.12.22.(화) 09:00 ~ 12.28.(월) 17:00\n|\n학사포탈 시스템에서 신청\n|\n합격자 발표\n|\n2027.2.3.(수)\n|\n학사포탈 시스템에서 확인\n|",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "3. 승인 기준",
+          "text": "3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "아직 신청 기간 전이에요.",
+        "lines": [
+          "2027-1 캠퍼스내 복수전공 신청: 2026-12-22 09:00 ~ 2026-12-28 17:00"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027-1 캠퍼스내 복수전공 신청"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "복수전공 신청에 필요한 조건은 뭐야?",
+      "checkedAt": "2026-12-06T12:34:15.556Z",
+      "state": {
+        "intent": "major",
+        "semester": "2027-1",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "복수전공 신청에 필요한 조건은 뭐야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 캠퍼스내 복수전공  복수전공 신청에 필요한 조건은 뭐야?",
+      "httpStatus": 200,
+      "apiMs": 63,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "2. 모집학과",
+          "text": "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "intra-major-guide",
+          "title": "연세대학교 학사행정 · 캠퍼스내 복수전공",
+          "heading": "신청기간 및 방법 · 승인기준",
+          "text": "선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n신청학기까지의 성적(평량평균) 및 학업계획으로 평가함\n3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청 할 경우 이수한 첫 학기 성적으로 평가함",
+          "url": "https://www.yonsei.ac.kr/sc/383/subview.do",
+          "fetchedAt": "2026-12-06T12:08:03.979Z",
+          "category": "전공 신청",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "6. 유의사항",
+          "text": "6. 유의사항\n1) 복수전공 승인자는 복수전공 이수요건을 충족하여야 졸업(또는 수료)이 가능함\n(전공 이수학점에 관한 사항은 학번별 학과별로 상이하므로 해당 학과 사무실 확인 필요)\n2) 제3전공은 사전승인 없이 복수전공(제2전공) 승인자에 한하여 졸업신청(또는 수료신청) 시 제3전공을 신청(선택)할 수 있음.\n다만 복수전공(제2전공) 졸업요건을 충족하지 못한 경우 졸업(또는 수료)이 불가함. 이 경우 제3전공은 자동으로 취소됨.\n3) 교육학부 및 체육교육학과를 복수전공으로 이수하더라도 교원자격증은 취득할 수 없음.\n단, 제1전공 교직과정 이수예정자에 한하여 교직 복수전공 선발절차를 거치면 해당 학과 교원자격증 취득이 가능함(자세한 사항은 교육과학대학 행정팀에 문의: ☎ 02-2123-3163)\n4) 복수전공을 취소하고자 하는 경우 학사포탈시스템 – 복수전공취소신청에서 신청해야함\n(졸업 직전 학기까지 취소 가능)\nOn-Campus Multiple Majors Application Guide for Spring 2027\n1. Eligibility\na. Students admitted in 2016 or later whose primary major has been approved (including students on a leave of absence) may apply from their 3rd semester through the semester before graduation.\nb. Students enrolled in System Semiconductor Engineering or Integrated Display Engineering are not eligible to apply.\nc. Students who have cancelled a multiple major may not reapply for the same major.\n2. Available Departments\na. Refer to the chart of available departments.\nb. The following departments are not available for application: Department of Architecture (5-year Program), System Semiconductor Engineering, Integrated Display Engineering, College of Music, Medicine, Dentistry, Nursing, and Pharmacy\nc. Majors in Underwood International College and Global Leaders College are available only to students enrolled in those colleges.\n3. Selection Criteria\na. As a general rule, the number of students selected will be at least the smaller of the following: 50% of the applicants or 30% of the enrollment quota of the department applied for.\nb. Applicants will be evaluated based on cumulative GPA (all semesters), statement of purpose, and academic plan.\nc. 3rd-year transfer students who apply during their first semester of enrollment (the 5th semester) will be evaluated based on the grades earned during that semester.\n4. How to Apply\nLog in to Yonsei Portal Service → Academic Affairs → Student → Application for multiple majors on campus\n※ Write your Statement of Purpose and Academic Plan (500–2,000 characters each)\n※ If you cancel your application, the contents of your academic plan will be deleted.\n※ Please make sure to verify the exact name of the major you are applying for before submitting your application.\n5. Application Schedule\n|\nDate\n|\nMethod\n|\nApplication\n|\nDecember 22 (Tue), 2026, 09:00 –\nDecember 28 (Mon), 2026, 17:00\n|\nYonsei Portal Service\n|\nResults Announcement\n|\nFebruary 3 (Wed), 2027\n|\n6. Important Notes\na. Students approved for a multiple major must fulfill all graduation requirements for that major. Major credit requirements vary by year and department. Please check with the relevant department office.\nb. Students approved for a multiple major may apply for a third major when submitting their graduation (or completion) application without prior approval. However, students who fail to fulfill the graduation requirements for their multiple major will not be eligible for graduation (or completion). In such cases, the third major will be automatically cancelled.\nc. Completing a multiple major in the Department of Education or the Department of Physical Education does not qualify students for a teaching certificate. However, only students enrolled in a teacher-training program for their primary major may obtain a teaching certificate by completing the teacher-training multiple major selection process. (For details, contact the College of Educational Sciences Administrative Team: ☎ 02-2123-3163)\nd. Students wishing to cancel their multiple major must apply through the Yonsei Portal Service → Application for Cancellation of Double Major. Cancellation is permitted up to the semester before graduation.",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공고에서 확인한 신청 조건이에요. 개인별 최종 자격은 공고의 예외·제한도 확인해야 해요.",
+        "lines": [
+          "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "복수전공 신청은 어디서 해?",
+      "checkedAt": "2026-12-06T12:34:15.620Z",
+      "state": {
+        "intent": "major",
+        "semester": "2027-1",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "복수전공 신청은 어디서 해?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 캠퍼스내 복수전공  복수전공 신청은 어디서 해?",
+      "httpStatus": 200,
+      "apiMs": 58,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "4. 신청 방법",
+          "text": "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "intra-major-guide",
+          "title": "연세대학교 학사행정 · 캠퍼스내 복수전공",
+          "heading": "신청기간 및 방법 · 신청방법",
+          "text": "STEP.01\n연세포탈서비스 접속\n(http://portal.yonsei.ac.kr)\nSTEP.02\n전공 - 캠퍼스 내 복수전공 신청화면에서 지원 전공 선택\nSTEP.03\n지원동기, 학업계획 작성 후 저장\n신청기간 중에 신청한 후 취소할 경우 학업계획서의 내용은 삭제됩니다.\n학사포탈 서비스",
+          "url": "https://www.yonsei.ac.kr/sc/383/subview.do",
+          "fetchedAt": "2026-12-06T12:08:03.979Z",
+          "category": "전공 신청",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "2. 모집학과",
+          "text": "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공식 공고의 신청 방법이에요.",
+        "lines": [
+          "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "필요한 서류가 뭐야?",
+      "checkedAt": "2026-12-06T12:34:15.679Z",
+      "state": {
+        "intent": "major",
+        "semester": "2027-1",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "필요한 서류가 뭐야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 캠퍼스내 복수전공  필요한 서류가 뭐야?",
+      "httpStatus": 200,
+      "apiMs": 38,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "4. 신청 방법",
+          "text": "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "intra-major-guide",
+          "title": "연세대학교 학사행정 · 캠퍼스내 복수전공",
+          "heading": "신청기간 및 방법 · 신청방법",
+          "text": "STEP.01\n연세포탈서비스 접속\n(http://portal.yonsei.ac.kr)\nSTEP.02\n전공 - 캠퍼스 내 복수전공 신청화면에서 지원 전공 선택\nSTEP.03\n지원동기, 학업계획 작성 후 저장\n신청기간 중에 신청한 후 취소할 경우 학업계획서의 내용은 삭제됩니다.\n학사포탈 서비스",
+          "url": "https://www.yonsei.ac.kr/sc/383/subview.do",
+          "fetchedAt": "2026-12-06T12:08:03.979Z",
+          "category": "전공 신청",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "2. 모집학과",
+          "text": "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공고의 신청 방법에 명시된 작성·제출 항목이에요. 별도 서류가 없다고 단정하지는 않아요.",
+        "lines": [
+          "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "나도 신청할 수 있어?",
+      "checkedAt": "2026-12-06T12:34:15.717Z",
+      "state": {
+        "intent": "major",
+        "semester": "2027-1",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "나도 신청할 수 있어?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 캠퍼스내 복수전공  나도 신청할 수 있어?",
+      "httpStatus": 200,
+      "apiMs": 32,
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "3. 승인 기준",
+          "text": "3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "2. 모집학과",
+          "text": "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "4. 신청 방법",
+          "text": "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공고에서 확인한 신청 조건이에요. 개인별 최종 자격은 공고의 예외·제한도 확인해야 해요.",
+        "lines": [
+          "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "지금 준비해야 할 게 뭐야?",
+      "checkedAt": "2026-12-06T12:34:15.750Z",
+      "state": {
+        "intent": "major",
+        "semester": "2027-1",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "지금 준비해야 할 게 뭐야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 캠퍼스내 복수전공  지금 준비해야 할 게 뭐야?",
+      "httpStatus": 200,
+      "apiMs": 32,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "1. 지원자격",
+          "text": "1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "2. 모집학과",
+          "text": "2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "3. 승인 기준",
+          "text": "3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-944806",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내",
+          "heading": "4. 신청 방법",
+          "text": "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "fetchedAt": "2026-12-05T15:38:21.527Z",
+          "category": "전공 신청",
+          "kind": "notice",
+          "applicableSemester": "2027-1",
+          "publishedAt": "2026-12-04",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공식 공고의 신청 방법이에요.",
+        "lines": [
+          "4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+            "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+          }
+        ],
+        "next": "아래 준비 목록이 있으면 확인한 항목만 플래너에 추가할 수 있어요."
+      }
+    },
+    {
+      "question": "2027학년도 1학기에 휴학하고 싶어.",
+      "state": {
+        "intent": "leave",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기에 휴학하고 싶어.",
+        "stage": "type",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어떤 휴학을 생각하고 있나요?",
+        "choices": [
+          "일반휴학",
+          "입대휴학",
+          "질병휴학",
+          "잘 모르겠어요"
+        ]
+      }
+    },
+    {
+      "question": "일반휴학",
+      "checkedAt": "2026-12-06T12:34:15.783Z",
+      "state": {
+        "intent": "leave",
+        "semester": "2027-1",
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "2027학년도 1학기에 휴학하고 싶어.",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 일반휴학  2027학년도 1학기에 휴학하고 싶어.",
+      "httpStatus": 200,
+      "apiMs": 37,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 신청방법 및 신청기간",
+          "text": "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청\n신청기간 : 매년 2월 또는 8월에 있으며, 1월 또는 7월초 학교 홈페이지 및 연세포탈서비스의 휴/복학 공지사항을 통해 안내\n일반휴학 신청하기",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        },
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 재학 중 일반휴학 가능 최대학기",
+          "text": "당초입학자 : 6학기 (단, 건축학(5년제)는 7학기)\n3학년 일반 편입생 : 3학기 (단, 건축학(5년제)는 4학기)\n학사편입생, 군위탁편입생, 졸업예정자 복수전공생 : 3학기\n2학년 편입생 : 4학기",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        },
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 입학 후 첫 학기 일반휴학 불가 대상자",
+          "text": "신입생, 편입생, 졸업예정자 복수전공생, 재입학생은 입학 후 첫 학기에 일반휴학을 불허함",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        },
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 유의사항",
+          "text": "일반휴학 신청 시 휴학 학기수를 미리 지정하지 않고 본인의 최대 휴학가능 학기 내에서 복학시까지 일반휴학으로 인정됨 (최대 휴학가능 학기 내에서 연속 휴학 가능)\n본인의 최대 휴학가능 학기 및 사용학기는 연세포탈시스템에서 조회 가능함\n최대 휴학가능 학기를 초과하여 휴학은 불가하며, 미복학 시 제적함\n장학금과 미납도서 반납 후 휴학신청 할 수 있음\n졸업학기 학생 중 졸업 및 수료 신청자는 졸업연기로 변경 후 휴학신청 가능",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        }
+      ],
+      "directAnswer": null
+    },
+    {
+      "question": "휴학 신청 기간은 언제야?",
+      "checkedAt": "2026-12-06T12:34:15.820Z",
+      "state": {
+        "intent": "leave",
+        "semester": "2027-1",
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "휴학 신청 기간은 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 일반휴학  휴학 신청 기간은 언제야?",
+      "httpStatus": 200,
+      "apiMs": 33,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "calendar-2027-1",
+          "title": "연세대학교 2027-1 학사일정",
+          "heading": "2027년 1학기 · 3월March",
+          "text": "15 (Mon) : 미등록자 일반휴학 접수 마감",
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "fetchedAt": "2026-12-05T15:39:07.728Z",
+          "category": "학사일정",
+          "kind": "academic-calendar",
+          "applicableSemester": "2027-1",
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [
+            "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "POST",
+            "parameters": {
+              "kind": "nextHalf",
+              "year": "2026",
+              "half": "second"
+            }
+          }
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "title": "연세대학교 2027-1 학사일정",
+          "heading": "2027년 1학기 · 5월May",
+          "text": "14 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "fetchedAt": "2026-12-05T15:39:07.728Z",
+          "category": "학사일정",
+          "kind": "academic-calendar",
+          "applicableSemester": "2027-1",
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [
+            "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "POST",
+            "parameters": {
+              "kind": "nextHalf",
+              "year": "2026",
+              "half": "second"
+            }
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "아직 신청 기간 전이에요.",
+        "lines": [
+          "2027-1학기 휴학 접수 시작: 2027-02-01"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+            "title": "2027-1학기 휴학 접수 시작"
+          }
+        ],
+        "next": "접수 시작일만 확인했어요. 정확한 마감일과 대상별 세부 기간은 해당 학기 공고를 확인해 주세요."
+      }
+    },
+    {
+      "question": "휴학 신청에 필요한 서류는 뭐야?",
+      "checkedAt": "2026-12-06T12:34:15.854Z",
+      "state": {
+        "intent": "leave",
+        "semester": "2027-1",
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "휴학 신청에 필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 일반휴학  휴학 신청에 필요한 서류는 뭐야?",
+      "httpStatus": 200,
+      "apiMs": 33,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 신청방법 및 신청기간",
+          "text": "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청\n신청기간 : 매년 2월 또는 8월에 있으며, 1월 또는 7월초 학교 홈페이지 및 연세포탈서비스의 휴/복학 공지사항을 통해 안내\n일반휴학 신청하기",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        },
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 재학 중 일반휴학 가능 최대학기",
+          "text": "당초입학자 : 6학기 (단, 건축학(5년제)는 7학기)\n3학년 일반 편입생 : 3학기 (단, 건축학(5년제)는 4학기)\n학사편입생, 군위탁편입생, 졸업예정자 복수전공생 : 3학기\n2학년 편입생 : 4학기",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        },
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 입학 후 첫 학기 일반휴학 불가 대상자",
+          "text": "신입생, 편입생, 졸업예정자 복수전공생, 재입학생은 입학 후 첫 학기에 일반휴학을 불허함",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        },
+        {
+          "documentId": "leave",
+          "title": "연세대학교 학사행정 · 휴학",
+          "heading": "일반휴학 · 유의사항",
+          "text": "일반휴학 신청 시 휴학 학기수를 미리 지정하지 않고 본인의 최대 휴학가능 학기 내에서 복학시까지 일반휴학으로 인정됨 (최대 휴학가능 학기 내에서 연속 휴학 가능)\n본인의 최대 휴학가능 학기 및 사용학기는 연세포탈시스템에서 조회 가능함\n최대 휴학가능 학기를 초과하여 휴학은 불가하며, 미복학 시 제적함\n장학금과 미납도서 반납 후 휴학신청 할 수 있음\n졸업학기 학생 중 졸업 및 수료 신청자는 졸업연기로 변경 후 휴학신청 가능",
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "fetchedAt": "2026-11-17T08:10:00.716Z",
+          "category": "휴학·복학",
+          "kind": "general-guidance",
+          "applicableSemester": null,
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [],
+          "scopeNote": null,
+          "periodStatus": "unknown"
+        }
+      ],
+      "directAnswer": {
+        "lead": "일반휴학의 별도 필수 제출서류 목록은 확보한 일반 안내에서 확인하지 못했어요.",
+        "lines": [
+          "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청\n신청기간 : 매년 2월 또는 8월에 있으며, 1월 또는 7월초 학교 홈페이지 및 연세포탈서비스의 휴/복학 공지사항을 통해 안내\n일반휴학 신청하기"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+            "title": "연세대학교 학사행정 · 휴학"
+          }
+        ],
+        "next": "해당 학기 휴·복학 공고와 개인별 추가 서류를 확인해 주세요."
+      }
+    },
+    {
+      "question": "다음 학기 수강신청은 언제야?",
+      "state": {
+        "intent": "course",
+        "semester": "2027-1",
+        "subtype": "수강신청",
+        "major": null,
+        "root": "다음 학기 수강신청은 언제야?",
+        "stage": "semester",
+        "general": false,
+        "relative": true,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "2027학년도 1학기를 말씀하신 걸까요?",
+        "choices": [
+          "2027학년도 1학기",
+          "2026학년도 2학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      }
+    },
+    {
+      "question": "2027학년도 1학기",
+      "checkedAt": "2026-12-06T12:34:15.888Z",
+      "state": {
+        "intent": "course",
+        "semester": "2027-1",
+        "subtype": "수강신청",
+        "major": null,
+        "root": "다음 학기 수강신청은 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2027학년도 1학기 수강신청  다음 학기 수강신청은 언제야?",
+      "httpStatus": 200,
+      "apiMs": 36,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "calendar-2027-1",
+          "title": "연세대학교 2027-1 학사일정",
+          "heading": "2027년 1학기 · 2월February",
+          "text": "15 (Mon) ~ 19 (Fri) : 2027-1학기 수강신청\n23 (Tue) : 2027-1학기 신입생 수강신청\n25 (Thu) : 2027-1학기 2차 복학생 수강신청",
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "fetchedAt": "2026-12-05T15:39:07.728Z",
+          "category": "학사일정",
+          "kind": "academic-calendar",
+          "applicableSemester": "2027-1",
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [
+            "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "POST",
+            "parameters": {
+              "kind": "nextHalf",
+              "year": "2026",
+              "half": "second"
+            }
+          }
+        },
+        {
+          "documentId": "calendar-2027-1",
+          "title": "연세대학교 2027-1 학사일정",
+          "heading": "2027년 1학기 · 3월March",
+          "text": "04 (Thu) ~ 08 (Mon) : 수강신청 확인 및 변경",
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "fetchedAt": "2026-12-05T15:39:07.728Z",
+          "category": "학사일정",
+          "kind": "academic-calendar",
+          "applicableSemester": "2027-1",
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [
+            "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "POST",
+            "parameters": {
+              "kind": "nextHalf",
+              "year": "2026",
+              "half": "second"
+            }
+          }
+        },
+        {
+          "documentId": "calendar-2026-2",
+          "title": "연세대학교 2026-2 학사일정",
+          "heading": "2027년 2월 · 2026-2 학기 화면",
+          "text": "15 (Mon) ~ 19 (Fri) : 2027-1학기 수강신청\n23 (Tue) : 2027-1학기 신입생 수강신청\n25 (Thu) : 2027-1학기 2차 복학생 수강신청",
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "fetchedAt": "2026-12-05T15:38:07.027Z",
+          "category": "학사일정",
+          "kind": "academic-calendar",
+          "applicableSemester": "2026-2",
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [
+            "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "POST",
+            "parameters": {
+              "year": "2026",
+              "half": "second",
+              "kind": ""
+            }
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "아직 신청 기간 전이에요.",
+        "lines": [
+          "2027-1학기 수강신청: 2027-02-15 ~ 2027-02-19"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+            "title": "2027-1학기 수강신청"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "등록금 분할 납부는 어떻게 해?",
+      "checkedAt": "2026-12-06T12:34:15.925Z",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "등록금 분할납부",
+        "major": null,
+        "root": "등록금 분할 납부는 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "등록금 분할납부  등록금 분할 납부는 어떻게 해?",
+      "httpStatus": 200,
+      "apiMs": 33,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "notice-943470",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)",
+          "heading": "[신청 및 변경 절차]",
+          "text": "[신청 및 변경 절차]\n학사포탈(portal.yonsei.ac.kr) → 로그인 → 학사행정 → 등록 → 분할납부신청",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "fetchedAt": "2026-12-06T12:06:06.063Z",
+          "category": "등록금",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-16",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026-2학기 학부 및 일반대학원 분할납부 안내.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013628/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-943470",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)",
+          "heading": "<2026-2학기 학부 및 일반대학원 등록금 분할납부 신청안내>",
+          "text": "<2026-2학기 학부 및 일반대학원 등록금 분할납부 신청안내>",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "fetchedAt": "2026-12-06T12:06:06.063Z",
+          "category": "등록금",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-16",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026-2학기 학부 및 일반대학원 분할납부 안내.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013628/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-943470",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)",
+          "heading": "[신청 기간]",
+          "text": "[신청 기간]\n▶ 2026. 6. 22.(월) ~ 2026. 8. 7.(금) (기간 종료 후 신청 불가)",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "fetchedAt": "2026-12-06T12:06:06.063Z",
+          "category": "등록금",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-16",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026-2학기 학부 및 일반대학원 분할납부 안내.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013628/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        },
+        {
+          "documentId": "notice-943470",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)",
+          "heading": "[분할납부 불가대상] : 아래 해당하는 경우 신청하여도 자동 취소됩니다.",
+          "text": "[분할납부 불가대상] : 아래 해당하는 경우 신청하여도 자동 취소됩니다.\n1. 2026-2학기 신입생, 편입생, 재입학생 (첫 학기)",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "fetchedAt": "2026-12-06T12:06:06.063Z",
+          "category": "등록금",
+          "kind": "notice",
+          "applicableSemester": "2026-2",
+          "publishedAt": "2026-06-16",
+          "updatedAt": null,
+          "attachments": [
+            {
+              "name": "2026-2학기 학부 및 일반대학원 분할납부 안내.pdf",
+              "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013628/download.do",
+              "extractionStatus": "not_extracted",
+              "text": null
+            }
+          ],
+          "warnings": [
+            "첨부파일 본문 미추출: 첨부자료에서만 확인되는 조건은 원문 확인 필요"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "GET",
+            "parameters": null
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공식 공고의 신청 방법이에요.",
+        "lines": [
+          "[신청 및 변경 절차]\n학사포탈(portal.yonsei.ac.kr) → 로그인 → 학사행정 → 등록 → 분할납부신청"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+            "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "이번 학기 기말고사 기간은 언제야?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "이번 학기 기말고사 기간은 언제야?",
+        "stage": "semester",
+        "general": false,
+        "relative": true,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "2026학년도 2학기를 말씀하신 걸까요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      }
+    },
+    {
+      "question": "2026학년도 2학기",
+      "checkedAt": "2026-12-06T12:34:15.959Z",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "이번 학기 기말고사 기간은 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2026학년도 2학기 학사 일정  이번 학기 기말고사 기간은 언제야?",
+      "httpStatus": 200,
+      "apiMs": 83,
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "excerpts": [
+        {
+          "documentId": "calendar-2026-2",
+          "title": "연세대학교 2026-2 학사일정",
+          "heading": "2026년 2학기 · 12월December",
+          "text": "15 (Tue) ~ 21 (Mon) : 학기말 시험",
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "fetchedAt": "2026-12-05T15:38:07.027Z",
+          "category": "학사일정",
+          "kind": "academic-calendar",
+          "applicableSemester": "2026-2",
+          "publishedAt": null,
+          "updatedAt": null,
+          "attachments": [],
+          "warnings": [
+            "공식 학기 화면의 인접 학기 일정 및 월 경계 중복 표기를 그대로 보존. 날짜 자동 정규화 안 함"
+          ],
+          "scopeNote": null,
+          "periodStatus": "unknown",
+          "collectionRequest": {
+            "method": "POST",
+            "parameters": {
+              "year": "2026",
+              "half": "second",
+              "kind": ""
+            }
+          }
+        }
+      ],
+      "directAnswer": {
+        "lead": "공식 학사 일정에서 확인한 시험 기간이에요.",
+        "lines": [
+          "학기말 시험: 2026-12-15 ~ 2026-12-21"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+            "title": "학기말 시험"
+          }
+        ],
+        "next": null
+      }
+    },
+    {
+      "question": "졸업 신청은 언제까지 해야 해?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업 신청은 언제까지 해야 해?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      }
+    },
+    {
+      "question": "2026학년도 2학기",
+      "checkedAt": "2026-12-06T12:34:16.043Z",
+      "state": {
+        "intent": "graduation",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "졸업 신청은 언제까지 해야 해?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2026학년도 2학기 졸업  졸업 신청은 언제까지 해야 해?",
+      "httpStatus": 200,
+      "apiMs": 35,
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "excerpts": [],
+      "directAnswer": {
+        "lead": "졸업 신청 기한은 재학생과 학사학위수료자가 달라요.",
+        "lines": [
+          "재학생: 8학기 이상 등록한 재학생은 수강신청 전 졸업, 수료 또는 졸업연기를 신청해야 하며, 신청을 하지 않으면 수강신청을 할 수 없음",
+          "학사학위수료자만 해당 — 2027년 2월 졸업 신청: 2026-09-01 ~ 2027-01-31. 마감 시각은 별도 확인해 주세요."
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+            "title": "연세대학교 학사행정 · 졸업 및 수료신청"
+          },
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+            "title": "2027년 2월 졸업 신청 (학사학위수료자)"
+          }
+        ],
+        "next": "재학생인지 학사학위수료자인지 알려주세요. 확보한 자료에 없는 재학생의 확정 마감일은 다른 대상의 날짜로 대신 안내하지 않을게요."
+      }
+    },
+    {
+      "question": "재학생",
+      "checkedAt": "2026-12-06T12:34:16.079Z",
+      "state": {
+        "intent": "graduation",
+        "semester": "2026-2",
+        "subtype": "재학생",
+        "major": null,
+        "root": "졸업 신청은 언제까지 해야 해?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2026학년도 2학기 재학생  졸업 신청은 언제까지 해야 해?",
+      "httpStatus": 200,
+      "apiMs": 36,
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "excerpts": [],
+      "directAnswer": {
+        "lead": "재학생의 해당 학기 확정 졸업 신청 마감일은 확보한 자료에서 확인하지 못했어요.",
+        "lines": [
+          "8학기 이상 등록한 재학생은 수강신청 전 졸업, 수료 또는 졸업연기를 신청해야 하며, 신청을 하지 않으면 수강신청을 할 수 없음"
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+            "title": "연세대학교 학사행정 · 졸업 및 수료신청"
+          }
+        ],
+        "next": "소속 대학의 졸업 신청 공지를 확인해 주세요. 수료자의 마감일을 대신 적용하지 않을게요."
+      }
+    },
+    {
+      "question": "학사학위수료자",
+      "checkedAt": "2026-12-06T12:34:16.115Z",
+      "state": {
+        "intent": "graduation",
+        "semester": "2026-2",
+        "subtype": "학사학위수료자",
+        "major": null,
+        "root": "졸업 신청은 언제까지 해야 해?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "query": "2026학년도 2학기 학사학위수료자  졸업 신청은 언제까지 해야 해?",
+      "httpStatus": 200,
+      "apiMs": 41,
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "excerpts": [],
+      "directAnswer": {
+        "lead": "학사학위수료자의 2027년 2월 졸업 신청 마감일은 2027-01-31이에요.",
+        "lines": [
+          "2026-09-01 ~ 2027-01-31. 재학생에게 적용되는 기간은 아니에요."
+        ],
+        "links": [
+          {
+            "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+            "title": "2027년 2월 졸업 신청 (학사학위수료자)"
+          }
+        ],
+        "next": "마감 시각과 개인별 처리 상태는 공식 공고·포탈에서 확인해 주세요."
+      }
+    }
+  ]
+}

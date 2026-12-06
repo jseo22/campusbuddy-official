@@ -22,7 +22,11 @@
     "test:ux": "tsc src/lib/concise-answer.ts src/lib/browser-ai/execution-policy.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/concise-answer.test.cjs tests/execution-policy.test.cjs",
     "test:presentation": "tsc src/lib/student-presentation.ts src/lib/scholarship-eligibility.ts src/lib/official-calendar.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/student-presentation.test.cjs",
     "plans:build": "node scripts/build-preparation-plans.mjs",
-    "test:smart": "tsc src/lib/smart-planner.ts src/lib/planner-store.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/smart-planner.test.cjs"
+    "test:smart": "tsc src/lib/smart-planner.ts src/lib/planner-store.ts --outDir .test-local --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/smart-planner.test.cjs",
+    "test:experience": "tsc src/lib/consultation.ts src/lib/feedback.ts src/lib/feedback-store.ts src/app/api/feedback/route.ts --outDir .test-experience --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/experience.test.cjs",
+    "test:quality": "tsc src/lib/consultation-evidence.ts src/lib/consultation.ts --outDir .test-experience --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/answer-quality.test.cjs",
+    "docs:quality": "node scripts/collect-answer-quality.mjs",
+    "test:engagement": "tsc src/lib/engagement.ts src/lib/public-share.ts src/lib/planner-store.ts src/lib/feedback.ts --outDir .test-engagement --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/engagement.test.cjs"
   },
   "dependencies": {
     "@huggingface/transformers": "4.3.2",

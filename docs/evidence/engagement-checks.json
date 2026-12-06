@@ -1,0 +1,88 @@
+[
+  {
+    "command": "npm run test:ai",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:24.1281382Z"
+  },
+  {
+    "command": "npm run test:documents",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:27.2257074Z"
+  },
+  {
+    "command": "npm run test:structured",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:31.7819444Z"
+  },
+  {
+    "command": "npm run test:local",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:35.8486212Z"
+  },
+  {
+    "command": "npm run test:rag",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:39.9949217Z"
+  },
+  {
+    "command": "npm run test:browser",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:44.2785688Z"
+  },
+  {
+    "command": "npm run test:profile",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:48.2818639Z"
+  },
+  {
+    "command": "npm run test:eligibility",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:52.7352443Z"
+  },
+  {
+    "command": "npm run test:service",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:42:57.5773861Z"
+  },
+  {
+    "command": "npm run test:ux",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:43:01.3910476Z"
+  },
+  {
+    "command": "npm run test:presentation",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:43:05.704824Z"
+  },
+  {
+    "command": "npm run test:smart",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:43:10.0519016Z"
+  },
+  {
+    "command": "npm run test:experience",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:43:14.6418365Z"
+  },
+  {
+    "command": "npm run test:quality",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:43:18.8128074Z"
+  },
+  {
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:46:41.0589589Z"
+  },
+  {
+    "command": "npm run test:engagement",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:46:46.7011822Z"
+  },
+  {
+    "command": "npm run build",
+    "exitCode": 0,
+    "checkedAt": "2026-12-06T15:48:28.1906202Z",
+    "note": "Initial retry failed EPERM on generated .next/server/app while dev server was active; stopped local dev server, reran successfully without source changes or cache deletion."
+  }
+]

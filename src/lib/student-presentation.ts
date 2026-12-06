@@ -1,3 +1,4 @@
+import {academicCategory} from './official-calendar';
 import type {Scholarship,ConditionTree,Evidence,AcademicEvent} from './administrative-data';
 import type {ConditionResult} from './scholarship-eligibility';
 import {profileFields,type Profile} from './profile';
@@ -45,4 +46,4 @@ export function studentScheduleOrder(events:AcademicEvent[],day:string){
  const bucket=(e:AcademicEvent)=>e.startDate<=day&&e.endDate>=day?0:e.startDate>day?1:2;
  return [...events].sort((a,b)=>bucket(a)-bucket(b)||(bucket(a)===0?a.endDate.localeCompare(b.endDate):bucket(a)===2?b.endDate.localeCompare(a.endDate):a.startDate.localeCompare(b.startDate))||a.id.localeCompare(b.id));
 }
-export const scheduleCategoryMatches=(event:AcademicEvent,label:string)=>label==='전체'||categoryKey(event.category)===categoryKey(label);
+export const scheduleCategoryMatches=(event:AcademicEvent,label:string)=>label==='전체'||categoryKey(academicCategory(event))===categoryKey(label);

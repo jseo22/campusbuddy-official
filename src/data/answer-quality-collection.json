@@ -1,0 +1,332 @@
+{
+  "checkedAt": "2026-12-06T12:08:04.088Z",
+  "minimumIntervalMs": 1600,
+  "requestCount": 3,
+  "robotsUrl": "https://www.yonsei.ac.kr/robots.txt",
+  "originalDocuments": 36,
+  "documents": [
+    {
+      "id": "notice-943397",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:05:54.813Z",
+      "sections": 1,
+      "bodySha256": "26231ba72f11b6fa9ad755f979790f8e41f9bf165e9e975c5dfa85147032c520",
+      "attachments": [
+        {
+          "name": "2026학년도 2학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013499/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "notice-944804",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:05:58.013Z",
+      "sections": 1,
+      "bodySha256": "0c5358f5c1d711c35d5396237073eeea1d35e5d9c2b1fdf1582f3b23b0fe879c",
+      "attachments": []
+    },
+    {
+      "id": "minor-guide",
+      "url": "https://www.yonsei.ac.kr/sc/384/subview.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:05:59.643Z",
+      "sections": 1,
+      "bodySha256": "ac4d21429169af50d0a30f0c0f1921532f4ad8854cdd3f6a45b0c920dd6213c7",
+      "attachments": []
+    },
+    {
+      "id": "affiliation-guide",
+      "url": "https://www.yonsei.ac.kr/sc/378/subview.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:06:01.266Z",
+      "sections": 4,
+      "bodySha256": "7380e8c05eb4f7dee9710c1ba2b4d0dbf506e00f95968c5fc4304d90e491f926",
+      "attachments": []
+    },
+    {
+      "id": "notice-944304",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944304/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:06:02.823Z",
+      "sections": 1,
+      "bodySha256": "3be9474d9ac534b9011ce2701c2276486e29d7abb30761aa5f566f5d2cd33ffd",
+      "attachments": [
+        {
+          "name": "2027-1학기 소속변경 지원가능 현황표_20261015.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015140/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "notice-944702",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944702/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:06:04.517Z",
+      "sections": 1,
+      "bodySha256": "d2ee9bd4a41b84a09cd7f63ae55c2dbc668f7fdff232000ccb4a0b4e1b6e87c1",
+      "attachments": [
+        {
+          "name": "2027학년도 1학기 전공 신청 상세 안내문(안)_261103.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015664/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "notice-943470",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:06:06.063Z",
+      "sections": 1,
+      "bodySha256": "577bffe5c28297b5464017232b8f3f56cd4aa5c38af447c7c5037e6b7cf29190",
+      "attachments": [
+        {
+          "name": "2026-2학기 학부 및 일반대학원 분할납부 안내.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013628/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "notice-944085",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:06:07.678Z",
+      "sections": 1,
+      "bodySha256": "374afe5fa64159e8b589145ae79d370de4836e253e0b0858357a8f8e0dd5eeee",
+      "attachments": [
+        {
+          "name": "등록금 납부 시 보이스피싱 도용 주의 안내_Payment notice.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1014582/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "등록금 납부 메뉴사용 안내서.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1014583/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "학부모 등록금 납부 메뉴 사용 안내.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1014584/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "Flywire Manual_플라이와이어 매뉴얼.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1014585/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "calendar-2026-1",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "failed",
+      "error": "Unexpected calendar semester: 2026년 2학기"
+    },
+    {
+      "id": "calendar-2027-2",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:06:10.938Z",
+      "sections": 7,
+      "bodySha256": "f32668373a5fd6a9ccf2f914865834404aa6bd4a9e6d86d07dad7bc633d4227b",
+      "attachments": []
+    },
+    {
+      "id": "notice-943527",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943527/artclView.do",
+      "status": "rechecked_snapshot_preserved",
+      "fetchedAt": "2026-12-06T12:06:12.449Z",
+      "sections": 1,
+      "bodySha256": "81d73d070b80f6202c838c1929dba0bc7f81babf09abc2e95ae113d2db86bf09",
+      "attachments": [
+        {
+          "name": "1. 2026학년도 2학기 복학 안내문.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013718/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "2. 2026학년도 2학기 일반휴학 안내문.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013719/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "3. 2026학년도 2학기 입대휴학 안내문.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013720/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "4. Return for Fall semester 2026.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013721/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "5. General Leave of Absence for Fall semester 2026.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013722/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "6. 질병휴학 확인서 발급 기준 안내.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013723/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "7. 제5기(2024.01.01. ~ 2026.12.31.) 상급종합병원 지정 기관 명단.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013724/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "calendar-2026-2",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "rechecked_snapshot_preserved",
+      "fetchedAt": "2026-12-06T12:06:14.068Z",
+      "sections": 7,
+      "bodySha256": "178c20f63ba45f00f7e88008a885f5ee8d0e8e9e5bbfb90cbb5fd99e120f45cc",
+      "attachments": []
+    },
+    {
+      "id": "calendar-2027-1",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "rechecked_snapshot_preserved",
+      "fetchedAt": "2026-12-06T12:06:15.671Z",
+      "sections": 7,
+      "bodySha256": "367089ee94c5c03221b1b40520e84a4c3566e294dfe8d47df7496b3ae7c95e4d",
+      "attachments": []
+    },
+    {
+      "id": "notice-943624",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943624/artclView.do",
+      "status": "rechecked_snapshot_preserved",
+      "fetchedAt": "2026-12-06T12:06:17.288Z",
+      "sections": 1,
+      "bodySha256": "030d4c71e7c056861a365b1a06a5bd4148caa0d60c466f683eecfab38730ead1",
+      "attachments": [
+        {
+          "name": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        },
+        {
+          "name": "[외국인 유학생 안내문]단순 동영상 강의 제한_20251218.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013899/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "notice-944360",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+      "status": "rechecked_snapshot_preserved",
+      "fetchedAt": "2026-12-06T12:06:22.097Z",
+      "sections": 1,
+      "bodySha256": "dd43d4687d3c3d70d28a192e0dc8def28ea119e58832b4bf94298ace64a135a1",
+      "attachments": [
+        {
+          "name": "#1. 학부 졸업신청 제도 안내(Notices for Grduation Application).pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015580/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "notice-944806",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+      "status": "rechecked_snapshot_preserved",
+      "fetchedAt": "2026-12-06T12:06:23.733Z",
+      "sections": 1,
+      "bodySha256": "5740c990c174ad6e1376d9a77881365a752cd3434c0b9eb1d0164b22606b9c24",
+      "attachments": [
+        {
+          "name": "2027학년도 1학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1015836/download.do",
+          "extractionStatus": "not_extracted",
+          "text": null
+        }
+      ]
+    },
+    {
+      "id": "calendar-2026-1",
+      "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:08:02.344Z",
+      "sections": 7,
+      "bodySha256": "365d8f2a092dd680c92f85091a780b24d19c246eaafd4029c5a5060f719ad6f7",
+      "attachments": []
+    },
+    {
+      "id": "intra-major-guide",
+      "url": "https://www.yonsei.ac.kr/sc/383/subview.do",
+      "status": "collected",
+      "fetchedAt": "2026-12-06T12:08:03.979Z",
+      "sections": 5,
+      "bodySha256": "59a3b6acbe7a163108243a94bd3277d70a089133adb0338e861edc4a41e91b03",
+      "attachments": []
+    }
+  ],
+  "downloads": [
+    {
+      "id": "quality-attachment-1013499",
+      "documentId": "notice-943397",
+      "name": "2026학년도 2학기 캠퍼스내 복수전공 지원 가능 현황표.pdf",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1013499/download.do",
+      "downloadStatus": "downloaded",
+      "downloadedAt": "2026-12-06T12:05:56.429Z",
+      "byteLength": 51164,
+      "sha256": "3dca6286299309d037b6d600e7bd17371a81f072eb14e7fcebfefd2edb297bd5",
+      "contentType": "application/pdf; charset=UTF-8;",
+      "format": "pdf",
+      "file": ".cache/answer-quality/quality-attachment-1013499.bin"
+    },
+    {
+      "id": "quality-attachment-1013898",
+      "documentId": "notice-943624",
+      "name": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+      "downloadStatus": "downloaded",
+      "downloadedAt": "2026-12-06T12:06:19.115Z",
+      "byteLength": 1919174,
+      "sha256": "5d46c008e7b4a3f690a3f0a3d1a05a30d2c076d1b383fd55b2485be62ec16822",
+      "contentType": "application/pdf; charset=UTF-8;",
+      "format": "pdf",
+      "file": ".cache/answer-quality/quality-attachment-1013898.bin"
+    },
+    {
+      "id": "quality-attachment-1013899",
+      "documentId": "notice-943624",
+      "name": "[외국인 유학생 안내문]단순 동영상 강의 제한_20251218.pdf",
+      "sourceUrl": "https://www.yonsei.ac.kr/bbs/sc/58/1013899/download.do",
+      "downloadStatus": "downloaded",
+      "downloadedAt": "2026-12-06T12:06:20.503Z",
+      "byteLength": 140881,
+      "sha256": "02f64fbea68218d527447d9a1a2be41896a44ba7d5e724bdf4004a6c4b75d584",
+      "contentType": "application/pdf; charset=UTF-8;",
+      "format": "pdf",
+      "file": ".cache/answer-quality/quality-attachment-1013899.bin"
+    }
+  ]
+}

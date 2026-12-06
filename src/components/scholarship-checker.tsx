@@ -1,4 +1,5 @@
 'use client';
+import {ShareTools} from './share-tools';
 import {useEffect,useMemo,useState} from 'react';
 import {scholarshipData,type Scholarship} from '@/lib/administrative-data';
 import {PROFILE_KEY,loadProfile,type Profile} from '@/lib/profile';
@@ -24,16 +25,17 @@ export function ScholarshipChecker() {
  const results=useMemo(()=>now?scholarshipData.records.map(record=>({record,result:evaluateScholarship(record,profile,now)})):[],[now,profile]);
  const hasInfo=hasStudentInformation(profile);
  return <div className="scholarship-shell"><main><h1>나의 장학금</h1><p>필요한 장학금 정보를 찾고, 내 조건을 확인해 보세요.</p><p className="scholarship-note">최종 자격과 예외, 첨부 서류는 공식 공고에서 확인해 주세요.</p><p role="status">{status==='loading'?'프로필을 확인하고 있어요.':hasInfo?'':'프로필을 등록하면 내 조건도 비교할 수 있어요. '}<a href="/profile">{hasInfo?'프로필 수정':'프로필 등록'} →</a></p>
- {(['recruitment','information'] as const).map(group=>{
- const rows=results.filter(({record})=>['recruitment','mentorship_recruitment'].includes(record.recordType)===(group==='recruitment'));
- return <section key={group}><h2>{group==='recruitment'?'장학금 공고':'장학 제도 안내'}</h2>{rows.map(({record:r,result})=>{
+ {(['recruitment','support','information'] as const).map(group=>{
+ const isSupport=(r:Scholarship)=>r.recordType==='mentorship_recruitment'||/IDH|어학교육|지원사업/.test(r.scholarshipName);
+ const rows=results.filter(({record:r})=>group==='support'?isSupport(r):group==='recruitment'?r.recordType==='recruitment'&&!isSupport(r):!['recruitment','mentorship_recruitment'].includes(r.recordType)&&!isSupport(r));
+ return <section key={group}><h2>{group==='recruitment'?'장학금 공고':group==='support'?'기타 지원사업':'장학 제도 안내'}</h2>{rows.map(({record:r,result})=>{
  const comparison=hasInfo?studentComparisons(result.conditions):[];
  const missing=hasInfo?studentMissingFields(result.conditions):[];
  const conditions=studentConditions(r.eligibilityConditions);
  const links=scholarshipLinks(r);
- return <article key={r.id} className="scholarship-card" aria-label={r.scholarshipName}><h3>{r.scholarshipName}</h3>{group==='recruitment'&&<p className="period-chip" data-period={result.period.status}>{periodLabels[result.period.status]}{r.applicationStart?.date||r.applicationDeadline?.date?` · ${r.applicationStart?.date??'시작일 확인 필요'} ~ ${r.applicationDeadline?.date??'마감일 확인 필요'}`:''}</p>}
+ return <article key={r.id} className="scholarship-card" aria-label={r.scholarshipName}><h3>{r.scholarshipName}</h3>{group!=='information'&&<p className="period-chip" data-period={result.period.status}>{periodLabels[result.period.status]}{r.applicationStart?.date||r.applicationDeadline?.date?` · ${r.applicationStart?.date??'시작일 확인 필요'} ~ ${r.applicationDeadline?.date??'마감일 확인 필요'}`:''}</p>}
  {!!comparison.length&&<p className="scholarship-comparison">{comparison.some(c=>c.status==='unsatisfied')?'맞지 않는 항목이 있어요':'입력한 항목은 조건에 맞아요'} · 최종 자격 확인 필요</p>}
- <div className="scholarship-card-actions">{planForDocument(r.documentId)&&<PreparationButton planId={planForDocument(r.documentId)!.id}/>}<AddOfficialButton source={scholarshipSource(r)}/></div><details><summary>상세 정보 보기</summary><p>{types[r.recordType]}{r.applicableSemester?' · '+r.applicableSemester:''}</p>
+ <div className="scholarship-card-actions"><ShareTools kind="scholarship" id={r.id}/>{planForDocument(r.documentId)&&<PreparationButton planId={planForDocument(r.documentId)!.id}/>}<AddOfficialButton source={scholarshipSource(r)}/></div><details><summary>상세 정보 보기</summary><p>{types[r.recordType]}{r.applicableSemester?' · '+r.applicableSemester:''}</p>
  {conditions.length>0&&<section className="student-conditions"><h4>지원 대상·신청 조건</h4>{conditions.map((block,i)=><div key={i}>{block.heading&&<p className="condition-heading">{block.heading}</p>}<ul>{block.lines.map((line,j)=><li key={j}>{line}</li>)}</ul></div>)}</section>}
  {r.applicationMethod?.text&&<section><h4>신청 방법</h4><p>{r.applicationMethod.text}</p></section>}
  {!!r.requiredDocuments.length&&<section><h4>제출 서류</h4><ul>{r.requiredDocuments.map((d,i)=><li key={i}>{d.name}{d.conditionNote?' — '+d.conditionNote:''}</li>)}</ul></section>}
