@@ -75,10 +75,11 @@ export function BrowserAssistant({ question, result }: { question: string; resul
   const total=Object.values(files).reduce((n,f)=>n+f.total,0);
   const message=!enabled?'필요할 때 AI가 관련 공식 문장을 찾아드려요.':phase==='loading'?'AI를 준비하고 있어요.':phase==='generating'?'공식 자료에서 답변을 확인하고 있어요.':phase==='failed'?'AI를 실행하지 못했어요. 기본 검색을 이용해 주세요.':checked&&checkedFor===result?'공식 자료에서 찾은 안내예요.':phase==='ready'?'AI가 준비됐어요.': 'AI 실행을 멈췄어요.';
   function start(){setConfirm(false);load(execution.current.begin(automatic,gpu,mode));}
+  if(!result&&!enabled&&!confirm)return null;
   return <section className="browser-assistant" aria-label="브라우저 AI 안내"><div className="ai-toolbar"><strong>AI로 확인하기</strong>{!busy&&<button className="text-button" onClick={()=>enabled?start():setConfirm(true)}>{enabled?'다시 확인':'AI 사용'}</button>}{busy&&<button className="text-button" onClick={cancel}>AI 실행 취소</button>}{enabled&&<button className="text-button" onClick={()=>{cancel();setEnabled(false);}}>AI 끄기</button>}</div><p role="status">{message}</p>
   {confirm&&<div className="ai-consent"><p>처음에는 약 540MB를 다운로드해요. 기기에 따라 답변에 수십 초 이상 걸릴 수 있어요. 다운로드한 모델은 다음에도 재사용해요.</p><button className="primary" disabled={automatic&&gpu===null} onClick={start}>다운로드하고 시작</button> <button className="text-button" onClick={()=>setConfirm(false)}>취소</button></div>}
   {phase==='loading'&&<div><progress aria-label="AI 준비 진행률" max={total||1} value={total?loaded:undefined}/><span>{total?Math.min(100,Math.round(loaded/total*100))+'%':'다운로드 준비 중'}</span></div>}
-  {checked&&checkedFor===result&&<div className="ai-checked" aria-label="AI 안내">{checked.lines.map((line,i)=><article key={i}><p>{line.text}</p><a href={line.url} target="_blank" rel="noreferrer">공식 출처 ↗</a></article>)}</div>}
+  {checked&&checkedFor===result&&<div className="ai-checked" aria-label="AI 안내">{checked.lines.map((line,i)=><article key={i}><small>{line.heading}</small><p>{line.text}</p><a href={line.url} target="_blank" rel="noreferrer">공식 출처 ↗</a></article>)}</div>}
   {error&&phase==='failed'&&<p role="alert">AI를 사용할 수 없어 공식 검색 결과로 안내해요. 잠시 후 다시 시도해 주세요.</p>}
   <p className="ai-terms"><a href="https://ai.google.dev/gemma/terms">AI 이용 조건</a> · <a href="https://ai.google.dev/gemma/prohibited_use_policy">사용 안내</a></p></section>;
 }

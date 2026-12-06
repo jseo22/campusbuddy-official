@@ -5,6 +5,7 @@ import './service-integration.css';
 import './redesign.css';
 import './brand.css';
 import './smart-planner.css';
+import './experience.css';
 
 export const metadata: Metadata = {
   title: "캠퍼스 버디 | 학교생활의 작은 비서",
