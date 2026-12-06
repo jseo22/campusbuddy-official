@@ -7,6 +7,18 @@ const { POST } = require('../.test-browser/app/api/chat/route.js');
 const request = (question, campus='신촌·국제', action='retrieve') => new Request('http://localhost/api/chat', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({question,campus,action}) });
 const retrieved = searchOfficialDocuments('휴학 신청 방법','신촌·국제');
 const chunks = browserEvidence(retrieved);
+test('method questions exclude period lines even when period mentions portal',()=>{
+ const q='복학 신청은 어디에서 해야 해?';
+ const result=searchOfficialDocuments(q,'신촌·국제');
+ const old=browserEvidence(result,'');
+ const period=old.flatMap(c=>c.lines.map(line=>({c,line}))).find(x=>/^신청기간/.test(x.line));
+ assert.ok(period,'reproduces formerly accepted irrelevant period candidate');
+ assert.equal(validateBrowserAnswer('L1',[{...period.c,lines:[period.line],text:period.line}],q),null);
+ const fixed=browserEvidence(result,q);
+ assert.ok(fixed.some(c=>c.lines.some(l=>/^신청방법/.test(l))));
+ assert.ok(!fixed.some(c=>c.lines.some(l=>/^신청기간/.test(l))));
+ assert.ok(browserEvidence(result,'복학 신청기간은 언제야?').some(c=>c.lines.some(l=>/^신청기간/.test(l))));
+});
 
 test('retrieve bypasses all providers, including paid-enabled and invalid configuration', async () => {
   const before = {...process.env}, fetch = global.fetch;

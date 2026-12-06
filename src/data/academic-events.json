@@ -176,17 +176,18 @@
           "pageNumber": null,
           "quote": "25 (Tue) : 2026-2학기 신입생 수강신청",
           "quoteSha256": "5b0eedeb8cd6ee667083addd133f05f73c3e1bce6e588ad3e2521512643fefe6",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 8월August",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -213,17 +214,18 @@
           "pageNumber": null,
           "quote": "27 (Thu) : 2026-2학기 2차 복학생 수강신청",
           "quoteSha256": "4d347352cf77f840f4264b9c57710c931ad5e6f2cc5e3cc4a6e84f23b2d5e1e2",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 8월August",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -324,17 +326,18 @@
           "pageNumber": null,
           "quote": "03 (Thu) ~ 07 (Mon) : 수강신청 확인 및 변경",
           "quoteSha256": "be6d7888a2bbb8307ddcd7edc8a64bf1825ba9be485c0ecd0aaa43af141bde2b",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 9월September",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -398,17 +401,18 @@
           "pageNumber": null,
           "quote": "14 (Mon) : 미등록자 일반휴학 접수 마감",
           "quoteSha256": "d805e4cceb546ff836eba09b5b32b83bbd0492039911638e8e01c06eceef1508",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 9월September",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -435,17 +439,18 @@
           "pageNumber": null,
           "quote": "14 (Mon) ~ 18 (Fri) : 조기졸업 신청",
           "quoteSha256": "09589e18234c40a5ee22b069841cded4786918e795c662ebb7cfdb979faa7a0d",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 9월September",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -472,17 +477,18 @@
           "pageNumber": null,
           "quote": "13 (Tue) ~ 15 (Thu) : 수강철회",
           "quoteSha256": "3d8d49ccbb97633f464d3f771b132b65dc5e89e93b60481fbb872db2a4fae17d",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 10월October",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -594,17 +600,18 @@
           "pageNumber": null,
           "quote": "13 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
           "quoteSha256": "e96d1ca9e576deb1bf464e47ed0bd6cc070ff480bdab95fb8c6f9679d20dae19",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 11월November",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -631,17 +638,18 @@
           "pageNumber": null,
           "quote": "16 (Mon) : 질병휴학 접수시작",
           "quoteSha256": "41ec1d155ff8a9b5ad2f8246c663aa9a7e04b8b1128a3539fcb73596facfe9de",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 11월November",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -938,7 +946,7 @@
           "pageNumber": null,
           "quote": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
           "quoteSha256": "fe379f28ccc75b01dca8a922287ca3052535cce08efddc012d65d154fb15625a",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         },
         {
           "documentId": "calendar-2027-1",
@@ -949,17 +957,18 @@
           "pageNumber": null,
           "quote": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
           "quoteSha256": "fe379f28ccc75b01dca8a922287ca3052535cce08efddc012d65d154fb15625a",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 2월February",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1034,7 +1043,7 @@
           "pageNumber": null,
           "quote": "22 (Mon) : 학위수여식, 2027-1학기 복학 접수 마감",
           "quoteSha256": "8ab0be1155e9e8afa575c53d403a09bb4e132ccae969bed687b54b8ecc611ddd",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         },
         {
           "documentId": "calendar-2027-1",
@@ -1045,17 +1054,18 @@
           "pageNumber": null,
           "quote": "22 (Mon) : 학위수여식, 2027-1학기 복학 접수 마감",
           "quoteSha256": "8ab0be1155e9e8afa575c53d403a09bb4e132ccae969bed687b54b8ecc611ddd",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 2월February",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1130,7 +1140,7 @@
           "pageNumber": null,
           "quote": "23 (Tue) : 2027-1학기 신입생 수강신청",
           "quoteSha256": "334a8b4f96171f930f028ab93f9cb0b7573db7c6e329d78531a6774fcb3b064c",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         },
         {
           "documentId": "calendar-2027-1",
@@ -1141,17 +1151,18 @@
           "pageNumber": null,
           "quote": "23 (Tue) : 2027-1학기 신입생 수강신청",
           "quoteSha256": "334a8b4f96171f930f028ab93f9cb0b7573db7c6e329d78531a6774fcb3b064c",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 2월February",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1178,7 +1189,7 @@
           "pageNumber": null,
           "quote": "25 (Thu) : 2027-1학기 2차 복학생 수강신청",
           "quoteSha256": "cab25867657911012417ba46a05c8fa2a13f73a633db42cb00b6df848afa100d",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         },
         {
           "documentId": "calendar-2027-1",
@@ -1189,17 +1200,18 @@
           "pageNumber": null,
           "quote": "25 (Thu) : 2027-1학기 2차 복학생 수강신청",
           "quoteSha256": "cab25867657911012417ba46a05c8fa2a13f73a633db42cb00b6df848afa100d",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2026년 2학기 · 2월February",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1300,17 +1312,18 @@
           "pageNumber": null,
           "quote": "10 (Wed) ~ 12 (Fri) : 2027-1학기 추가등록",
           "quoteSha256": "ca8f0378b96acdf3bbe75a531e48b9751c570bd6f5c81e4a0334ef47debb30d5",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 3월March",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1337,17 +1350,18 @@
           "pageNumber": null,
           "quote": "15 (Mon) : 미등록자 일반휴학 접수 마감",
           "quoteSha256": "d24fc498a4959778b732514eb5a7b465d58c0cdb73ed1559730a95a393efc98e",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 3월March",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1374,17 +1388,18 @@
           "pageNumber": null,
           "quote": "15 (Mon) ~ 19 (Fri) : 조기졸업 신청",
           "quoteSha256": "53e6396bff4f7609a2c5e8987e8233087c58db08c343d7cebcb7bf082b546402",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 3월March",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1411,17 +1426,18 @@
           "pageNumber": null,
           "quote": "13 (Tue) ~ 15 (Thu) : 수강철회",
           "quoteSha256": "3d8d49ccbb97633f464d3f771b132b65dc5e89e93b60481fbb872db2a4fae17d",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 4월April",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1581,17 +1597,18 @@
           "pageNumber": null,
           "quote": "14 (Fri) : 학기 2/3선, 일반휴학 접수 마감",
           "quoteSha256": "50c1c0f52a13b9be39243255af5182a032b20a6c2dabb78c5d2284807b9533b4",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 5월May",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1618,17 +1635,18 @@
           "pageNumber": null,
           "quote": "17 (Mon) : 질병휴학 접수시작",
           "quoteSha256": "5797e77a231eee8397b62947d62ad3a3dfba0c82dc3a2f83c6dd7dd2b97996fc",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 5월May",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1655,17 +1673,18 @@
           "pageNumber": null,
           "quote": "01 (Tue) : 2027-1학기 질병휴학 접수 마감",
           "quoteSha256": "e2d345ac2ff96e248c405feaf788069b4c78ab073cfad1ec1752c16b33fb75fc",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 6월June",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
@@ -1999,17 +2018,18 @@
           "pageNumber": null,
           "quote": "20 (Fri) ~ 26 (Thu) : 2027-2학기 등록",
           "quoteSha256": "02d122999467651ee2142ae8f12b4f476efb4f1622b6c765d29d639a47d896b8",
-          "verificationStatus": "extracted_unreviewed"
+          "verificationStatus": "reviewed_against_source"
         }
       ],
-      "verificationStatus": "extracted_unreviewed",
+      "verificationStatus": "reviewed_against_source",
       "status": "needs_confirmation",
       "supersedes": null,
       "readyForPlanner": false,
       "notes": [
         "공식 월 제목: 2027년 1학기 · 8월August",
         "날짜 정규화는 공식 학기 화면의 월/연도 문맥 기준. 시각은 원문에 없어 null",
-        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요"
+        "적용 대상 세부 조건을 확인한 뒤 플래너에서 수동 선택 필요",
+        "STEP 22: 공식 월 제목·연도·시작/종료일 재대조. 개인 적용 대상 미판단, 자동 플래너 등록 없음."
       ]
     },
     {
