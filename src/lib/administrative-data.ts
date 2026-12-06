@@ -39,7 +39,7 @@ export type AcademicEvent = {
   readyForPlanner: boolean; notes: string[];
 };
 export type Dataset<T> = { schemaVersion: 1; generatedAt: string; sourceDatasetSha256: string; records: T[] };
-// These JSON files are validated by test:structured. No UI/eligibility engine consumes them yet.
+// Public datasets validated by test:structured. Personal comparisons run in the browser.
 export const scholarshipData = scholarships as unknown as Dataset<Scholarship>;
 export const academicEventData = events as unknown as Dataset<AcademicEvent>;
 

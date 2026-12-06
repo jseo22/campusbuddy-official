@@ -83,6 +83,7 @@ export function BuddyWorkspace() {
         <a className="brand" href="/" aria-label="CampusBuddy 홈"><span className="brand-icon">b<span>✦</span></span>CampusBuddy<span className="beta">개발 중</span></a>
         <nav aria-label="주 메뉴">
           <a href="/profile">내 프로필</a>
+          <a href="/scholarships">장학 조건</a>
           <button className={tab === "assistant" ? "nav-active" : ""} onClick={() => setTab("assistant")}>버디에게 질문</button>
           <button className={tab === "planner" ? "nav-active" : ""} onClick={() => setTab("planner")}>내 플래너{tasks.length > 0 && <span className="nav-count">{tasks.length - completed}</span>}</button>
         </nav>
