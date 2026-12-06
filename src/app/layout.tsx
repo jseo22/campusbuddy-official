@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import {ServiceNav} from '@/components/service-nav';
 import './service-integration.css';
+import './redesign.css';
 
 export const metadata: Metadata = {
   title: "CampusBuddy | 연세대 생활의 다음 한 걸음",
