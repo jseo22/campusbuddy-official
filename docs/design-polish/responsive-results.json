@@ -1,0 +1,226 @@
+[
+  {
+    "page": "home",
+    "client": 375,
+    "head": "복잡한 학교 공지,버디에게 물어봐!",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "scholarships",
+    "client": 375,
+    "head": "나의 장학금",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "planner",
+    "client": 375,
+    "head": "나의 플래너",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "calendar",
+    "client": 375,
+    "head": "나의 플래너",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "profile",
+    "client": 375,
+    "head": "내 프로필",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "buddy",
+    "client": 375,
+    "head": "나의 버디",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "feedback",
+    "client": 375,
+    "head": "버디에게 의견을 들려주세요!",
+    "scroll": 375,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "page": "home",
+    "client": 753,
+    "head": "복잡한 학교 공지,버디에게 물어봐!",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "scholarships",
+    "client": 753,
+    "head": "나의 장학금",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "planner",
+    "client": 753,
+    "head": "나의 플래너",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "calendar",
+    "client": 753,
+    "head": "나의 플래너",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "profile",
+    "client": 753,
+    "head": "내 프로필",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "buddy",
+    "client": 753,
+    "head": "나의 버디",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "feedback",
+    "client": 753,
+    "head": "버디에게 의견을 들려주세요!",
+    "scroll": 753,
+    "width": 768,
+    "overflow": false
+  },
+  {
+    "page": "home",
+    "client": 1009,
+    "head": "복잡한 학교 공지,버디에게 물어봐!",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "scholarships",
+    "client": 1009,
+    "head": "나의 장학금",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "planner",
+    "client": 1009,
+    "head": "나의 플래너",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "calendar",
+    "client": 1009,
+    "head": "나의 플래너",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "profile",
+    "client": 1009,
+    "head": "내 프로필",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "buddy",
+    "client": 1009,
+    "head": "나의 버디",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "feedback",
+    "client": 1009,
+    "head": "버디에게 의견을 들려주세요!",
+    "scroll": 1009,
+    "width": 1024,
+    "overflow": false
+  },
+  {
+    "page": "home",
+    "client": 1425,
+    "head": "복잡한 학교 공지,버디에게 물어봐!",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  },
+  {
+    "page": "scholarships",
+    "client": 1425,
+    "head": "나의 장학금",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  },
+  {
+    "page": "planner",
+    "client": 1425,
+    "head": "나의 플래너",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  },
+  {
+    "page": "calendar",
+    "client": 1425,
+    "head": "나의 플래너",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  },
+  {
+    "page": "profile",
+    "client": 1425,
+    "head": "내 프로필",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  },
+  {
+    "page": "buddy",
+    "client": 1425,
+    "head": "나의 버디",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  },
+  {
+    "page": "feedback",
+    "client": 1425,
+    "head": "버디에게 의견을 들려주세요!",
+    "scroll": 1425,
+    "width": 1440,
+    "overflow": false
+  }
+]

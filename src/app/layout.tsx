@@ -1,12 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import {ServiceNav} from '@/components/service-nav';
-import './service-integration.css';
-import './redesign.css';
-import './brand.css';
-import './smart-planner.css';
-import './experience.css';
-import './engagement.css';
+import './design-system.css';
 import {GrowthToast} from '@/components/buddy-growth';
 
 export const metadata: Metadata = {
