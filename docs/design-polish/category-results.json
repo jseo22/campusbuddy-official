@@ -1,0 +1,58 @@
+[
+  {
+    "label": "전체",
+    "count": 48,
+    "scroll": 375,
+    "selected": "전체",
+    "width": 390
+  },
+  {
+    "label": "장학금",
+    "count": 6,
+    "scroll": 375,
+    "selected": "장학금",
+    "width": 390
+  },
+  {
+    "label": "학사 일정",
+    "count": 6,
+    "scroll": 375,
+    "selected": "학사 일정",
+    "width": 390
+  },
+  {
+    "label": "수강신청",
+    "count": 8,
+    "scroll": 375,
+    "selected": "수강신청",
+    "width": 390
+  },
+  {
+    "label": "휴학·복학",
+    "count": 10,
+    "scroll": 375,
+    "selected": "휴학·복학",
+    "width": 390
+  },
+  {
+    "label": "졸업",
+    "count": 8,
+    "scroll": 375,
+    "selected": "졸업",
+    "width": 390
+  },
+  {
+    "label": "전공 신청",
+    "count": 7,
+    "scroll": 375,
+    "selected": "전공 신청",
+    "width": 390
+  },
+  {
+    "label": "등록금",
+    "count": 3,
+    "scroll": 375,
+    "selected": "등록금",
+    "width": 390
+  }
+]

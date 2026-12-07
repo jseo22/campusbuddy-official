@@ -4,7 +4,7 @@ import { BrowserModel, probeWebGPU, type ModelPhase, type WorkerPort } from "@/l
 import { type Result } from "@/lib/browser-ai/protocol";
 import { browserEvidence, validateBrowserAnswer, type BrowserEvidence, type CheckedBrowserAnswer } from "@/lib/browser-rag";
 import type { SearchAnswer } from "@/lib/ai-contract";
-import "./browser-assistant.css";
+
 import {ExecutionPolicy} from "@/lib/browser-ai/execution-policy";
 
 type FileProgress = { loaded: number; total: number; done: boolean };

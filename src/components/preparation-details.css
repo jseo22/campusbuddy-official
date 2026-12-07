@@ -1,0 +1,65 @@
+/* Shared information hierarchy for saved tasks and the preparation preview. */
+.preparation-detail-content{display:grid;gap:12px;min-width:0}
+.preparation-instructions{display:grid;gap:6px;color:var(--ink);font-size:14px;line-height:1.65;overflow-wrap:anywhere}
+.preparation-instructions p+p{margin:0}
+.conditional-label{justify-self:start;padding:3px 8px;border-radius:6px;background:var(--warning-bg);color:var(--warning);font-size:12px;font-weight:600}
+.preparation-date-surface{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px 12px;background:#f5f1ff;border-radius:10px;padding:12px}
+.preparation-date-heading{display:flex;align-items:center;gap:7px;color:var(--action);font-size:14px}
+.preparation-date-heading strong{font-weight:600}
+.preparation-date-control{min-width:0}.preparation-date-control>input[type=date]{width:156px;min-height:40px;padding:8px 10px;font-size:14px;background:white;border-color:#dfd7ef}
+.preparation-official-due{grid-column:1/-1;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);line-height:1.6}
+.preparation-official-due span{font-weight:600;color:var(--ink)}
+.preparation-detail-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:24px;font-size:13px;color:var(--muted)}
+.preparation-detail-footer a{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-size:13px}
+.recommendation-label{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.recommendation-label>span{color:var(--purple)}
+.scheduled-task{padding:12px 14px}.task-row{align-items:flex-start;gap:8px}
+.task-row label{padding:0;gap:10px;align-items:flex-start;min-width:0}
+.task-row label input{margin-top:4px}.task-main{display:flex;flex-direction:column;gap:4px;min-width:0}
+.task-title{font-size:15px;font-weight:650;line-height:1.6;color:var(--ink)}
+.task-title.done{color:var(--muted);font-weight:500}
+.task-main .task-date-summary{display:block;margin:0;font-size:13px;font-weight:400;color:var(--muted);line-height:1.6}
+.task-actions{display:flex;align-items:center;gap:2px;flex:none}
+.task-actions button{width:30px;height:30px;min-height:30px;padding:6px}
+.task-expand svg{transition:transform .15s}.task-expand[aria-expanded=true] svg{transform:rotate(180deg)}
+.task-detail{margin:12px 0 0 28px;min-width:0}
+.task-detail .date-inputs{margin:0;flex-wrap:wrap}.task-detail .date-inputs label{min-width:124px}
+.task-detail .official-source{margin-top:12px}
+.preparation-group{position:relative;padding:16px;margin:0 0 16px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.preparation-group>summary{display:flex;align-items:center;gap:10px;padding-right:34px;min-height:44px}
+.preparation-group>summary::before{content:none!important}
+.preparation-group>summary .feature-icon{width:36px;height:36px;border-radius:11px}
+.prep-group-title{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.preparation-group>summary .prep-group-title strong{font-size:18px;font-weight:650;line-height:1.5;color:var(--ink);margin:0;white-space:normal;overflow-wrap:anywhere}
+.prep-group-title>span{font-size:12px!important;font-weight:400;line-height:1.6;white-space:normal!important}
+.preparation-group>summary .prep-group-count{font-size:12px;white-space:nowrap;align-self:center}
+.preparation-group[open]>summary{margin-bottom:12px}
+.prep-group-toolbar{position:absolute;top:18px;right:12px}
+.prep-group-menu{position:relative}.prep-group-menu>summary{display:flex;align-items:center;justify-content:center;list-style:none;width:30px;height:30px;min-height:30px;border-radius:8px;font-size:20px;letter-spacing:1px;color:var(--muted);margin:0!important}
+.prep-group-menu>summary::-webkit-details-marker{display:none}.prep-group-menu>summary:hover{background:var(--lav)}
+.prep-group-menu-content{position:absolute;right:0;top:36px;width:180px;padding:8px;background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #27324b15;z-index:5;display:flex;flex-direction:column;gap:4px}
+.prep-group-menu-content .text-button{padding:8px;font-size:13px;min-height:36px}.prep-group-menu-content .g-share-options{right:0}
+.prep-group-summary{display:flex;align-items:center;gap:12px;margin:0 0 12px}
+.prep-group-summary progress{flex:1;min-width:0;width:auto;height:6px}.prep-group-summary a{font-size:12px;white-space:nowrap}
+.preparation-group .scheduled-task{padding:12px 0;border-top:0;border-bottom:1px solid var(--line)}
+.preparation-group .scheduled-task:last-of-type{border-bottom:0}
+.task-list-heading{min-height:36px}.task-list-heading h2{font-size:22px}
+.scheduled-tasks{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.scheduled-tasks>.calendar-help{margin:12px 0 16px}.scheduled-tasks .preparation-group{box-shadow:none;padding:16px;margin-bottom:12px}
+.calendar-heading{min-height:36px}
+.group-delete-confirm{padding-top:12px;font-size:14px;line-height:1.65}
+.preparation-preview .prep-choices article{display:block;padding:16px 0}
+.preparation-preview .prep-choice{font-weight:650;font-size:15px;line-height:1.6}
+.preparation-preview .preparation-detail-content{margin:10px 0 0 28px}
+.preparation-preview .prep-choice small{font-weight:400}
+@media(max-width:600px){
+ .scheduled-tasks{padding:16px 12px}.scheduled-tasks .preparation-group{padding:14px 12px}
+ .preparation-group>summary{flex-wrap:nowrap;gap:8px;padding-right:26px;align-items:flex-start}
+ .preparation-group>summary .prep-group-title strong{font-size:18px}
+ .preparation-group>summary .prep-group-count{font-size:12px;white-space:nowrap;text-align:right;flex:none}
+ .prep-group-toolbar{top:16px;right:6px}.task-actions{gap:0}.task-actions button{width:28px;height:30px}
+ .task-detail{margin-left:0}.preparation-date-surface{padding:12px;gap:8px;grid-template-columns:1fr}
+ .preparation-date-control>input[type=date]{width:100%;min-height:42px}.preparation-date-control{width:100%}
+ .task-detail .date-inputs{gap:8px}.task-detail .date-inputs label{min-width:100px}
+ .preparation-preview .preparation-detail-content{margin-left:0}.preparation-detail-footer{gap:10px}
+}

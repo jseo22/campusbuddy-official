@@ -1,0 +1,170 @@
+[
+  {
+    "page": "home",
+    "active": [],
+    "activeBackground": null,
+    "headerRows": 2,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "page": "scholarships",
+    "active": [
+      "나의 장학금"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 2,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "page": "planner",
+    "active": [
+      "나의 플래너"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 2,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "page": "profile",
+    "active": [
+      "내 프로필"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 2,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "page": "home",
+    "active": [],
+    "activeBackground": null,
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "page": "scholarships",
+    "active": [
+      "나의 장학금"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "page": "planner",
+    "active": [
+      "나의 플래너"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "page": "profile",
+    "active": [
+      "내 프로필"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "page": "home",
+    "active": [],
+    "activeBackground": null,
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "page": "scholarships",
+    "active": [
+      "나의 장학금"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "page": "planner",
+    "active": [
+      "나의 플래너"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "page": "profile",
+    "active": [
+      "내 프로필"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "page": "home",
+    "active": [],
+    "activeBackground": null,
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "page": "scholarships",
+    "active": [
+      "나의 장학금"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "page": "planner",
+    "active": [
+      "나의 플래너"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "page": "profile",
+    "active": [
+      "내 프로필"
+    ],
+    "activeBackground": "rgba(0, 0, 0, 0)",
+    "headerRows": 1,
+    "menuBackground": "rgba(0, 0, 0, 0)",
+    "overflow": false,
+    "width": 1440
+  }
+]
