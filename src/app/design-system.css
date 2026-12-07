@@ -129,3 +129,11 @@ footer{max-width:var(--page-width);display:flex;align-items:center;gap:20px;bord
 .g-first-preparation {display:grid;gap:12px;margin:16px 0;}
 .g-first-preparation > p {margin:0;word-break:keep-all;overflow-wrap:anywhere;}
 .g-first-preparation > .primary {width:100%;white-space:normal;text-align:center;word-break:keep-all;overflow-wrap:anywhere;}
+
+/* Beta release: restrained, responsive notices. */
+.release-beta{font-size:10px;letter-spacing:.04em;font-weight:700;color:var(--action);background:var(--lav);border-radius:5px;padding:3px 6px;line-height:1.4;flex:none}
+.beta-note{max-width:780px;margin:12px auto 8px;color:var(--muted);font-size:12px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+.beta-answer-note{font-size:12px;color:var(--muted);line-height:1.65;border-top:1px solid var(--line);padding-top:10px;margin-top:12px;word-break:keep-all;overflow-wrap:anywhere}
+.policy-links{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0}.policy-links a,.policy-page a{color:var(--action);text-decoration:underline;text-underline-offset:3px}
+.policy-page{max-width:760px;margin:32px auto;padding:28px;background:var(--surface,#fff);border:1px solid var(--line);border-radius:20px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}.policy-page h1{font-size:28px;margin-bottom:16px}.policy-page h2{font-size:18px;margin:24px 0 8px}.policy-page p,.policy-page li{font-size:14px;margin:8px 0}.policy-page ul{padding-left:20px;list-style:disc}.policy-page .policy-back{display:inline-block;margin-top:24px}
+@media(max-width:720px){.service-nav .brand{gap:5px}.release-beta{font-size:9px;padding:2px 4px}.policy-page{margin:20px 16px;padding:20px}.policy-page h1{font-size:24px}}

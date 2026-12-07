@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useSyncExternalStore} from 'react';
+import Link from 'next/link';
 import {usePathname} from 'next/navigation';
 import {chooseUsageConsent,flushUsage,recordUsage,recordBasicVisit,subscribeUsageConsent,usageConsent} from '@/lib/usage-client';
 import './usage-consent.css';
@@ -17,6 +18,7 @@ export function UsageConsent(){
   return()=>{document.removeEventListener('click',click);document.removeEventListener('visibilitychange',flush);window.removeEventListener('pagehide',hide);};
  },[]);
  return <aside className="usage-settings" aria-label="개인정보 및 이용 분석">
+  <nav className="policy-links" aria-label="서비스 안내"><Link href="/privacy">개인정보 처리방침</Link><Link href="/contact">서비스 문의</Link></nav>
   <p>기본 방문 정보는 서비스 개선을 위해 기록돼요. 상세 기능 이용 분석은 선택 사항이에요.</p>
   <details><summary>개인정보 및 이용 분석 설정</summary>
    <p>서비스 개선을 위해 접속 시 방문 시간, 최초 접속 페이지, 제한된 유입 채널과 기기 유형을 기록해요. 방문마다 새로 생성하는 중복 방지 번호만 사용하며, 기본 방문 기록에는 지속적인 브라우저 ID, IP 주소 또는 기능 이용 기록을 저장하지 않아요.</p>

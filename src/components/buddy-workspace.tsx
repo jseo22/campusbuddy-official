@@ -53,6 +53,7 @@ function ask(text:string){chat.current?.ask(text);setQuestion('');}
             </form>
             <div className="topic-buttons" aria-label="행정 주제">{orderedTopics.map(topic=><button key={topic.id} onClick={()=>ask(topic.question)}><span aria-hidden="true">{topic.icon}</span> {topic.title}</button>)}</div>
             <p className="availability">신촌·국제캠퍼스 학부 안내</p>
+            <p className="beta-note">베타 서비스로 일부 정보가 부족하거나 달라질 수 있어요. 중요한 일정과 신청 조건은 학교 공식 공지를 확인해 주세요. 개인정보는 질문에 입력하지 말아 주세요.</p>
           </section>
 
           <ConsultationChat ref={chat} campus={campus} retrieve={retrieve} onActiveChange={setChatActive}/>
