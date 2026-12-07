@@ -1,0 +1,132 @@
+[
+  {
+    "id": "exchange-application",
+    "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+    "title": "국제처 해외파견 지원 자격 및 참가 절차",
+    "category": "교환학생",
+    "campus": "신촌·국제",
+    "selector": "#contentsarea",
+    "discoveryUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06"
+  },
+  {
+    "id": "exchange-overview",
+    "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_02",
+    "title": "국제처 해외파견 프로그램 안내",
+    "category": "교환학생",
+    "campus": "신촌·국제",
+    "selector": "#contentsarea",
+    "discoveryUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06"
+  },
+  {
+    "id": "exchange-faq",
+    "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06",
+    "title": "국제처 해외파견 FAQ",
+    "category": "교환학생",
+    "campus": "신촌·국제",
+    "selector": "#contentsarea",
+    "discoveryUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06"
+  },
+  {
+    "id": "exchange-credit",
+    "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_05",
+    "title": "국제처 해외파견 학점인정",
+    "category": "학점인정",
+    "campus": "신촌·국제",
+    "selector": "#contentsarea",
+    "discoveryUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06"
+  },
+  {
+    "id": "uc-exchange",
+    "url": "https://uc.yonsei.ac.kr/uc/intro/exchange.do",
+    "title": "학부대학 해외파견프로그램",
+    "category": "교환학생",
+    "campus": "신촌·국제",
+    "selector": "#cms-content",
+    "discoveryUrl": "https://uc.yonsei.ac.kr/uc/intro/exchange.do"
+  },
+  {
+    "id": "retake-guide",
+    "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+    "title": "연세대학교 재수강",
+    "category": "성적·학점",
+    "campus": "신촌·국제",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/279/subview.do"
+  },
+  {
+    "id": "grade-guide",
+    "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+    "title": "연세대학교 성적 평가 및 출석",
+    "category": "성적·학점",
+    "campus": "신촌·국제",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/279/subview.do"
+  },
+  {
+    "id": "credit-guide",
+    "url": "https://www.yonsei.ac.kr/sc/385/subview.do",
+    "title": "연세대학교 학점인정절차",
+    "category": "학점인정",
+    "campus": "신촌·국제",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/385/subview.do"
+  },
+  {
+    "id": "certificate-online",
+    "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+    "title": "연세대학교 인터넷 증명 발급",
+    "category": "증명서",
+    "campus": "신촌·국제",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/279/subview.do"
+  },
+  {
+    "id": "certificate-counter",
+    "url": "https://yonsei.ac.kr/sc/409/subview.do",
+    "title": "연세대학교 창구 증명 발급",
+    "category": "증명서",
+    "campus": "신촌·국제",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/405/subview.do"
+  },
+  {
+    "id": "facility-guide",
+    "url": "https://www.yonsei.ac.kr/sc/361/subview.do",
+    "title": "연세대학교 신촌 복지·체육시설",
+    "category": "학생 지원",
+    "campus": "신촌",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/279/subview.do"
+  },
+  {
+    "id": "student-support",
+    "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+    "title": "연세대학교 신촌 행정부서",
+    "category": "학생 지원",
+    "campus": "신촌",
+    "selector": "#_contentBuilder",
+    "discoveryUrl": "https://www.yonsei.ac.kr/sc/279/subview.do"
+  },
+  {
+    "id": "dorm-guide",
+    "url": "https://dorm.yonsei.ac.kr/sub.php?code=020300",
+    "title": "연세대학교 신촌 생활관 신청안내",
+    "category": "기숙사",
+    "campus": "신촌",
+    "selector": "#mqContent_box",
+    "discoveryUrl": "https://dorm.yonsei.ac.kr/"
+  },
+  {
+    "id": "exchange-call-2027-2",
+    "url": "https://cs.yonsei.ac.kr/csai_en/board/facultyBoard.do?article.offset=0&articleLimit=10&articleNo=482418&mode=view",
+    "title": "2027학년도 가을학기 국제처 해외파견프로그램 설명회 및 지원 일정",
+    "category": "교환학생",
+    "campus": "신촌·국제",
+    "selector": ".b-content-box",
+    "kind": "notice",
+    "applicableSemester": "2027-2",
+    "publishedAt": "2026-10-16",
+    "scopeNote": "첨단컴퓨팅학부가 게시한 국제처 공통 설명회 안내입니다. 학과별 조건이 아닌 공통 지원 일정만 사용합니다. 전체 전형·제출 서류는 국제처의 해당 학기 안내책자를 확인하세요.",
+    "discoveryUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_01"
+  }
+]

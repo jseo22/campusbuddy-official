@@ -21,6 +21,13 @@ for(const r of scholarships){
  plans.push({id:'prep-'+r.documentId,documentId:r.documentId,scholarshipId:r.id,title:r.scholarshipName,category:'장학금',sourceUrl:r.sourceEvidence[0]?.sourceUrl??method.sourceEvidence[0].sourceUrl,applicableSemester:r.applicableSemester,officialStart:point(r.applicationStart),officialDeadline:point(r.applicationDeadline),partial:true,items:entries});
 }
 function general(id,title,category,selections){const doc=docs.find(d=>d.id===id);if(!doc)throw Error(id);const entries=selections.map(([key,label,type,requirement,pattern,extra={}])=>{const section=doc.sections.find(s=>s.text.split('\n').some(l=>l.includes(pattern)));const line=section?.text.split('\n').find(l=>l.includes(pattern));if(!line)throw Error(id+': '+pattern);return item(key,label,type,requirement,[evidence(doc,line,doc.sections.indexOf(section))],{link:doc.url,...extra});});plans.push({id:'prep-'+id,documentId:id,scholarshipId:null,title,category,sourceUrl:doc.url,applicableSemester:doc.applicableSemester??null,officialStart:null,officialDeadline:null,partial:true,items:entries});}
+
+general('exchange-application','정규학기 교환학생 지원 준비','교환학생',[
+ ['notice','해당 파견 학기 모집 공고·안내책자 확인','check','recommended','학기별 전형 일정과 배정가능 대학 명단은'],
+ ['english','영어권 지원용 온라인 지원서·TOEFL 성적표 준비','document','conditional','온라인 지원서, TOEFL 성적표 1부',{condition:'영어권 전형 지원자',dependsOn:['notice']}],
+ ['language','비영어권 공인어학증명서 준비','document','conditional','온라인 지원서, 해당 언어의 공인어학증명서 1부',{condition:'비영어권 전형 지원자',dependsOn:['notice']}],
+ ['apply','연세포탈에서 해외파견프로그램 신청','submission','required','연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 국제학생교류',{dependsOn:['notice','english','language']}],
+]);
 general('leave','일반휴학 준비','휴학·복학',[
  ['check','내 휴학 가능 학기 조회','check','recommended','본인의 최대 휴학가능 학기 및 사용학기는'],
  ['return','반납할 장학금·도서 확인','procedure','conditional','장학금과 미납도서 반납 후',{condition:'반납할 장학금이나 미납도서가 있는 경우'}],

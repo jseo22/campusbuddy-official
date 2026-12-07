@@ -1,0 +1,3975 @@
+{
+  "evaluatedAt": "2026-12-07T03:50:52.216Z",
+  "fixedNow": "2026-12-07T03:00:00.000Z",
+  "summary": {
+    "coverage": {
+      "documents": 41,
+      "sections": 179,
+      "attachments": 55
+    },
+    "total": 104,
+    "documentHit": 23,
+    "clarification": 26,
+    "answerPresent": 49,
+    "meanMs": 0.7231769230769228,
+    "modelEnabled": false
+  },
+  "rows": [
+    {
+      "id": "q001",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "일반휴학은 최대 몇 학기야?"
+      ],
+      "query": "일반휴학은 최대 몇 학기야?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "일반휴학은 최대 몇 학기야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "leave"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "title": "연세대학교 학사행정 · 휴학"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "최대 휴학 학기는 입학 유형에 따라 다릅니다. 당초입학자·편입생 등 적용 대상을 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 6.5708000000000055,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q002",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "복학은 어디서 신청해?"
+      ],
+      "query": "복학  복학은 어디서 신청해?",
+      "state": {
+        "intent": "return",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "복학은 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청",
+      "documentIds": [
+        "return"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/377/subview.do",
+          "title": "연세대학교 학사행정 · 복학"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.7424999999999997,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q003",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "2027학년도 1학기 휴학 신청 기간은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 휴학 신청 기간은?",
+        "stage": "type",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어떤 휴학을 생각하고 있나요?",
+        "choices": [
+          "일반휴학",
+          "입대휴학",
+          "질병휴학",
+          "잘 모르겠어요"
+        ]
+      },
+      "answer": "어떤 휴학을 생각하고 있나요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.07730000000000103,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q004",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "군휴학 서류가 뭐야?"
+      ],
+      "query": "입대휴학  군휴학 서류가 뭐야?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "입대휴학",
+        "major": null,
+        "root": "군휴학 서류가 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "입대휴학은 입영통지서 첫 장 등 입영 근거서류 제출이 필요해요.\n신청방법\n연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청하며 입영통지서(첫장)를 제출\n입영근거서류 미제출시 휴학 승인이 불가함\n신청기간\n학기 2/3선(5월, 11월 중순경) 이전 입대자 : 입영통지서 수령일 ~ 입영일\n학기 2/3선 이후 입대자 : 입영 1주일 전부터 입영일까지\n학기 재학 의사가 없으나 개강일 2주 이내에 입영통지서를 수령하지 못한 경우 먼저 일반휴학을 신청한 후, 추후 입영통지서를 수령하고 입대휴학을 신청해야 등록금을 납부하지 않고 휴학이 가능함\n입대휴학 신청하기\n해당 학기 휴·복학 공고와 개인별 추가 서류를 확인해 주세요.",
+      "documentIds": [
+        "leave",
+        "notice-943527",
+        "notice-942332"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "title": "연세대학교 학사행정 · 휴학"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 7.402500000000003,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q005",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "질병휴학은 어떻게 해?"
+      ],
+      "query": "질병휴학  질병휴학은 어떻게 해?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "질병휴학",
+        "major": null,
+        "root": "질병휴학은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.1483999999999952,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q006",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "휴학 취소할 수 있어?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "휴학 취소할 수 있어?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기에 휴학할 예정인가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기에 휴학할 예정인가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 10.299800000000005,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q007",
+      "split": "holdout",
+      "category": "휴학·복학",
+      "turns": [
+        "휴학하고 싶어"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "휴학하고 싶어",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기에 휴학할 예정인가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기에 휴학할 예정인가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.24549999999999272,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q008",
+      "split": "holdout",
+      "category": "휴학·복학",
+      "turns": [
+        "일반휴학 신청 방법",
+        "필요한 서류는 뭐야?"
+      ],
+      "query": "일반휴학  필요한 서류는 뭐야?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "일반휴학의 별도 필수 제출서류 목록은 확보한 일반 안내에서 확인하지 못했어요.\n신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청\n신청기간 : 매년 2월 또는 8월에 있으며, 1월 또는 7월초 학교 홈페이지 및 연세포탈서비스의 휴/복학 공지사항을 통해 안내\n일반휴학 신청하기\n해당 학기 휴·복학 공고와 개인별 추가 서류를 확인해 주세요.",
+      "documentIds": [
+        "leave"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "title": "연세대학교 학사행정 · 휴학"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.147500000000008,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q009",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "장학금 종류 알려줘"
+      ],
+      "query": "장학금 종류 알려줘",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장학금 종류 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "국가장학금\n국가근로 장학금\n주거안정장학금\n연세한마음 장학금\n글로벌인재학부 우수외국인장학금\n언더우드 우수외국인 장학금",
+      "documentIds": [
+        "scholarship-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/292/subview.do",
+          "title": "연세대학교 학부장학금 · 장학금 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.1332000000000022,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q010",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "연세장학금 조건은?"
+      ],
+      "query": "장학금  연세장학금 조건은?",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "연세장학금 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "notice-944800"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+          "title": "2027학년도 국가장학금 지원구간 개편에 따른 연세장학금 지급 기준 변경 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 일반 안내와 학기별 변경 공지 또는 원문 불일치가 있습니다. 적용 학기와 담당 부서의 최신 안내를 함께 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.8127999999999957,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q011",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "지금 신청 가능한 장학금 있어?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "지금 신청 가능한 장학금 있어?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.20609999999999218,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q012",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "학비 지원 제도가 뭐야?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학비 지원 제도가 뭐야?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.1676000000000073,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q013",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "장학금 받으려면 평점 몇 점?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장학금 받으려면 평점 몇 점?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.15579999999999927,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q014",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "2030학년도 1학기 장학금 마감은?"
+      ],
+      "query": "2030학년도 1학기 장학금  2030학년도 1학기 장학금 마감은?",
+      "state": {
+        "intent": "scholarship",
+        "semester": "2030-1",
+        "subtype": null,
+        "major": null,
+        "root": "2030학년도 1학기 장학금 마감은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.7870999999999952,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q015",
+      "split": "holdout",
+      "category": "장학금",
+      "turns": [
+        "장학 지원 받고 싶어"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장학 지원 받고 싶어",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.21560000000000912,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q016",
+      "split": "holdout",
+      "category": "장학금",
+      "turns": [
+        "장학금 신청 방법",
+        "나도 받을 수 있어?"
+      ],
+      "query": "장학금  장학금 신청 방법",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "나도 받을 수 있어?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [
+        "notice-944772",
+        "notice-944768",
+        "notice-944798"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "title": "2027년 1학기 1차 국가근로장학금 학생 신청기간 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+          "title": "[국가근로] 2026학년도 겨울학기 국가근로장학금 희망근로지 1차 신청 안내 (신촌캠퍼스)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+          "title": "[교외장학] IDH 제4차 북한배경대학생 어학교육지원 장학사업 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.6809999999999974,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q017",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 변경은 어떻게 해?"
+      ],
+      "query": "수강신청 변경  수강신청 변경은 어떻게 해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청 변경",
+        "major": null,
+        "root": "수강신청 변경은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "course-guide",
+        "notice-944481"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.7306999999999988,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q018",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강 정정 어디서 해?"
+      ],
+      "query": "수강신청 변경  수강 정정 어디서 해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청 변경",
+        "major": null,
+        "root": "수강 정정 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "course-guide",
+        "notice-944481"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.2406000000000006,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q019",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "2027학년도 1학기 수강신청 언제야?"
+      ],
+      "query": "2027학년도 1학기 수강신청  2027학년도 1학기 수강신청 언제야?",
+      "state": {
+        "intent": "course",
+        "semester": "2027-1",
+        "subtype": "수강신청",
+        "major": null,
+        "root": "2027학년도 1학기 수강신청 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "아직 신청 기간 전이에요.\n2027-1학기 수강신청: 2027-02-15 ~ 2027-02-19",
+      "documentIds": [
+        "calendar-2027-1",
+        "calendar-2026-2",
+        "course-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "2027-1학기 수강신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.7672000000000025,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q020",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강 철회는 어떻게 해?"
+      ],
+      "query": "수강신청  수강 철회는 어떻게 해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "수강 철회는 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "3. 수강신청 방법",
+      "documentIds": [
+        "notice-944481",
+        "course-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.435299999999998,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q021",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "과목 신청 방법 알려줘"
+      ],
+      "query": "수강신청  과목 신청 방법 알려줘",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "과목 신청 방법 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "3. 수강신청 방법",
+      "documentIds": [
+        "notice-944481",
+        "course-guide",
+        "notice-943624"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943624/artclView.do",
+          "title": "2026학년도 2학기 학부 수강신청 및 변경 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.368399999999994,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q022",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "2030학년도 1학기 수강신청 날짜는?"
+      ],
+      "query": "2030학년도 1학기 수강신청  2030학년도 1학기 수강신청 날짜는?",
+      "state": {
+        "intent": "course",
+        "semester": "2030-1",
+        "subtype": "수강신청",
+        "major": null,
+        "root": "2030학년도 1학기 수강신청 날짜는?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "1차 복학생 포함(단, 승인일자에 따라 수강신청 시작일 일부 차등)",
+      "documentIds": [
+        "course-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.4228999999999985,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q023",
+      "split": "holdout",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 취소 방법"
+      ],
+      "query": "수강신청  수강신청 취소 방법",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청",
+        "major": null,
+        "root": "수강신청 취소 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "3. 수강신청 방법",
+      "documentIds": [
+        "notice-944481",
+        "course-guide",
+        "notice-943624",
+        "extracted-attachment-1013898"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943624/artclView.do",
+          "title": "2026학년도 2학기 학부 수강신청 및 변경 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "title": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.2436000000000007,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q024",
+      "split": "holdout",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 방법",
+        "어디서 신청해?"
+      ],
+      "query": "수강신청  어디서 신청해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청",
+        "major": null,
+        "root": "어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "3. 수강신청 방법",
+      "documentIds": [
+        "notice-944481",
+        "course-guide",
+        "extracted-attachment-1013898"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "title": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.8081999999999994,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q025",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업과 수료 차이는?"
+      ],
+      "query": "졸업과 수료 차이는?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업과 수료 차이는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "졸업신청한 재학생이 졸업요건을 충족하면 해당 학기 말 학위수여일에 졸업하고 학위를 취득\n휴학생은 졸업신청을 할 수 없으며, 반드시 복학하여 재학 중인 상태에서만 졸업신청 가능함\n부전공, 3전공, 마이크로 전공, 심화전공 이수자는 졸업 및 수료 신청 시 해당 전공을 신청하여야 하며(복수 부전공도 가능), 부전공, 3전공, 마이크로 전공, 심화전공을 신청하지 않으면 요건을 모두 충족하였어도 해당자격이 부여되지 않음\n해당 학기 말까지 졸업요건을 모두 충족하되, 졸업 및 학위 취득일을 이후 학기로 미루고 재적상태를 유지\n이후 추가 수강의무가 없으며, 수료를 취소하고 교과목을 추가 이수할 수도 없음",
+      "documentIds": [
+        "graduation-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+          "title": "연세대학교 학사행정 · 졸업 및 수료신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.9809000000000054,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q026",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업 신청 어떻게 해?"
+      ],
+      "query": "졸업  졸업 신청 어떻게 해?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "notice-944360",
+        "notice-943876"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "title": "2027년 2월 학부 졸업신청 확인 및 변경 안내 (Graduation Application Changes for February 2027)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+          "title": "2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application)"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.5816999999999979,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q027",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "초과학기 등록금은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "초과학기 등록금은?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.20830000000000837,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q028",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "수료 신청은 어디서 해?"
+      ],
+      "query": "졸업  수료 신청은 어디서 해?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "수료 신청은 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "notice-943876",
+        "notice-944360"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+          "title": "2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "title": "2027년 2월 학부 졸업신청 확인 및 변경 안내 (Graduation Application Changes for February 2027)"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.6426000000000016,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q029",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업 요건 알려줘"
+      ],
+      "query": "",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업 요건 알려줘",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.18030000000000257,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q030",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "조기졸업 신청 조건은?"
+      ],
+      "query": "졸업  조기졸업 신청 조건은?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "조기졸업 신청 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "조기졸업 희망자는 해당 학기 초 (3월/9월 지정된 기간) 에 학사포탈시스템을 통해 조기 졸업을 신청하여야 함",
+      "documentIds": [
+        "graduation-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+          "title": "연세대학교 학사행정 · 졸업 및 수료신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.7045999999999992,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q031",
+      "split": "holdout",
+      "category": "졸업",
+      "turns": [
+        "졸업학점이 모자라면?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업학점이 모자라면?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.14619999999999322,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q032",
+      "split": "holdout",
+      "category": "졸업",
+      "turns": [
+        "졸업 신청 방법",
+        "언제까지 해야 해?"
+      ],
+      "query": "졸업  졸업 신청 방법",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "언제까지 해야 해?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [
+        "notice-944360",
+        "notice-943876"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "title": "2027년 2월 학부 졸업신청 확인 및 변경 안내 (Graduation Application Changes for February 2027)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+          "title": "2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application)"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.726300000000009,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q033",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "캠퍼스 내 복수전공 조건은?"
+      ],
+      "query": "캠퍼스내 복수전공  캠퍼스 내 복수전공 조건은?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "캠퍼스 내 복수전공 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공고에서 확인한 신청 조건이에요. 개인별 최종 자격은 공고의 예외·제한도 확인해야 해요.\n1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음\n2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능\n3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함",
+      "documentIds": [
+        "notice-944806",
+        "notice-943397"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.1143,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q034",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "부전공 신청 방법은?"
+      ],
+      "query": "부전공  부전공 신청 방법은?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "부전공",
+        "major": null,
+        "root": "부전공 신청 방법은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "minor-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/384/subview.do",
+          "title": "연세대학교 학사행정 · 부전공"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.5734999999999957,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q035",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?"
+      ],
+      "query": "2026학년도 2학기 캠퍼스내 복수전공  2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?",
+      "state": {
+        "intent": "major",
+        "semester": "2026-2",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "신청 기간이 종료되었어요.\n2026-2 캠퍼스내 복수전공 신청: 2026-06-23 09:00 ~ 2026-06-29 17:00\n다음 2027-1학기 신청 일정은 2026-12-22 09:00 ~ 2026-12-28 17:00예요. 공고에서 대상과 준비 항목을 확인해 주세요.",
+      "documentIds": [
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026-2 캠퍼스내 복수전공 신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027-1 캠퍼스내 복수전공 신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.8776999999999902,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q036",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "전공 변경 어떻게 해?"
+      ],
+      "query": "캠퍼스내 소속변경  전공 변경 어떻게 해?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 소속변경",
+        "major": null,
+        "root": "전공 변경 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "연세포탈서비스(https://portal.yonsei.ac.kr) 전공 → 캠퍼스내 소속변경 신청 메뉴에서 지원학과 선택 → 지원사유 및 학업계획서 작성 → 저장",
+      "documentIds": [
+        "affiliation-guide",
+        "notice-944304"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/378/subview.do",
+          "title": "연세대학교 학사행정 · 캠퍼스 내 소속변경"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944304/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 소속변경 전형 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.3687999999999931,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q037",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "이중전공 어디서 신청해?"
+      ],
+      "query": "캠퍼스내 복수전공  이중전공 어디서 신청해?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "이중전공 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 공고의 신청 방법이에요.\n4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것\n4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+      "documentIds": [
+        "notice-944806",
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.7447000000000088,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q038",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "졸업예정자 복수전공이 뭐야?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "졸업예정자 복수전공",
+        "major": null,
+        "root": "졸업예정자 복수전공이 뭐야?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 전공 신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 전공 신청 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.20340000000000202,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q039",
+      "split": "holdout",
+      "category": "전공 신청",
+      "turns": [
+        "복전 신청 어떻게 해?"
+      ],
+      "query": "복전 신청 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "복전 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.1974000000000018,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q040",
+      "split": "holdout",
+      "category": "전공 신청",
+      "turns": [
+        "캠퍼스 내 복수전공 신청",
+        "2026-2학기 신청 기간 지났나?"
+      ],
+      "query": "2026학년도 2학기 캠퍼스내 복수전공  2026-2학기 신청 기간 지났나?",
+      "state": {
+        "intent": "major",
+        "semester": "2026-2",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "2026-2학기 신청 기간 지났나?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "신청 기간이 종료되었어요.\n2026-2 캠퍼스내 복수전공 신청: 2026-06-23 09:00 ~ 2026-06-29 17:00\n다음 2027-1학기 신청 일정은 2026-12-22 09:00 ~ 2026-12-28 17:00예요. 공고에서 대상과 준비 항목을 확인해 주세요.",
+      "documentIds": [
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026-2 캠퍼스내 복수전공 신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027-1 캠퍼스내 복수전공 신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.1482000000000028,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q041",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록금 분할 납부 어떻게 해?"
+      ],
+      "query": "등록금 분할납부  등록금 분할 납부 어떻게 해?",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "등록금 분할납부",
+        "major": null,
+        "root": "등록금 분할 납부 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 공고의 신청 방법이에요.\n[신청 및 변경 절차]\n학사포탈(portal.yonsei.ac.kr) → 로그인 → 학사행정 → 등록 → 분할납부신청",
+      "documentIds": [
+        "notice-943470"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.5422999999999973,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q042",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록금 반환 기준은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "등록금 반환 기준은?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.136099999999999,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q043",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "2027학년도 1학기 등록금 납부 기간은?"
+      ],
+      "query": "2027학년도 1학기 등록금  2027학년도 1학기 등록금 납부 기간은?",
+      "state": {
+        "intent": "tuition",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 등록금 납부 기간은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "아직 신청 기간 전이에요.\n2027-1학기 등록: 2027-02-22 ~ 2027-02-26",
+      "documentIds": [
+        "calendar-2027-1",
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "2027-1학기 등록"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.1089000000000055,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q044",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "추가 등록은 어떻게 해?"
+      ],
+      "query": "추가 등록은 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "추가 등록은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.20359999999999445,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q045",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록 기간 놓쳤어"
+      ],
+      "query": "",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "등록 기간 놓쳤어",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.12980000000000302,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q046",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "분납 신청은 어디서 해?"
+      ],
+      "query": "분납 신청은 어디서 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "분납 신청은 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07559999999999434,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q047",
+      "split": "holdout",
+      "category": "등록금",
+      "turns": [
+        "학비 납부 방법"
+      ],
+      "query": "등록금  학비 납부 방법",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학비 납부 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "학사포탈(portal.yonsei.ac.kr) → 로그인 → 학사행정 → 등록 → 분할납부신청",
+      "documentIds": [
+        "notice-943470",
+        "notice-944085"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+          "title": "2026-2학기 학부/대학원 추가등록 및 학기초과생·특수교육대상자 등록 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.7360999999999933,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q048",
+      "split": "holdout",
+      "category": "등록금",
+      "turns": [
+        "등록금 납부 방법",
+        "분할 납부도 돼?"
+      ],
+      "query": "등록금  등록금 납부 방법",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "등록금 분할납부",
+        "major": null,
+        "root": "분할 납부도 돼?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [
+        "notice-943470",
+        "notice-944085"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+          "title": "2026-2학기 학부/대학원 추가등록 및 학기초과생·특수교육대상자 등록 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.5123999999999995,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q049",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2026학년도 2학기 기말고사 언제야?"
+      ],
+      "query": "2026학년도 2학기 학사 일정  2026학년도 2학기 기말고사 언제야?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "2026학년도 2학기 기말고사 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 학사 일정에서 확인한 시험 기간이에요.\n학기말 시험: 2026-12-15 ~ 2026-12-21",
+      "documentIds": [
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "학기말 시험"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.2075999999999993,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q050",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2027학년도 1학기 개강일은?"
+      ],
+      "query": "2027학년도 1학기 개강일은?",
+      "state": {
+        "intent": null,
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 개강일은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "15 (Mon) ~ 26 (Fri) : 2027-1학기 졸업신청(1차)",
+      "documentIds": [
+        "calendar-2027-1"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "연세대학교 2027-1 학사일정"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.575800000000001,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q051",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "이번 학기 중간고사 기간"
+      ],
+      "query": "",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "이번 학기 중간고사 기간",
+        "stage": "semester",
+        "general": false,
+        "relative": true,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "2026학년도 2학기를 말씀하신 걸까요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "2026학년도 2학기를 말씀하신 걸까요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.20900000000000318,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q052",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "다음 학기 학사 일정"
+      ],
+      "query": "",
+      "state": {
+        "intent": "calendar",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "다음 학기 학사 일정",
+        "stage": "semester",
+        "general": false,
+        "relative": true,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "2027학년도 1학기를 말씀하신 걸까요?",
+        "choices": [
+          "2027학년도 1학기",
+          "2026학년도 2학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "2027학년도 1학기를 말씀하신 걸까요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.1291000000000082,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q053",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2027학년도 1학기 종강은?"
+      ],
+      "query": "2027학년도 1학기 종강은?",
+      "state": {
+        "intent": null,
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 종강은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.08020000000000493,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q054",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2030학년도 1학기 기말고사는?"
+      ],
+      "query": "2030학년도 1학기 학사 일정  2030학년도 1학기 기말고사는?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2030-1",
+        "subtype": null,
+        "major": null,
+        "root": "2030학년도 1학기 기말고사는?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.1143,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q055",
+      "split": "holdout",
+      "category": "학사일정",
+      "turns": [
+        "2026년 겨울방학 언제 시작해?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "calendar",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "2026년 겨울방학 언제 시작해?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 학사 일정 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 학사 일정 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.14359999999999218,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q056",
+      "split": "holdout",
+      "category": "학사일정",
+      "turns": [
+        "2026학년도 2학기 학사 일정",
+        "기말고사 언제야?"
+      ],
+      "query": "2026학년도 2학기 학사 일정  기말고사 언제야?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "기말고사 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 학사 일정에서 확인한 시험 기간이에요.\n학기말 시험: 2026-12-15 ~ 2026-12-21",
+      "documentIds": [
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "학기말 시험"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.3511000000000024,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q057",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 일정이 어떻게 돼?"
+      ],
+      "query": "교환학생 일정이 어떻게 돼?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학생 일정이 어떻게 돼?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.08599999999999852,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q058",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 지원 조건은?"
+      ],
+      "query": "교환학생 지원 조건은?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학생 지원 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.10660000000000025,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q059",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 어디서 신청해?"
+      ],
+      "query": "교환학생 어디서 신청해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학생 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07269999999999754,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q060",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 어학 요건 알려줘"
+      ],
+      "query": "교환학생 어학 요건 알려줘",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학생 어학 요건 알려줘",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07169999999999277,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q061",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 IELTS 제출 가능해?"
+      ],
+      "query": "교환학생 IELTS 제출 가능해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학생 IELTS 제출 가능해?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06529999999999347,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q062",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "2027학년도 1학기 교환학생 마감일은?"
+      ],
+      "query": "2027학년도 1학기 교환학생 마감일은?",
+      "state": {
+        "intent": null,
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 교환학생 마감일은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06979999999998654,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q063",
+      "split": "holdout",
+      "category": "교환학생",
+      "turns": [
+        "교환학샹 신청 방법"
+      ],
+      "query": "교환학샹 신청 방법",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학샹 신청 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07559999999999434,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q064",
+      "split": "holdout",
+      "category": "교환학생",
+      "turns": [
+        "2027학년도 2학기 교환학생 일정",
+        "필요한 서류는 뭐야?"
+      ],
+      "query": "필요한 서류는 뭐야?",
+      "state": {
+        "intent": null,
+        "semester": "2027-2",
+        "subtype": null,
+        "major": null,
+        "root": "필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07220000000000937,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q065",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강이 뭐야?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강이 뭐야?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 수강신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 수강신청 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.13400000000000034,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q066",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 성적 상한은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강 성적 상한은?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 수강신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 수강신청 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.08259999999999934,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q067",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "성적 이의신청은 어떻게 해?"
+      ],
+      "query": "성적 이의신청은 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "성적 이의신청은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.09850000000000136,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q068",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "학점 인정 절차 알려줘"
+      ],
+      "query": "학점 인정 절차 알려줘",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학점 인정 절차 알려줘",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06449999999999534,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q069",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "교환학생 학점 인정 어떻게 해?"
+      ],
+      "query": "교환학생 학점 인정 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "교환학생 학점 인정 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06210000000000093,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q070",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 횟수 몇 번?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강 횟수 몇 번?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 수강신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 수강신청 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.08740000000000236,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q071",
+      "split": "holdout",
+      "category": "성적·학점",
+      "turns": [
+        "재수강하면 이전 성적은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강하면 이전 성적은?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 수강신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 수강신청 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.06960000000000832,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q072",
+      "split": "holdout",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 규정 알려줘",
+        "F도 재수강할 수 있어?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강 규정 알려줘",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 수강신청 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 수강신청 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.21100000000001273,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q073",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "재학증명서 발급 어떻게 해?"
+      ],
+      "query": "재학증명서 발급 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재학증명서 발급 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.23150000000001114,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q074",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "성적증명서 어디서 뽑아?"
+      ],
+      "query": "성적증명서 어디서 뽑아?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "성적증명서 어디서 뽑아?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.0707000000000022,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q075",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "휴학증명서 인터넷 발급 돼?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "휴학증명서 인터넷 발급 돼?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기에 휴학할 예정인가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기에 휴학할 예정인가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.5725000000000051,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q076",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "졸업증명서 수수료는?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업증명서 수수료는?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.19660000000000366,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q077",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "영문 증명서 발급 방법"
+      ],
+      "query": "영문 증명서 발급 방법",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "영문 증명서 발급 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.10279999999998779,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q078",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "증명서 대리 발급 서류는?"
+      ],
+      "query": "증명서 대리 발급 서류는?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "증명서 대리 발급 서류는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06929999999999836,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q079",
+      "split": "holdout",
+      "category": "증명서",
+      "turns": [
+        "재학증명서 뽑는법"
+      ],
+      "query": "재학증명서 뽑는법",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재학증명서 뽑는법",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07140000000001123,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q080",
+      "split": "holdout",
+      "category": "증명서",
+      "turns": [
+        "증명서 창구 발급 방법",
+        "필요한 서류는 뭐야?"
+      ],
+      "query": "필요한 서류는 뭐야?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.0730000000000075,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q081",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "기숙사 신청 어떻게 해?"
+      ],
+      "query": "기숙사 신청 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "기숙사 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06380000000000052,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q082",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "신촌 기숙사 어디서 신청해?"
+      ],
+      "query": "신촌 기숙사 어디서 신청해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "신촌 기숙사 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06690000000000396,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q083",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "2027학년도 1학기 기숙사 마감일은?"
+      ],
+      "query": "2027학년도 1학기 기숙사 마감일은?",
+      "state": {
+        "intent": null,
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 기숙사 마감일은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.08719999999999573,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q084",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "국제캠퍼스 기숙사 일정은?"
+      ],
+      "query": "국제캠퍼스 기숙사 일정은?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "국제캠퍼스 기숙사 일정은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.33780000000000143,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q085",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "기숙사 준비 서류는?"
+      ],
+      "query": "기숙사 준비 서류는?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "기숙사 준비 서류는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.08109999999999218,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q086",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "미래캠퍼스 기숙사 신청 방법"
+      ],
+      "query": "미래캠퍼스 기숙사 신청 방법",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "미래캠퍼스 기숙사 신청 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "unsupported",
+        "message": "현재 지원 범위는 신촌·국제캠퍼스 학부입니다. 미래캠퍼스·대학원 별도 자료는 지원하지 않습니다."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.005099999999998772,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q087",
+      "split": "holdout",
+      "category": "기숙사",
+      "turns": [
+        "기숙사비 얼마야?"
+      ],
+      "query": "기숙사비 얼마야?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "기숙사비 얼마야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.061400000000006116,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q088",
+      "split": "holdout",
+      "category": "기숙사",
+      "turns": [
+        "신촌 기숙사 신청",
+        "언제까지야?"
+      ],
+      "query": "언제까지야?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "언제까지야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06459999999999866,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q089",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "공결 신청 어떻게 해?"
+      ],
+      "query": "공결 신청 어떻게 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "공결 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06589999999999918,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q090",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "출석 인정 조건은?"
+      ],
+      "query": "출석 인정 조건은?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "출석 인정 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.05920000000000414,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q091",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "결석하면 F야?"
+      ],
+      "query": "결석하면 F야?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "결석하면 F야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06350000000000477,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q092",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "조기취업 출석 인정 서류는?"
+      ],
+      "query": "조기취업 출석 인정 서류는?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "조기취업 출석 인정 서류는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06389999999998963,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q093",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "병결은 출석으로 인정돼?"
+      ],
+      "query": "병결은 출석으로 인정돼?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "병결은 출석으로 인정돼?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06059999999999377,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q094",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "공결 서류 뭐야?"
+      ],
+      "query": "공결 서류 뭐야?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "공결 서류 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06229999999999336,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q095",
+      "split": "holdout",
+      "category": "출석·공결",
+      "turns": [
+        "출석인정 신청 어디서 해?"
+      ],
+      "query": "출석인정 신청 어디서 해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "출석인정 신청 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06179999999999097,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q096",
+      "split": "holdout",
+      "category": "출석·공결",
+      "turns": [
+        "출석 인정 방법",
+        "나도 인정받을 수 있어?"
+      ],
+      "query": "나도 인정받을 수 있어?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "나도 인정받을 수 있어?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06900000000000261,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q097",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학생 지원 부서 알려줘"
+      ],
+      "query": "학생 지원 부서 알려줘",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학생 지원 부서 알려줘",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.061700000000001864,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q098",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "취업 지원 어디서 받아?"
+      ],
+      "query": "취업 지원 어디서 받아?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "취업 지원 어디서 받아?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.1121999999999872,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q099",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "진로 상담 신청 방법은?"
+      ],
+      "query": "진로 상담 신청 방법은?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "진로 상담 신청 방법은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06859999999998934,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q100",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학교 시설 이용 안내"
+      ],
+      "query": "학교 시설 이용 안내",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학교 시설 이용 안내",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.06579999999999586,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q101",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학교 체육시설 어디서 예약해?"
+      ],
+      "query": "학교 체육시설 어디서 예약해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학교 체육시설 어디서 예약해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.10419999999999163,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q102",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "심리 상담 받을 수 있어?"
+      ],
+      "query": "심리 상담 받을 수 있어?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "심리 상담 받을 수 있어?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.080600000000004,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q103",
+      "split": "holdout",
+      "category": "학생 지원",
+      "turns": [
+        "장애학생 지원 어디서 문의해?"
+      ],
+      "query": "장애학생 지원 어디서 문의해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장애학생 지원 어디서 문의해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.08490000000000464,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q104",
+      "split": "holdout",
+      "category": "학생 지원",
+      "turns": [
+        "진로 상담 방법",
+        "어디서 신청해?"
+      ],
+      "query": "어디서 신청해?",
+      "state": {
+        "intent": null,
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.07609999999999673,
+      "semanticAccuracy": "not_automatically_scored"
+    }
+  ]
+}

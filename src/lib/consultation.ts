@@ -1,24 +1,28 @@
 import {procedureOf} from './administrative-scope';
+import {expandedCategory,normalizeQuestion} from './question-normalization';
 import events from '../data/academic-events.json';
 import documents from '../data/official-documents.json';
 import {requestedSemester} from './local-search';
 import type {SearchAnswer} from './ai-contract';
 import {academicSource} from './official-calendar';
 
-export type Intent='leave'|'return'|'scholarship'|'course'|'graduation'|'major'|'tuition'|'calendar';
+export type Intent='leave'|'return'|'scholarship'|'course'|'graduation'|'major'|'tuition'|'calendar'|'exchange'|'credit'|'grade'|'certificate'|'dorm'|'attendance'|'support';
 export type Consultation={intent:Intent|null;semester:string|null;subtype:string|null;major:string|null;root:string;stage:'semester'|'type'|'major'|'ready';general:boolean;relative:boolean;campus:string};
 export type Followup={text:string;choices:string[]};
-const labels:Record<Intent,string>={leave:'휴학',return:'복학',scholarship:'장학금',course:'수강신청',graduation:'졸업',major:'전공 신청',tuition:'등록금',calendar:'학사 일정'};
+const labels:Record<Intent,string>={leave:'휴학',return:'복학',scholarship:'장학금',course:'수강신청',graduation:'졸업',major:'전공 신청',tuition:'등록금',calendar:'학사 일정',exchange:'교환학생',credit:'학점인정',grade:'성적·학점',certificate:'증명서',dorm:'기숙사',attendance:'출석 인정',support:'학생 지원'};
 export const semesterLabel=(s:string)=>s==='undecided'?'아직 정하지 않았어요':s.replace(/^(\d{4})-([12])$/,'$1학년도 $2학기');
 export function intentOf(q:string):Intent|null{
- if(/등록금|등록\s*기간|납부/.test(q))return 'tuition';
+ q=normalizeQuestion(q);
+ const extra=expandedCategory(q);const map:Record<string,Intent>={'교환학생':'exchange','학점인정':'credit','성적·학점':'grade','증명서':'certificate','기숙사':'dorm','출석·공결':'attendance','학생 지원':'support'};
+ if(extra)return map[extra];
+ if(/등록금|등록\s*기간|추가\s*등록|납부/.test(q))return 'tuition';
  if(/복학|복교|학교.{0,4}(돌아|복귀)/.test(q))return 'return';
  if(/휴학|학업.{0,4}(쉬|중단)/.test(q))return 'leave';
  if(/장학|학비\s*지원/.test(q))return 'scholarship';
  if(/수강|과목.{0,4}신청/.test(q))return 'course';
  if(/복수\s*전공|이중\s*전공|부전공|전공\s*(신청|변경)|소속\s*변경/.test(q))return 'major';
  if(/졸업|수료/.test(q))return 'graduation';
- if(/학사\s*일정|기말|중간고사|방학/.test(q))return 'calendar';
+ if(/학사\s*일정|기말|중간고사|개강|종강|방학/.test(q))return 'calendar';
  return null;
 }
 export function semesterChoices(now=new Date()){
@@ -32,21 +36,25 @@ export function semesterChoices(now=new Date()){
 // Offer only types literally present in our official guidance.
 const leaveTypes=['일반휴학','입대휴학','질병휴학'].filter(t=>documents.some(d=>d.id==='leave'&&d.sections.some(s=>s.heading.includes(t))||d.kind==='academic-calendar'&&d.sections.some(s=>s.text.includes(t))));
 function explicitType(q:string,intent:Intent|null){
+ if(intent==='exchange')return /방문학생/.test(q)?'방문학생':/단기|여름|겨울|방학/.test(q)?'단기 해외파견':/정규|교환학생/.test(q)?'정규학기 교환학생':null;
  if(intent==='leave')return /입대|군휴학|군대/.test(q)?'입대휴학':/질병\s*휴학/.test(q)?'질병휴학':/일반\s*휴학/.test(q)?'일반휴학':null;
  if(intent==='graduation')return /수료자/.test(q)?'학사학위수료자':/재학생/.test(q)?'재학생':null;
  if(intent==='return')return /전역|제대/.test(q)?'전역 예정자 복학':null;
  if(intent==='major'||intent==='tuition')return procedureOf(q);
- if(intent==='course')return /변경|정정/.test(q)?'수강신청 변경':/수강신청/.test(q)?'수강신청':null;
+ if(intent==='credit')return /교환|파견/.test(q)?'교환학생 학점인정':/편입/.test(q)?'편입 학점인정':null;
+ if(intent==='dorm')return /국제\s*캠퍼스|송도/.test(q)?'국제캠퍼스 기숙사':/신촌/.test(q)?'신촌 기숙사':null;
+ if(intent==='certificate')return /창구|대리|방문/.test(q)?'창구 발급':/인터넷|온라인/.test(q)?'인터넷 발급':null;
+ if(intent==='course')return /철회|취소/.test(q)?'수강철회':/변경|정정/.test(q)?'수강신청 변경':/수강신청/.test(q)?'수강신청':null;
  return null;
 }
 export function advanceConsultation(previous:Consultation|null,input:string,campus:string,now=new Date()):Consultation{
- const q=input.trim(),detected=intentOf(q);
+ const q=normalizeQuestion(input),detected=intentOf(q);
  // A new named topic starts a new scope. Plain follow-up text belongs to the pending question.
  const continuing=!!previous&&(!detected||detected===previous.intent);
  const state:Consultation=continuing?{...previous,campus}:{intent:detected,semester:null,subtype:null,major:null,root:q,stage:'ready',general:false,relative:false,campus};
  if(campus==='미래'||/대학원|석사|박사|미래\s*캠퍼스/.test(q)){state.general=true;state.root=q;state.stage='ready';return state;}
  const answering=continuing&&previous.stage!=='ready';
- const general=/최대|몇\s*학기|차이|종류|어떤\s*것|개념|뜻/.test(q)&&!/언제|기간|마감/.test(q);
+ const general=/최대|몇\s*학기|차이|종류|어떤\s*것|개념|뜻|반환\s*기준/.test(q)&&!/언제|기간|마감/.test(q)||/뭐야|무엇/.test(q)&&!/조건|서류|준비|신청|언제|기간|마감/.test(q)&&!state.semester||state.intent==='major'&&/졸업예정자 복수전공이 뭐야/.test(q)&&!state.semester||['credit','grade','certificate','attendance','support'].includes(state.intent??'')&&!/20\d{2}|언제|기간|마감/.test(q)||state.intent==='exchange'&&/요건|IELTS|토플|TOEFL|가능|지원할 수/.test(q)&&!/언제|기간|마감|일정/.test(q);
  if(!answering||/언제|지났|마감|기간|어디|서류|조건|준비/.test(q)){state.root=q;state.general=general;}
  const shorthand=/^(20\d{2})\s*[-./]\s*([12])$/.exec(q);
  let semester=requestedSemester(q,now)||(shorthand?shorthand[1]+'-'+shorthand[2]:null);
@@ -61,29 +69,29 @@ export function advanceConsultation(previous:Consultation|null,input:string,camp
  if(answering&&previous.stage==='major'&&!detected&&q.length<=80)state.major=q;
  if(answering&&previous.stage==='semester'&&semester&&!/다음\s*학기|이번\s*학기/.test(q))state.relative=false;
  if(state.general){state.semester=null;state.relative=false;state.stage='ready';return state;}
- if(/어디|방법|어떻게|서류|조건|자격|준비/.test(q)&&!state.semester)state.general=true;
+ if(/어디|방법|어떻게|서류|조건|자격|준비/.test(q)&&!state.semester&&!/언제|기간|마감|일정/.test(q))state.general=true;
  if(state.general){state.stage='ready';return state;}
  if(state.intent&&(!state.semester||state.relative))state.stage='semester';
- else if(state.intent==='leave'&&!state.subtype||state.intent==='major'&&!state.subtype)state.stage='type';
+ else if(state.intent==='leave'&&!state.subtype||state.intent==='major'&&!state.subtype||state.intent==='exchange'&&!state.subtype)state.stage='type';
 
  else state.stage='ready';
  return state;
 }
 export function followup(s:Consultation,now=new Date()):Followup|null{
- if(s.stage==='semester')return {text:s.relative&&s.semester?`${semesterLabel(s.semester)}를 말씀하신 걸까요?`:s.intent==='leave'?'어느 학기에 휴학할 예정인가요?':`어느 학기의 ${s.intent?labels[s.intent]:'학교 행정'} 안내가 필요한가요?`,choices:[...new Set([...(s.relative&&s.semester?[semesterLabel(s.semester)]:[]),...semesterChoices(now)]),'아직 정하지 않았어요','직접 입력']};
- if(s.stage==='type')return s.intent==='leave'?{text:'어떤 휴학을 생각하고 있나요?',choices:[...leaveTypes,'잘 모르겠어요']}:{text:'어떤 전공 신청 제도인가요?',choices:['캠퍼스내 복수전공','졸업예정자 복수전공','부전공','캠퍼스내 소속변경','잘 모르겠어요']};
+ if(s.stage==='semester')return {text:s.relative&&s.semester?`${semesterLabel(s.semester)}를 말씀하신 걸까요?`:s.intent==='exchange'?'어느 학기에 해외 파견을 희망하나요?':s.intent==='leave'?'어느 학기에 휴학할 예정인가요?':`어느 학기의 ${s.intent?labels[s.intent]:'학교 행정'} 안내가 필요한가요?`,choices:[...new Set([...(s.relative&&s.semester?[semesterLabel(s.semester)]:[]),...semesterChoices(now)]),'아직 정하지 않았어요','직접 입력']};
+ if(s.stage==='type')return s.intent==='exchange'?{text:'정규학기 교환학생인가요, 단기 해외파견인가요?',choices:['정규학기 교환학생','단기 해외파견']}:s.intent==='leave'?{text:'어떤 휴학을 생각하고 있나요?',choices:[...leaveTypes,'잘 모르겠어요']}:{text:'어떤 전공 신청 제도인가요?',choices:['캠퍼스내 복수전공','졸업예정자 복수전공','부전공','캠퍼스내 소속변경','잘 모르겠어요']};
  if(s.stage==='major')return {text:'지원하려는 학과나 전공을 알려주세요. 아직 정하지 않았다면 그렇게 적어도 괜찮아요.',choices:[]};
  return null;
 }
 export function consultationQuery(s:Consultation){
  if(!s.intent||s.general&&!s.semester&&/최대|몇\s*학기|차이|종류|개념|뜻/.test(s.root))return s.root;
  const semester=s.semester&&s.semester!=='undecided'?semesterLabel(s.semester):'';
- return `${semester} ${s.subtype&&s.subtype!=='unsure'?s.subtype:labels[s.intent]} ${s.major??''} ${s.root.slice(0,650)}`.trim();
+ return `${semester} ${s.intent==='certificate'?labels[s.intent]+' '+(s.subtype??''):s.subtype&&s.subtype!=='unsure'?s.subtype:labels[s.intent]} ${s.major??''} ${s.root.slice(0,650)}`.trim();
 }
 export function generalQuery(s:Consultation){return `${s.subtype&&s.subtype!=='unsure'?s.subtype:s.intent?labels[s.intent]:''} 신청 방법`;} 
 export function scopeResult(result:SearchAnswer,s:Consultation,generalOnly=false):SearchAnswer{
  if(result.retrieval?.status==='unsupported')return result;
- const calendarTerms:Record<Intent,RegExp>={leave:/휴학/,return:/복학/,scholarship:/장학/,course:/수강/,graduation:/졸업|수료/,major:/전공/,tuition:/등록|납부/,calendar:/./};
+ const calendarTerms:Record<Intent,RegExp>={leave:/휴학/,return:/복학/,scholarship:/장학/,course:/수강/,graduation:/졸업|수료/,major:/전공/,tuition:/등록|납부/,calendar:/./,exchange:/교환|파견/,credit:/학점인정/,grade:/성적/,certificate:/증명/,dorm:/기숙사/,attendance:/출석/,support:/학생 지원/};
  const excerpts=(result.excerpts??[]).map(e=>{
   if(e.kind!=='academic-calendar'||!s.intent)return e;
   const lines=e.text.split('\n').filter(line=>{

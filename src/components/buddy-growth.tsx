@@ -19,7 +19,11 @@ export function BuddyGrowth({detail=false}:{detail?:boolean}){
  const {data,tasks,interests,error,now}=useGrowth(),[semester,setSemester]=useState(''),[target,setTarget]=useState(5),[notice,setNotice]=useState(''),[confirm,setConfirm]=useState(false);
  const activeSemester=semester||(now?requestedSemester('이번 학기',now)!:'');
  const goalTarget=data?.goals[activeSemester]?.target;
- useEffect(()=>setTarget(goalTarget??5),[activeSemester,goalTarget]);
+ const [previousGoal,setPreviousGoal]=useState({semester:activeSemester,target:goalTarget});
+ if(previousGoal.semester!==activeSemester||previousGoal.target!==goalTarget){
+  setPreviousGoal({semester:activeSemester,target:goalTarget});
+  setTarget(goalTarget??5);
+ }
  if(error)return <section className="g-panel"><p>{error}</p><a href="/planner">내 플래너 확인 →</a></section>;
  if(!data||!now)return null;
  const level=buddyLevel(data),summary=preparationSummary(tasks,now),badges=earnedBadges(data),s=semester||requestedSemester('이번 학기',now)!;

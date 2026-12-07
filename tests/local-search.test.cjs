@@ -22,7 +22,7 @@ test('unsupported campus, graduate rules and unrelated topics do not borrow unde
 const {requestedSemester,searchCoverage}=require('../.test-local/lib/local-search.js');
 const {browserEvidence,validateBrowserAnswer}=require('../.test-local/lib/browser-rag.js');
 const now=new Date('2026-12-06T01:00:00+09:00');
-test('all saved documents, paragraphs and attachments are indexed',()=>assert.deepEqual(searchCoverage,{documents:41,sections:179,attachments:55}));
+test('all saved documents, paragraphs and attachments are indexed',()=>{const docs=require('../src/data/official-documents.json');assert.deepEqual(searchCoverage,{documents:docs.length,sections:docs.reduce((n,d)=>n+d.sections.length,0),attachments:docs.reduce((n,d)=>n+(d.attachments?.length||0),0)});assert.ok(docs.length>=41);});
 test('seven categories return real source material',()=>{
  for(const [q,c]of [['장학금 종류','장학금'],['2027학년도 1학기 학사 일정','학사일정'],['복학 신청 방법','휴학·복학'],['수강신청 변경 방법','수강신청'],['졸업과 수료의 차이','졸업'],['복수전공 신청 방법','전공 신청'],['등록금 납부 방법','등록금']]){
  const a=searchOfficialDocuments(q,'신촌·국제',now);assert.equal(a.status,'answered',q);assert.ok(a.excerpts.some(e=>e.category===c),q);

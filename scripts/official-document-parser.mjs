@@ -74,18 +74,18 @@ export function validateDocuments(documents) {
     if (typeof doc.id !== 'string' || ids.has(doc.id)) throw Error('Duplicate/missing document ID');
     ids.add(doc.id);
     const url = new URL(doc.url);
-    if (url.protocol !== 'https:' || url.hostname !== 'www.yonsei.ac.kr') throw Error('Non-official source');
+    if (url.protocol !== 'https:' || !['www.yonsei.ac.kr','yonsei.ac.kr','oia.yonsei.ac.kr','uc.yonsei.ac.kr','dorm.yonsei.ac.kr','cs.yonsei.ac.kr'].includes(url.hostname)) throw Error('Non-official source');
     const key = `${doc.url}|${JSON.stringify(doc.collectionRequest || null)}`;
     if (sources.has(key)) throw Error('Duplicate source/view');
     sources.add(key);
     if (!doc.title || !doc.campus || doc.degree !== '학부' || !Number.isFinite(Date.parse(doc.fetchedAt))) throw Error(`Invalid metadata: ${doc.id}`);
     if (!Array.isArray(doc.sections) || !doc.sections.length || doc.sections.some(s => typeof s.heading !== 'string' || !s.heading.trim() || typeof s.text !== 'string' || !s.text.trim())) throw Error(`Invalid body: ${doc.id}`);
     if (['leave', 'return'].includes(doc.id)) continue; // Exact legacy shape is retained.
-    if (!['휴학·복학','장학금','학사일정','수강신청','졸업','전공 신청','등록금'].includes(doc.category)) throw Error(`Invalid category: ${doc.id}`);
+    if (!['휴학·복학','장학금','학사일정','수강신청','졸업','전공 신청','등록금','교환학생','성적·학점','학점인정','증명서','기숙사','출석·공결','학생 지원'].includes(doc.category)) throw Error(`Invalid category: ${doc.id}`);
     if (doc.applicableSemester !== null && !/^20\d{2}-(?:1|2|겨울|여름)$/.test(doc.applicableSemester)) throw Error(`Invalid semester: ${doc.id}`);
     for (const field of ['publishedAt','updatedAt']) if (doc[field] !== null && !/^20\d{2}-\d{2}-\d{2}$/.test(doc[field] || '')) throw Error(`Invalid ${field}`);
     if (!doc.collectionMethod || !Array.isArray(doc.attachments) || !Array.isArray(doc.warnings)) throw Error(`Missing collection metadata: ${doc.id}`);
-    for (const a of doc.attachments) if (!a.name || new URL(a.url).hostname !== 'www.yonsei.ac.kr' || a.extractionStatus !== 'not_extracted' || a.text !== null) throw Error(`Invalid attachment: ${doc.id}`);
+    for (const a of doc.attachments) if (!a.name || !new URL(a.url).hostname.endsWith('.yonsei.ac.kr') || new URL(a.url).protocol!=='https:' || a.extractionStatus !== 'not_extracted' || a.text !== null) throw Error(`Invalid attachment: ${doc.id}`);
   }
   return true;
 }

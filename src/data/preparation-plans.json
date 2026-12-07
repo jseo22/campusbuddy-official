@@ -1191,6 +1191,132 @@
       ]
     },
     {
+      "id": "prep-exchange-application",
+      "documentId": "exchange-application",
+      "scholarshipId": null,
+      "title": "정규학기 교환학생 지원 준비",
+      "category": "교환학생",
+      "sourceUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+      "applicableSemester": null,
+      "officialStart": null,
+      "officialDeadline": null,
+      "partial": true,
+      "items": [
+        {
+          "id": "notice",
+          "title": "해당 파견 학기 모집 공고·안내책자 확인",
+          "type": "check",
+          "requirement": "recommended",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "exchange-application",
+              "sourceUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+              "sourceType": "document",
+              "sectionIndex": 0,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "이 페이지에는 핵심 사항만 정리되어 있습니다. 지원 전 해외파견프로그램 안내책자를 반드시 확인하시기 바랍니다. 학기별 전형 일정과 배정가능 대학 명단은 매 학기 Outbound 공지사항에 게시됩니다.",
+              "quoteSha256": "5504a251360e7b21a42f2144076e2beceb7c9c40d97622ef08b3a4175c5f5731",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 5,
+          "dependsOn": [],
+          "link": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03"
+        },
+        {
+          "id": "english",
+          "title": "영어권 지원용 온라인 지원서·TOEFL 성적표 준비",
+          "type": "document",
+          "requirement": "conditional",
+          "condition": "영어권 전형 지원자",
+          "sourceEvidence": [
+            {
+              "documentId": "exchange-application",
+              "sourceUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+              "sourceType": "document",
+              "sectionIndex": 4,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "온라인 지원서, TOEFL 성적표 1부",
+              "quoteSha256": "4df8b1a5405c07e02a1245d3b4ee412cbd48e5b93e28053bda51eeab19f37438",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [
+            "notice"
+          ],
+          "link": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03"
+        },
+        {
+          "id": "language",
+          "title": "비영어권 공인어학증명서 준비",
+          "type": "document",
+          "requirement": "conditional",
+          "condition": "비영어권 전형 지원자",
+          "sourceEvidence": [
+            {
+              "documentId": "exchange-application",
+              "sourceUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+              "sourceType": "document",
+              "sectionIndex": 4,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "온라인 지원서, 해당 언어의 공인어학증명서 1부",
+              "quoteSha256": "04ec093e9ab2efca543be6e443d59466b2edc1429cbe0adfea5fb235f0c4f46b",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 3,
+          "dependsOn": [
+            "notice"
+          ],
+          "link": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03"
+        },
+        {
+          "id": "apply",
+          "title": "연세포탈에서 해외파견프로그램 신청",
+          "type": "submission",
+          "requirement": "required",
+          "condition": null,
+          "sourceEvidence": [
+            {
+              "documentId": "exchange-application",
+              "sourceUrl": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+              "sourceType": "document",
+              "sectionIndex": 4,
+              "partId": null,
+              "pageNumber": null,
+              "quote": "연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 국제학생교류 → (국제처)해외파견프로그램신청",
+              "quoteSha256": "a509c1f89959149481acfafbe1c343e1716dc638ab3ef545b4e392fb290c7820",
+              "verificationStatus": "partially_reviewed"
+            }
+          ],
+          "sourceStatus": "source_matched",
+          "officialStart": null,
+          "officialDeadline": null,
+          "leadDays": 1,
+          "dependsOn": [
+            "notice",
+            "english",
+            "language"
+          ],
+          "link": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03"
+        }
+      ]
+    },
+    {
       "id": "prep-leave",
       "documentId": "leave",
       "scholarshipId": null,

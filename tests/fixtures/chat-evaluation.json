@@ -1,0 +1,2091 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-07",
+  "records": [
+    {
+      "id": "q001",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "일반휴학은 최대 몇 학기야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q002",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "복학은 어디서 신청해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q003",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "2027학년도 1학기 휴학 신청 기간은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q004",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "군휴학 서류가 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q005",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "질병휴학은 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q006",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "휴학 취소할 수 있어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q007",
+      "split": "holdout",
+      "category": "휴학·복학",
+      "turns": [
+        "휴학하고 싶어"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q008",
+      "split": "holdout",
+      "category": "휴학·복학",
+      "turns": [
+        "일반휴학 신청 방법",
+        "필요한 서류는 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "leave",
+          "return"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q009",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "장학금 종류 알려줘"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q010",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "연세장학금 조건은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q011",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "지금 신청 가능한 장학금 있어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q012",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "학비 지원 제도가 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q013",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "장학금 받으려면 평점 몇 점?"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q014",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "2030학년도 1학기 장학금 마감은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q015",
+      "split": "holdout",
+      "category": "장학금",
+      "turns": [
+        "장학 지원 받고 싶어"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q016",
+      "split": "holdout",
+      "category": "장학금",
+      "turns": [
+        "장학금 신청 방법",
+        "나도 받을 수 있어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "scholarship-guide",
+          "notice-944800"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q017",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 변경은 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q018",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강 정정 어디서 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q019",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "2027학년도 1학기 수강신청 언제야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q020",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강 철회는 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q021",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "과목 신청 방법 알려줘"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q022",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "2030학년도 1학기 수강신청 날짜는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q023",
+      "split": "holdout",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 취소 방법"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q024",
+      "split": "holdout",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 방법",
+        "어디서 신청해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "course-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q025",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업과 수료 차이는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q026",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업 신청 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q027",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "초과학기 등록금은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q028",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "수료 신청은 어디서 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q029",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업 요건 알려줘"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q030",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "조기졸업 신청 조건은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q031",
+      "split": "holdout",
+      "category": "졸업",
+      "turns": [
+        "졸업학점이 모자라면?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q032",
+      "split": "holdout",
+      "category": "졸업",
+      "turns": [
+        "졸업 신청 방법",
+        "언제까지 해야 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "graduation-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q033",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "캠퍼스 내 복수전공 조건은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q034",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "부전공 신청 방법은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q035",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q036",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "전공 변경 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q037",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "이중전공 어디서 신청해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q038",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "졸업예정자 복수전공이 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q039",
+      "split": "holdout",
+      "category": "전공 신청",
+      "turns": [
+        "복전 신청 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q040",
+      "split": "holdout",
+      "category": "전공 신청",
+      "turns": [
+        "캠퍼스 내 복수전공 신청",
+        "2026-2학기 신청 기간 지났나?"
+      ],
+      "expected": {
+        "documentIds": [
+          "intra-major-guide",
+          "minor-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q041",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록금 분할 납부 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q042",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록금 반환 기준은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q043",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "2027학년도 1학기 등록금 납부 기간은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q044",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "추가 등록은 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q045",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록 기간 놓쳤어"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q046",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "분납 신청은 어디서 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q047",
+      "split": "holdout",
+      "category": "등록금",
+      "turns": [
+        "학비 납부 방법"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q048",
+      "split": "holdout",
+      "category": "등록금",
+      "turns": [
+        "등록금 납부 방법",
+        "분할 납부도 돼?"
+      ],
+      "expected": {
+        "documentIds": [
+          "tuition-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q049",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2026학년도 2학기 기말고사 언제야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q050",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2027학년도 1학기 개강일은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q051",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "이번 학기 중간고사 기간"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q052",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "다음 학기 학사 일정"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q053",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2027학년도 1학기 종강은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q054",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2030학년도 1학기 기말고사는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q055",
+      "split": "holdout",
+      "category": "학사일정",
+      "turns": [
+        "2026년 겨울방학 언제 시작해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q056",
+      "split": "holdout",
+      "category": "학사일정",
+      "turns": [
+        "2026학년도 2학기 학사 일정",
+        "기말고사 언제야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "calendar-2026-2",
+          "calendar-2027-1"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q057",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 일정이 어떻게 돼?"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q058",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 지원 조건은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q059",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 어디서 신청해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q060",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 어학 요건 알려줘"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q061",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 IELTS 제출 가능해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q062",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "2027학년도 1학기 교환학생 마감일은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q063",
+      "split": "holdout",
+      "category": "교환학생",
+      "turns": [
+        "교환학샹 신청 방법"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q064",
+      "split": "holdout",
+      "category": "교환학생",
+      "turns": [
+        "2027학년도 2학기 교환학생 일정",
+        "필요한 서류는 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "exchange-application",
+          "exchange-overview",
+          "exchange-faq"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q065",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강이 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q066",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 성적 상한은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q067",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "성적 이의신청은 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q068",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "학점 인정 절차 알려줘"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q069",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "교환학생 학점 인정 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q070",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 횟수 몇 번?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q071",
+      "split": "holdout",
+      "category": "성적·학점",
+      "turns": [
+        "재수강하면 이전 성적은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q072",
+      "split": "holdout",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 규정 알려줘",
+        "F도 재수강할 수 있어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "retake-guide",
+          "grade-guide",
+          "credit-guide",
+          "exchange-credit"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q073",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "재학증명서 발급 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q074",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "성적증명서 어디서 뽑아?"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q075",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "휴학증명서 인터넷 발급 돼?"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q076",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "졸업증명서 수수료는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q077",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "영문 증명서 발급 방법"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q078",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "증명서 대리 발급 서류는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q079",
+      "split": "holdout",
+      "category": "증명서",
+      "turns": [
+        "재학증명서 뽑는법"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q080",
+      "split": "holdout",
+      "category": "증명서",
+      "turns": [
+        "증명서 창구 발급 방법",
+        "필요한 서류는 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "certificate-online",
+          "certificate-counter"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q081",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "기숙사 신청 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q082",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "신촌 기숙사 어디서 신청해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q083",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "2027학년도 1학기 기숙사 마감일은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q084",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "국제캠퍼스 기숙사 일정은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q085",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "기숙사 준비 서류는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q086",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "미래캠퍼스 기숙사 신청 방법"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q087",
+      "split": "holdout",
+      "category": "기숙사",
+      "turns": [
+        "기숙사비 얼마야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q088",
+      "split": "holdout",
+      "category": "기숙사",
+      "turns": [
+        "신촌 기숙사 신청",
+        "언제까지야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "dorm-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q089",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "공결 신청 어떻게 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q090",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "출석 인정 조건은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q091",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "결석하면 F야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q092",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "조기취업 출석 인정 서류는?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q093",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "병결은 출석으로 인정돼?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q094",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "공결 서류 뭐야?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q095",
+      "split": "holdout",
+      "category": "출석·공결",
+      "turns": [
+        "출석인정 신청 어디서 해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q096",
+      "split": "holdout",
+      "category": "출석·공결",
+      "turns": [
+        "출석 인정 방법",
+        "나도 인정받을 수 있어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "grade-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q097",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학생 지원 부서 알려줘"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q098",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "취업 지원 어디서 받아?"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q099",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "진로 상담 신청 방법은?"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q100",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학교 시설 이용 안내"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q101",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학교 체육시설 어디서 예약해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q102",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "심리 상담 받을 수 있어?"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q103",
+      "split": "holdout",
+      "category": "학생 지원",
+      "turns": [
+        "장애학생 지원 어디서 문의해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    },
+    {
+      "id": "q104",
+      "split": "holdout",
+      "category": "학생 지원",
+      "turns": [
+        "진로 상담 방법",
+        "어디서 신청해?"
+      ],
+      "expected": {
+        "documentIds": [
+          "student-support",
+          "career-guide",
+          "facility-guide"
+        ],
+        "scope": "신촌·국제 학부",
+        "semester": null,
+        "answer": null,
+        "sourceUrls": [],
+        "reviewStatus": "requires_source_review"
+      },
+      "notes": "문서 적중은 정답 판정이 아님. 날짜/조건/실제 표시 답변은 별도 원문 대조."
+    }
+  ]
+}

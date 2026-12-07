@@ -1,4 +1,7 @@
 import {procedureOf, officialFragments} from './administrative-scope';
+import {normalizeQuestion} from './question-normalization';
+import {searchExpanded} from './expanded-search';
+import {bm25Scores} from './lexical-ranking';
 import documents from "../data/official-documents.json";
 import type { SearchAnswer, OfficialExcerpt } from "./ai-contract";
 
@@ -12,12 +15,14 @@ const patterns = [
   ["수강신청", /수강\s*(신청|정정|변경|철회)|과목.{0,5}(신청|변경)/],
   ["전공 신청", /복수\s*전공|이중\s*전공|부전공|전공\s*(신청|승인|변경)|소속\s*변경|융복합|융합심화/],
   ["졸업", /졸업|수료/],
-  ["등록금", /등록금|등록\s*기간|납부|등록\s*일정/],
-  ["학사일정", /학사\s*일정|학사\s*달력|기말|학기말\s*시험|중간\s*(고사|시험)|개강|방학/],
+  ["등록금", /등록금|등록\s*기간|납부|등록\s*일정|추가\s*등록/],
+  ["학사일정", /학사\s*일정|학사\s*달력|기말|학기말\s*시험|중간\s*(고사|시험)|개강|종강|방학/],
 ] as const;
 export function requestedSemester(question: string, now = new Date()): string | null {
   const explicit = /\b(20\d{2})\s*(?:학년도|년도|년)?\s*[-·]?\s*([12])\s*학기/.exec(question);
   if (explicit) return `${explicit[1]}-${explicit[2]}`;
+  const vacation=/(20\d{2})\s*(?:학년도|년도|년)\s*(겨울|여름)\s*방학/.exec(question);
+  if(vacation)return `${vacation[1]}-${vacation[2]==='겨울'?2:1}`;
   if (!/다음\s*학기|이번\s*학기/.test(question)) return null;
   const parts = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'numeric'}).formatToParts(now);
   const year = Number(parts.find(p=>p.type==='year')!.value), month = Number(parts.find(p=>p.type==='month')!.value);
@@ -25,17 +30,20 @@ export function requestedSemester(question: string, now = new Date()): string | 
   return /다음\s*학기/.test(question) ? `${current[1]===2?current[0]+1:current[0]}-${current[1]===2?1:2}` : `${current[0]}-${current[1]}`;
 }
 export function searchOfficialDocuments(question: string, campus: string, now = new Date()): SearchAnswer {
+  question=normalizeQuestion(question);
   const base: SearchAnswer = { status:"no_evidence",mode:"documents",blocks:[],sources:[],searchedAt:now.toISOString(),excerpts:[],coverage:searchCoverage };
   const finishEmpty = (status: "unsupported"|"not_found"|"insufficient",message:string): SearchAnswer => ({...base,retrieval:{status,message}});
   const exactDocument=allDocuments.filter(d=>question===d.title).sort((a,b)=>b.title.length-a.title.length)[0];
   if (campus === "미래" || /대학원|석사|박사|미래\s*캠퍼스/.test(question) && !(exactDocument?.degree==='학부')) return finishEmpty("unsupported","현재 지원 범위는 신촌·국제캠퍼스 학부입니다. 미래캠퍼스·대학원 별도 자료는 지원하지 않습니다.");
+  const extended=searchExpanded(question,requestedSemester(question,now),base);
+  if(extended)return extended;
   const category = exactDocument ? categoryOf(exactDocument) : patterns.find(([,pattern])=>pattern.test(question))?.[0];
   if (!category) return finishEmpty("not_found","질문에 관련된 공식 자료를 찾지 못했습니다. 휴학·복학, 장학금, 학사일정, 수강신청, 졸업, 전공 신청, 등록금을 검색할 수 있어요.");
   const scholarshipName=category==='장학금' ? /(?:^|\s)([가-힣A-Za-z]{2,10})장학(?:금|생)/.exec(question)?.[1] : undefined;
   if(scholarshipName && !allDocuments.some(d=>categoryOf(d)==='장학금' && `${d.title} ${d.sections.map(s=>s.text).join(' ')}`.includes(scholarshipName))) return finishEmpty('not_found','해당 이름의 장학금에 관한 공식 자료를 확보하지 못했습니다. 다른 장학금의 조건을 대신 적용하지 않습니다.');
   const semester = requestedSemester(question,now) || exactDocument?.applicableSemester || null;
   const procedure=procedureOf(question);
-  const dateQuestion = /기간|언제|마감|지났|날짜|일정|기말|중간|개강|방학/.test(question);
+  const dateQuestion = /기간|언제|마감|지났|날짜|일정|기말|중간|개강|종강|방학/.test(question);
   const currentOffer = /현재|지금|오늘|신청\s*가능|마감된|종료된/.test(question) && category === "장학금";
   const tokens = question.match(/[가-힣a-z0-9]{2,}/gi)||[];
   const returnOnly = /복학|복교|돌아|복귀/.test(question) && !/휴학/.test(question);
@@ -43,7 +51,7 @@ export function searchOfficialDocuments(question: string, campus: string, now = 
   const max = /최대|몇\s*학기/.test(question) && category === "휴학·복학";
   const method = /어디|방법|어떻게|절차/.test(question);
   const wanted: RegExp = category === "수강신청" ? /수강신청|수강.*변경/ : category === "등록금" ? /등록|납부/ : category === "휴학·복학" ? returnOnly ? /복학/ : /휴학/ : category==='전공 신청' ? /전공|소속변경/ : category==='졸업' ? /졸업\s*신청|수료\s*신청/  : /./;
-  const exam = /기말|학기말/.test(question) ? /학기말\s*시험/ : /중간/.test(question) ? /중간시험/ : null;
+  const exam = /기말|학기말/.test(question) ? /학기말\s*시험/ : /중간/.test(question) ? /중간시험/ : /개강/.test(question)?/[:：]\s*개강\s*$/:/종강/.test(question)?/[:：]\s*종강\s*$/:/방학/.test(question)?/[:：]\s*(?:겨울|여름)방학\s*시작/:null;
   const pool: { doc: Doc; heading:string; text:string; score:number }[]=[];
   for(const doc of allDocuments) for(const section of doc.sections.flatMap(s=>officialFragments(s.heading,s.text))) {
     if(exactDocument && doc.id!==exactDocument.id) continue;
@@ -102,7 +110,8 @@ export function searchOfficialDocuments(question: string, campus: string, now = 
   // Specific dates require a known semester; never substitute publication or fetch dates.
   const unscopedYear = /20\d{2}/.test(question) && !semester && dateQuestion;
   const relevantPool=category==='학사일정' && semester && pool.some(p=>p.doc.applicableSemester===semester) ? pool.filter(p=>p.doc.applicableSemester===semester) : pool;
-  const ranked=relevantPool.sort((a,b)=>b.score-a.score || (b.doc.publishedAt||'').localeCompare(a.doc.publishedAt||'')).slice(0,category==='학사일정' && !exam?7:4);
+  const lexical=bm25Scores(question,relevantPool.map(p=>p.doc.title+' '+p.heading+' '+p.text));
+  const ranked=relevantPool.map((p,i)=>({...p,score:p.score+lexical[i]})).sort((a,b)=>b.score-a.score || (b.doc.publishedAt||'').localeCompare(a.doc.publishedAt||'')).slice(0,category==='학사일정' && !exam?7:4);
   if(unscopedYear && !exactDocument || semester && dateQuestion && !ranked.some(p=>p.doc.applicableSemester===semester || p.doc.kind==='academic-calendar' && p.text.includes(`${semester}학기`))) return finishEmpty('insufficient',`해당 학기의 확정 기간을 확인할 공식 근거가 없습니다${semester?` (${semester})`:''}. 다른 학기의 날짜로 대신 안내하지 않습니다.`);
   if(!ranked.length) return finishEmpty('insufficient','관련 제도의 상세 자료가 부족합니다. 다른 전공 제도나 다른 학기 규정을 대신 적용하지 않습니다.');
   const maximum=ranked.find(p=>/최대학기/.test(p.heading));

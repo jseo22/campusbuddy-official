@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { MODEL_ID, MODES, QUESTIONS, type Mode, type Result, type WorkerRequest, type WorkerResponse } from "./protocol";
 import styles from "./test.module.css";
@@ -114,7 +115,7 @@ export default function BrowserAITest() {
   const busy = phase === "loading" || phase === "generating";
   const unsupported = MODES[mode].device === "webgpu" && (!gpu.checked || !gpu.adapter || (mode === "webgpu-q4f16" && !gpu.f16));
   return <main className={styles.page}>
-    <a className={styles.back} href="/">← CampusBuddy 홈</a>
+    <Link className={styles.back} href="/">← CampusBuddy 홈</Link>
     <p className={styles.kicker}>INDEPENDENT BROWSER EXPERIMENT</p><h1>브라우저 AI 성능 비교</h1>
     <p className={styles.intro}>CPU 또는 WebGPU에서 직접 실행합니다. 질문은 AI 서버로 전송하지 않습니다. 최초 모델·런타임 다운로드에는 인터넷이 필요합니다.</p>
     <dl className={styles.settings}><div><dt>모델</dt><dd>{MODEL_ID}</dd></div><div><dt>생성 설정</dt><dd>Transformers.js 4.3.2 · Chat Template · max_new_tokens: 64 · do_sample: false</dd></div><div><dt>GPU 확인</dt><dd>{gpu.message}</dd></div><div><dt>실제 실행</dt><dd>{actual ? MODES[actual].label : "모델 미로딩"}</dd></div></dl>
