@@ -4,7 +4,10 @@ import {academicSource} from './official-calendar';
 import {procedureOf,officialFragments} from './administrative-scope';
 import type {Consultation} from './consultation';
 import type {SearchAnswer} from './ai-contract';
-export const questionAspect=(q:string)=>/언제|기간|마감|지났|일정|기말|중간/.test(q)?'period':/서류|준비물/.test(q)?'documents':/조건|자격|나도|할 수/.test(q)?'eligibility':/어디|방법|어떻게|절차/.test(q)?'method':/준비/.test(q)?'preparation':'overview';
+import {isOfficialUrl} from './ai-contract';
+import {expandedLines,officialHelp} from './expanded-search';
+import {expandedCategory} from './question-normalization';
+export const questionAspect=(q:string)=>/언제|기간|마감|지났|일정|기말|중간|개강|종강|방학|날짜/.test(q)?'period':/서류|준비물/.test(q)?'documents':/조건|자격|나도|할 수/.test(q)?'eligibility':/어디|방법|어떻게|절차/.test(q)?'method':/준비/.test(q)?'preparation':'overview';
 export function eventWindow(event:AcademicEvent,now=new Date()){
  if(!academicSource(event))return 'unknown';
  const point=(end:boolean):DatePoint=>({date:end?event.endDate:event.startDate,time:end?event.endTime:event.startTime,timeZone:'Asia/Seoul',precision:(end?event.endTime:event.startTime)?'minute':'date',verificationStatus:'reviewed_against_source',sourceEvidence:event.sourceEvidence});
@@ -13,6 +16,21 @@ export function eventWindow(event:AcademicEvent,now=new Date()){
 export type DirectAnswer={lead:string;lines:string[];links:{url:string;title:string}[];next:string|null};
 export function directConsultationAnswer(s:Consultation,result:SearchAnswer,now=new Date()):DirectAnswer|null{
  if(result.retrieval?.status==='unsupported')return null;
+ if(expandedCategory(s.root)||['exchange','credit','grade','certificate','dorm','attendance','support'].includes(s.intent??'')){
+  const query=[s.subtype??'',s.intent==='exchange'?'교환학생':s.intent==='credit'?'학점인정':s.intent==='certificate'?'증명서':s.intent==='dorm'?'기숙사':s.intent==='grade'?'성적':s.intent==='attendance'?'출석 인정':'',s.root].join(' ');
+  const rows=expandedLines(result,query),period=questionAspect(s.root)==='period';
+  const missing=period&&!!s.semester;
+  if(s.intent==='dorm'&&/국제\s*캠퍼스|송도/.test(query))return {lead:'확보한 생활관 자료는 신촌캠퍼스 대상이에요. 국제캠퍼스 기숙사의 일정과 조건은 확인하지 못했어요.',lines:[],links:[],next:'국제캠퍼스 생활관의 해당 학기 공고를 확인해 주세요.'};
+  if(s.intent==='support'&&/취업|진로|장애학생|심리\s*상담|시설/.test(query)){
+   const ids=/시설/.test(query)?['facility-guide']:['student-support'];
+   const d=documents.find(d=>ids.includes(d.id));
+   const center=/장애학생/.test(query)?'장애학생지원센터':/심리\s*상담/.test(query)?'심리상담센터':null;
+   const section=center&&d?.sections.find(sec=>sec.text.includes(center));
+   return {lead:section?`공식 조직 안내에서 ${center}를 확인했어요.`:'질문에 해당하는 구체적인 지원·예약 방법은 확보한 자료에서 확인하지 못했어요.',lines:[],links:d?[{url:d.url,title:d.title}]:[],next:'이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.'};
+  }
+  if(s.intent==='credit'&&!/교환|파견|편입/.test(query))return {lead:'어떤 학점인정 절차가 필요한가요?',lines:[],links:officialHelp(query),next:'편입학점인지 해외파견 학점인지 알려주세요. 서로 다른 규정을 대신 적용하지 않을게요.'};
+  return {lead:missing?`${s.semester} ${s.intent==='exchange'?'파견 학기의 확정 모집 일정':'학기의 확정 기간'}은 확보한 공식 자료에서 확인하지 못했어요.`:rows.length?'공식 안내에서 확인한 내용이에요.':'질문에 직접 답하는 공식 본문은 아직 확보하지 못했어요.',lines:missing?[]:rows.map(r=>r.text),links:rows.length?[...new Map(rows.map(r=>[r.url,{url:r.url,title:r.title}])).values()]:officialHelp(query),next:missing?'아래 공식 부서에서 해당 학기 모집 공고를 확인해 주세요. 일반 안내의 통상 시기를 확정 마감일로 대신 안내하지 않을게요.':/나도|가능|자격|조건/.test(s.root)?'개인별 최종 자격은 해당 공고의 전체 조건과 예외를 확인해 주세요.':rows.length?null:'관련 공식 부서에서 모집 공고·신청 안내를 확인해 주세요.'};
+ }
  const aspect=questionAspect(s.root),procedure=procedureOf(s.subtype??s.root);
  if(aspect==='period'&&s.intent==='graduation'){
   const guide=documents.find(d=>d.id==='graduation-guide')!;
@@ -59,10 +77,43 @@ export function directConsultationAnswer(s:Consultation,result:SearchAnswer,now=
   const pattern=aspect==='eligibility'?/지원자격|지원 자격|모집학과|승인 기준|승인기준|신청자격|신청 자격|불가대상/:/신청\s*방법|신청.*절차|제출\s*서류|구비\s*서류/;
   const fragments=selected.flatMap(d=>d.sections.flatMap(sec=>officialFragments(sec.heading,sec.text)).filter(p=>pattern.test(p.heading)).map(p=>({d,text:p.text})));
   if(fragments.length){
-   const lines=fragments.slice(0,3).map(f=>f.text);
+   const lines=[...new Set(fragments.map(f=>f.text))].slice(0,3);
    return {lead:aspect==='eligibility'?'공고에서 확인한 신청 조건이에요. 개인별 최종 자격은 공고의 예외·제한도 확인해야 해요.':aspect==='documents'?'공고의 신청 방법에 명시된 작성·제출 항목이에요. 별도 서류가 없다고 단정하지는 않아요.':'공식 공고의 신청 방법이에요.',lines,links:[...new Map(fragments.map(f=>[f.d.url,{url:f.d.url,title:f.d.title}])).values()],next:aspect==='preparation'?'아래 준비 목록이 있으면 확인한 항목만 플래너에 추가할 수 있어요.':null};
   }
  }
+ // For narrow questions use exact sections of the stored official guides, not arbitrary ranked snippets.
+ const guideAnswer=(id:string,heading:RegExp,select:(text:string)=>string[]=text=>text.split('\n'),lead='공식 일반 안내에서 확인한 내용이에요.',next:string|null=null):DirectAnswer|null=>{
+  const d=documents.find(d=>d.id===id);const section=d?.sections.find(sec=>heading.test(sec.heading));
+  if(!d||!section||!isOfficialUrl(d.url))return null;
+  const lines=select(section.text).filter(Boolean);return lines.length?{lead,lines,links:[{url:d.url,title:d.title}],next}:null;
+ };
+ if(aspect==='period'&&s.intent==='calendar'&&/개강|종강|방학/.test(s.root)){
+  const pattern=/개강/.test(s.root)?/[:：]\s*개강\s*$/:/종강/.test(s.root)?/[:：]\s*종강\s*$/:/[:：]\s*(?:겨울|여름)방학\s*시작/;
+  const d=documents.find(d=>d.id===`calendar-${s.semester}`);
+  const lines=d?.sections.flatMap(sec=>sec.text.split('\n').filter(l=>pattern.test(l)).map(l=>`${sec.heading} — ${l}`))??[];
+  if(d&&lines.length)return {lead:'공식 학사일정 원문에서 찾은 참고 일정이에요.',lines,links:[{url:d.url,title:d.title}],next:'아직 별도 검토가 완료되지 않은 일정이므로 원문에서 최종 확인해 주세요.'};
+ }
+ if(aspect==='period'&&s.semester&&s.semester!=='undecided')return {lead:`${s.semester} 학기의 질문에 해당하는 확정 일정을 확인하지 못했어요.`,lines:[],links:helpLinks(s,result),next:'다른 학기나 다른 신청 절차의 일정을 대신 안내하지 않을게요.'};
+ if(s.intent==='leave'&&/최대|몇\s*학기/.test(s.root)&&s.general){const rows=(result.excerpts??[]).filter(e=>/최대학기/.test(e.heading));if(rows.length)return {lead:'입학 유형에 따라 달라요. 해당하는 기준을 확인해 주세요.',lines:rows.map(e=>e.text),links:rows.map(e=>({url:e.url,title:e.title})),next:null};}
+ if(s.intent==='tuition'&&/반환\s*기준/.test(s.root)){
+  if(/입학포기/.test(s.root))return guideAnswer('tuition-guide',/등록금 반환 · 입학포기반환/,t=>t.split('\n').slice(0,1),'입학포기 반환 기준이에요.');
+  if(/휴학|자퇴/.test(s.root))return guideAnswer('tuition-guide',/등록금 반환 · 휴학반환/,t=>t.split('\n').slice(0,6),'휴학·자퇴 반환 기준 참고 안내예요.','입학포기와 등록 상태별 예외는 별도로 확인해 주세요.');
+  return {lead:'등록금 반환은 사유에 따라 기준이 달라요.',lines:[],links:helpLinks(s,result),next:'휴학, 자퇴, 입학포기, 장학금 차액 중 어떤 반환인지 알려주세요.'};
+ }
+ if(s.intent==='tuition'&&aspect==='method'&&!s.subtype&&!/반환|환불|자퇴|고지서|납부\s*확인|자율경비|추가\s*등록|초과|분할|분납|연체/.test(s.root))return guideAnswer('tuition-guide',/^납부방법/,t=>t.split('\n').slice(0,4));
+ if(s.intent==='major'&&s.subtype==='부전공'&&aspect==='method')return guideAnswer('minor-guide',/부전공/,t=>t.split('\n').filter(l=>/미리 신청하지|졸업사정 시|허용되지/.test(l)),undefined,'전공별 이수요건과 제한 학과는 원문을 확인해 주세요.');
+ if(s.intent==='graduation'&&/조기졸업/.test(s.root)&&aspect==='eligibility')return guideAnswer('graduation-guide',/^조기졸업$/,t=>t.split('\n'));
+ if(s.intent==='graduation'&&aspect==='method'&&!/조기|연기|취소|변경/.test(s.root)&&s.subtype!=='학사학위수료자'&&(!s.semester||s.semester==='2026-2'))return guideAnswer('notice-944360',/졸업신청 확인 및 변경/,t=>t.split('\n').filter(l=>/^2\. 신청 방법/.test(l)||(/수료/.test(s.root)?/^■ 수료 신청:/:/^■ 졸업 신청:/).test(l)),'2027년 2월 학부 졸업신청 확인 및 변경 공고의 신청 경로예요.','해당 학기의 재학생 대상 공고를 확인해 주세요. 이 안내는 현재 접수 중이라는 뜻이 아니에요.');
+ if(s.intent==='scholarship'&&/학비\s*지원.*(?:뭐야|무엇|종류)/.test(s.root))return guideAnswer('scholarship-guide',/장학금 안내/,t=>t.split('\n').slice(1,4),'장학금과 학자금 대출 안내를 확인할 수 있어요.','지원 대상과 신청 기간은 장학금별로 달라요. 나의 장학금 메뉴에서 공고를 살펴보세요.');
+ if(s.intent==='major'&&s.subtype==='졸업예정자 복수전공'&&aspect==='overview'&&(!s.semester||s.semester==='2027-1'))return guideAnswer('notice-944804',/졸업예정자 복수전공/,t=>t.split('\n').filter(l=>/본 대학교 2027년 2월 졸업예정자|수료예정자, 기 수료자|재학생 신분|최소 3학기 이상|학위증서는 복수전공/.test(l)),'2027학년도 1학기 졸업예정자 복수전공 공고의 주요 내용이에요.','다른 학기에는 해당 학기의 공고를 확인해 주세요.');
+ if(s.intent==='course'&&/철회|취소/.test(s.root+' '+s.subtype))return {lead:'수강신청 취소와 수강철회는 절차가 다를 수 있어요.',lines:[],links:helpLinks(s,result),next:'수강변경 기간의 취소인지, 학기 중 수강철회인지 확인해 주세요.'};
+ if(s.intent==='course'&&aspect==='method')return {lead:'수강신청 안내에서 질문에 해당하는 구체적인 조작 절차는 확인하지 못했어요.',lines:[],links:helpLinks(s,result),next:'해당 학기 학부 수강신청 및 변경 공고와 수강편람을 확인해 주세요.'};
  // A known start date is not an invented full application window. General procedures remain visible.
  return null;
+}
+
+function helpLinks(s:Consultation,result:SearchAnswer){
+ const ids:Record<string,string[]>={leave:['leave'],return:['return'],scholarship:['scholarship-guide'],course:['course-guide'],graduation:['graduation-guide'],major:s.subtype==='부전공'?['minor-guide']:s.subtype==='캠퍼스내 복수전공'?['intra-major-guide']:[],tuition:['tuition-guide'],calendar:['calendar-2026-2','calendar-2027-1']};
+ const links=[...result.sources,...documents.filter(d=>(ids[s.intent??'']??[]).includes(d.id)).map(d=>({url:d.url,title:d.title}))];
+ return [...new Map(links.filter(l=>isOfficialUrl(l.url)).map(l=>[l.url,l])).values()];
 }

@@ -1,4 +1,5 @@
 "use client";
+import Link from "next/link";
 import {FeatureIcon} from './feature-icon';
 
 import { useRef, useState, type FormEvent } from "react";
@@ -61,7 +62,7 @@ function ask(text:string){chat.current?.ask(text);setQuestion('');}
 
         {storageError && <p className="storage-warning" role="alert">{storageError}</p>}
       </main>
-      <footer><a className="footer-brand" href="/">🧸 캠퍼스 버디</a><p>연세대 학생의 학교생활을 조금 더 가볍게.</p><span>연세대학교 공식 서비스는 아닙니다.</span></footer>
+      <footer><Link className="footer-brand" href="/">🧸 캠퍼스 버디</Link><p>연세대 학생의 학교생활을 조금 더 가볍게.</p><span>연세대학교 공식 서비스는 아닙니다.</span></footer>
     </div>
   );
 }

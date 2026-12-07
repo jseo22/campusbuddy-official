@@ -1,0 +1,4389 @@
+{
+  "evaluatedAt": "2026-12-07T05:03:27.523Z",
+  "fixedNow": "2026-12-07T03:00:00.000Z",
+  "summary": {
+    "coverage": {
+      "documents": 54,
+      "sections": 278,
+      "attachments": 55
+    },
+    "total": 104,
+    "documentHit": 73,
+    "clarification": 19,
+    "answerPresent": 100,
+    "meanMs": 6.7147538461538385,
+    "modelEnabled": false
+  },
+  "rows": [
+    {
+      "id": "q001",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "일반휴학은 최대 몇 학기야?"
+      ],
+      "query": "일반휴학은 최대 몇 학기야?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "일반휴학은 최대 몇 학기야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "입학 유형에 따라 달라요. 해당하는 기준을 확인해 주세요.\n당초입학자 : 6학기 (단, 건축학(5년제)는 7학기)\n3학년 일반 편입생 : 3학기 (단, 건축학(5년제)는 4학기)\n학사편입생, 군위탁편입생, 졸업예정자 복수전공생 : 3학기\n2학년 편입생 : 4학기",
+      "documentIds": [
+        "leave"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "title": "연세대학교 학사행정 · 휴학"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "최대 휴학 학기는 입학 유형에 따라 다릅니다. 당초입학자·편입생 등 적용 대상을 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 7.709699999999998,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q002",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "복학은 어디서 신청해?"
+      ],
+      "query": "복학  복학은 어디서 신청해?",
+      "state": {
+        "intent": "return",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "복학은 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청",
+      "documentIds": [
+        "return"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/377/subview.do",
+          "title": "연세대학교 학사행정 · 복학"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.5564999999999998,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q003",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "2027학년도 1학기 휴학 신청 기간은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 휴학 신청 기간은?",
+        "stage": "type",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어떤 휴학을 생각하고 있나요?",
+        "choices": [
+          "일반휴학",
+          "입대휴학",
+          "질병휴학",
+          "잘 모르겠어요"
+        ]
+      },
+      "answer": "어떤 휴학을 생각하고 있나요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.09529999999999461,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q004",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "군휴학 서류가 뭐야?"
+      ],
+      "query": "입대휴학  군휴학 서류가 뭐야?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "입대휴학",
+        "major": null,
+        "root": "군휴학 서류가 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "입대휴학은 입영통지서 첫 장 등 입영 근거서류 제출이 필요해요.\n신청방법\n연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청하며 입영통지서(첫장)를 제출\n입영근거서류 미제출시 휴학 승인이 불가함\n신청기간\n학기 2/3선(5월, 11월 중순경) 이전 입대자 : 입영통지서 수령일 ~ 입영일\n학기 2/3선 이후 입대자 : 입영 1주일 전부터 입영일까지\n학기 재학 의사가 없으나 개강일 2주 이내에 입영통지서를 수령하지 못한 경우 먼저 일반휴학을 신청한 후, 추후 입영통지서를 수령하고 입대휴학을 신청해야 등록금을 납부하지 않고 휴학이 가능함\n입대휴학 신청하기\n해당 학기 휴·복학 공고와 개인별 추가 서류를 확인해 주세요.",
+      "documentIds": [
+        "leave"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "title": "연세대학교 학사행정 · 휴학"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 10.66980000000001,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q005",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "질병휴학은 어떻게 해?"
+      ],
+      "query": "질병휴학  질병휴학은 어떻게 해?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "질병휴학",
+        "major": null,
+        "root": "질병휴학은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.3585000000000065,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q006",
+      "split": "development",
+      "category": "휴학·복학",
+      "turns": [
+        "휴학 취소할 수 있어?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "휴학 취소할 수 있어?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기에 휴학할 예정인가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기에 휴학할 예정인가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 8.039000000000001,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q007",
+      "split": "holdout",
+      "category": "휴학·복학",
+      "turns": [
+        "휴학하고 싶어"
+      ],
+      "query": "",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "휴학하고 싶어",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기에 휴학할 예정인가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기에 휴학할 예정인가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.27889999999999304,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q008",
+      "split": "holdout",
+      "category": "휴학·복학",
+      "turns": [
+        "일반휴학 신청 방법",
+        "필요한 서류는 뭐야?"
+      ],
+      "query": "일반휴학  필요한 서류는 뭐야?",
+      "state": {
+        "intent": "leave",
+        "semester": null,
+        "subtype": "일반휴학",
+        "major": null,
+        "root": "필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "일반휴학의 별도 필수 제출서류 목록은 확보한 일반 안내에서 확인하지 못했어요.\n신청방법 : 연세포탈서비스( https://portal.yonsei.ac.kr ) → 학사관리시스템에서 신청\n신청기간 : 매년 2월 또는 8월에 있으며, 1월 또는 7월초 학교 홈페이지 및 연세포탈서비스의 휴/복학 공지사항을 통해 안내\n일반휴학 신청하기\n해당 학기 휴·복학 공고와 개인별 추가 서류를 확인해 주세요.",
+      "documentIds": [
+        "leave"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/376/subview.do",
+          "title": "연세대학교 학사행정 · 휴학"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.4712999999999994,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q009",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "장학금 종류 알려줘"
+      ],
+      "query": "장학금 종류 알려줘",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장학금 종류 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "국가장학금\n국가근로 장학금\n주거안정장학금\n연세한마음 장학금\n글로벌인재학부 우수외국인장학금\n언더우드 우수외국인 장학금",
+      "documentIds": [
+        "scholarship-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/292/subview.do",
+          "title": "연세대학교 학부장학금 · 장학금 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.397899999999993,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q010",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "연세장학금 조건은?"
+      ],
+      "query": "장학금  연세장학금 조건은?",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "연세장학금 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "notice-944800"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944800/artclView.do",
+          "title": "2027학년도 국가장학금 지원구간 개편에 따른 연세장학금 지급 기준 변경 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 일반 안내와 학기별 변경 공지 또는 원문 불일치가 있습니다. 적용 학기와 담당 부서의 최신 안내를 함께 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 1.328400000000002,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q011",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "지금 신청 가능한 장학금 있어?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "지금 신청 가능한 장학금 있어?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.27760000000000673,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q012",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "학비 지원 제도가 뭐야?"
+      ],
+      "query": "장학금  학비 지원 제도가 뭐야?",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학비 지원 제도가 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "장학금과 학자금 대출 안내를 확인할 수 있어요.\n연세대학교는 우수한 성적으로 입학한 학생 및 특정 자격 요건을 갖춘 학생들에게 다양한 장학 혜택을 드리고 있습니다. 단, 장학금 계속 지급조건은 연세대학교 장학금 지급 규정과 해당기관의 지원기준에 따릅니다.\n장학금 관련 공지사항은 연세대학교 홈페이지에서 확인하시기 바랍니다.\n장학제도 개편에 따라 내용이 변경될 수 있으며, 변경 시 장학금 게시판 등을 통하여 공지합니다. 또한 각 대학에서 운영하는 교내장학금, 기금 및 교외장학금의 경우 해당 단과대학 게시판에서 별도 공지합니다.\n지원 대상과 신청 기간은 장학금별로 달라요. 나의 장학금 메뉴에서 공고를 살펴보세요.",
+      "documentIds": [
+        "scholarship-guide",
+        "notice-944800",
+        "notice-944731"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/292/subview.do",
+          "title": "연세대학교 학부장학금 · 장학금 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 5.418399999999991,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q013",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "장학금 받으려면 평점 몇 점?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장학금 받으려면 평점 몇 점?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.2960000000000065,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q014",
+      "split": "development",
+      "category": "장학금",
+      "turns": [
+        "2030학년도 1학기 장학금 마감은?"
+      ],
+      "query": "2030학년도 1학기 장학금  2030학년도 1학기 장학금 마감은?",
+      "state": {
+        "intent": "scholarship",
+        "semester": "2030-1",
+        "subtype": null,
+        "major": null,
+        "root": "2030학년도 1학기 장학금 마감은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2030-1 학기의 질문에 해당하는 확정 일정을 확인하지 못했어요.\n다른 학기나 다른 신청 절차의 일정을 대신 안내하지 않을게요.",
+      "documentIds": [],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/292/subview.do",
+          "title": "연세대학교 학부장학금 · 장학금 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 4.503899999999987,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q015",
+      "split": "holdout",
+      "category": "장학금",
+      "turns": [
+        "장학 지원 받고 싶어"
+      ],
+      "query": "",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장학 지원 받고 싶어",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.2442000000000064,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q016",
+      "split": "holdout",
+      "category": "장학금",
+      "turns": [
+        "장학금 신청 방법",
+        "나도 받을 수 있어?"
+      ],
+      "query": "장학금  장학금 신청 방법",
+      "state": {
+        "intent": "scholarship",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "나도 받을 수 있어?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 장학금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 장학금 안내가 필요한가요?",
+      "documentIds": [
+        "notice-944772",
+        "notice-944768",
+        "notice-944798"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944772/artclView.do",
+          "title": "2027년 1학기 1차 국가근로장학금 학생 신청기간 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944768/artclView.do",
+          "title": "[국가근로] 2026학년도 겨울학기 국가근로장학금 희망근로지 1차 신청 안내 (신촌캠퍼스)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944798/artclView.do",
+          "title": "[교외장학] IDH 제4차 북한배경대학생 어학교육지원 장학사업 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 2.9403000000000077,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q017",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 변경은 어떻게 해?"
+      ],
+      "query": "수강신청 변경  수강신청 변경은 어떻게 해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청 변경",
+        "major": null,
+        "root": "수강신청 변경은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "수강신청 안내에서 질문에 해당하는 구체적인 조작 절차는 확인하지 못했어요.\n해당 학기 학부 수강신청 및 변경 공고와 수강편람을 확인해 주세요.",
+      "documentIds": [
+        "course-guide",
+        "notice-944481"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 40.890399999999985,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q018",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강 정정 어디서 해?"
+      ],
+      "query": "수강신청 변경  수강 정정 어디서 해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청 변경",
+        "major": null,
+        "root": "수강 정정 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "수강신청 안내에서 질문에 해당하는 구체적인 조작 절차는 확인하지 못했어요.\n해당 학기 학부 수강신청 및 변경 공고와 수강편람을 확인해 주세요.",
+      "documentIds": [
+        "course-guide",
+        "notice-944481"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 136.7349,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q019",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "2027학년도 1학기 수강신청 언제야?"
+      ],
+      "query": "2027학년도 1학기 수강신청  2027학년도 1학기 수강신청 언제야?",
+      "state": {
+        "intent": "course",
+        "semester": "2027-1",
+        "subtype": "수강신청",
+        "major": null,
+        "root": "2027학년도 1학기 수강신청 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "아직 신청 기간 전이에요.\n2027-1학기 수강신청: 2027-02-15 ~ 2027-02-19",
+      "documentIds": [
+        "calendar-2027-1",
+        "calendar-2026-2",
+        "course-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "2027-1학기 수강신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 23.80200000000002,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q020",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "수강 철회는 어떻게 해?"
+      ],
+      "query": "수강철회  수강 철회는 어떻게 해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강철회",
+        "major": null,
+        "root": "수강 철회는 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "수강신청 취소와 수강철회는 절차가 다를 수 있어요.\n수강변경 기간의 취소인지, 학기 중 수강철회인지 확인해 주세요.",
+      "documentIds": [
+        "course-guide",
+        "notice-944481",
+        "extracted-attachment-1013898",
+        "extracted-attachment-1013899"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "title": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013899/download.do",
+          "title": "[외국인 유학생 안내문]단순 동영상 강의 제한_20251218.pdf"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 107.38469999999995,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q021",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "과목 신청 방법 알려줘"
+      ],
+      "query": "수강신청  과목 신청 방법 알려줘",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "과목 신청 방법 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "수강신청 안내에서 질문에 해당하는 구체적인 조작 절차는 확인하지 못했어요.\n해당 학기 학부 수강신청 및 변경 공고와 수강편람을 확인해 주세요.",
+      "documentIds": [
+        "course-guide",
+        "notice-944481",
+        "extracted-attachment-1013898",
+        "notice-943624"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "title": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943624/artclView.do",
+          "title": "2026학년도 2학기 학부 수강신청 및 변경 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 77.03609999999998,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q022",
+      "split": "development",
+      "category": "수강신청",
+      "turns": [
+        "2030학년도 1학기 수강신청 날짜는?"
+      ],
+      "query": "2030학년도 1학기 수강신청  2030학년도 1학기 수강신청 날짜는?",
+      "state": {
+        "intent": "course",
+        "semester": "2030-1",
+        "subtype": "수강신청",
+        "major": null,
+        "root": "2030학년도 1학기 수강신청 날짜는?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2030-1 학기의 질문에 해당하는 확정 일정을 확인하지 못했어요.\n다른 학기나 다른 신청 절차의 일정을 대신 안내하지 않을게요.",
+      "documentIds": [
+        "course-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 21.6601,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q023",
+      "split": "holdout",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 취소 방법"
+      ],
+      "query": "수강철회  수강신청 취소 방법",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강철회",
+        "major": null,
+        "root": "수강신청 취소 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "수강신청 취소와 수강철회는 절차가 다를 수 있어요.\n수강변경 기간의 취소인지, 학기 중 수강철회인지 확인해 주세요.",
+      "documentIds": [
+        "notice-944481",
+        "course-guide",
+        "extracted-attachment-1013898"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "title": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 30.689899999999966,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q024",
+      "split": "holdout",
+      "category": "수강신청",
+      "turns": [
+        "수강신청 방법",
+        "어디서 신청해?"
+      ],
+      "query": "수강신청  어디서 신청해?",
+      "state": {
+        "intent": "course",
+        "semester": null,
+        "subtype": "수강신청",
+        "major": null,
+        "root": "어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "수강신청 안내에서 질문에 해당하는 구체적인 조작 절차는 확인하지 못했어요.\n해당 학기 학부 수강신청 및 변경 공고와 수강편람을 확인해 주세요.",
+      "documentIds": [
+        "course-guide",
+        "notice-944481",
+        "extracted-attachment-1013898"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/276/subview.do",
+          "title": "연세대학교 학사행정 · 수강신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944481/artclView.do",
+          "title": "2026학년도 겨울 계절제 수업 안내(학부) (2026. 11. 18. 업데이트)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/1013898/download.do",
+          "title": "★2026학년도 2학기 수강편람 원고_배포 260713.pdf"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 45.719100000000026,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q025",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업과 수료 차이는?"
+      ],
+      "query": "졸업과 수료 차이는?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업과 수료 차이는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "졸업신청한 재학생이 졸업요건을 충족하면 해당 학기 말 학위수여일에 졸업하고 학위를 취득\n휴학생은 졸업신청을 할 수 없으며, 반드시 복학하여 재학 중인 상태에서만 졸업신청 가능함\n부전공, 3전공, 마이크로 전공, 심화전공 이수자는 졸업 및 수료 신청 시 해당 전공을 신청하여야 하며(복수 부전공도 가능), 부전공, 3전공, 마이크로 전공, 심화전공을 신청하지 않으면 요건을 모두 충족하였어도 해당자격이 부여되지 않음\n해당 학기 말까지 졸업요건을 모두 충족하되, 졸업 및 학위 취득일을 이후 학기로 미루고 재적상태를 유지\n이후 추가 수강의무가 없으며, 수료를 취소하고 교과목을 추가 이수할 수도 없음",
+      "documentIds": [
+        "graduation-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+          "title": "연세대학교 학사행정 · 졸업 및 수료신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.6494000000000142,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q026",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업 신청 어떻게 해?"
+      ],
+      "query": "졸업  졸업 신청 어떻게 해?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2027년 2월 학부 졸업신청 확인 및 변경 공고의 신청 경로예요.\n2. 신청 방법: 연세포탈시스템(https://portal.yonsei.ac.kr) 로그인 → 학사정보시스템 → 졸업 → 졸업신청 메뉴에서 신청\n■ 졸업 신청: “2027년 2월 학위수여일에 졸업하고자 합니다.” 선택\n해당 학기의 재학생 대상 공고를 확인해 주세요. 이 안내는 현재 접수 중이라는 뜻이 아니에요.",
+      "documentIds": [
+        "notice-943876",
+        "notice-944360"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "title": "2027년 2월 학부 졸업신청 확인 및 변경 안내 (Graduation Application Changes for February 2027)"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.3237000000000307,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q027",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "초과학기 등록금은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "초과학기 등록금은?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.49469999999996617,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q028",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "수료 신청은 어디서 해?"
+      ],
+      "query": "졸업  수료 신청은 어디서 해?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "수료 신청은 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2027년 2월 학부 졸업신청 확인 및 변경 공고의 신청 경로예요.\n2. 신청 방법: 연세포탈시스템(https://portal.yonsei.ac.kr) 로그인 → 학사정보시스템 → 졸업 → 졸업신청 메뉴에서 신청\n■ 수료 신청: “2027년 2월 학위수여일 이후에 수료 상태로 남겠습니다.” 선택\n해당 학기의 재학생 대상 공고를 확인해 주세요. 이 안내는 현재 접수 중이라는 뜻이 아니에요.",
+      "documentIds": [
+        "notice-943876",
+        "notice-944360"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "title": "2027년 2월 학부 졸업신청 확인 및 변경 안내 (Graduation Application Changes for February 2027)"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.7168000000000347,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q029",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "졸업 요건 알려줘"
+      ],
+      "query": "",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업 요건 알려줘",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.5039999999999054,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q030",
+      "split": "development",
+      "category": "졸업",
+      "turns": [
+        "조기졸업 신청 조건은?"
+      ],
+      "query": "졸업  조기졸업 신청 조건은?",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "조기졸업 신청 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 일반 안내에서 확인한 내용이에요.\n조기졸업 희망자는 해당 학기 초 (3월/9월 지정된 기간) 에 학사포탈시스템을 통해 조기 졸업을 신청하여야 함\n조기졸업 요건\n총 6학기 이상을 이수한 자로서 졸업에 필요한 모든 요건을 충족하는 자\n계절학기를 포함하여 취득한 모든 교과목을 통산한 성적의 평량평균이 3.75 이상인 자\n단, 편입생, 학사경고자, 의학/치의학/건축학(5년제) 학생은 제외",
+      "documentIds": [
+        "graduation-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/379/subview.do",
+          "title": "연세대학교 학사행정 · 졸업 및 수료신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.7479000000000724,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q031",
+      "split": "holdout",
+      "category": "졸업",
+      "turns": [
+        "졸업학점이 모자라면?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업학점이 모자라면?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.18109999999990123,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q032",
+      "split": "holdout",
+      "category": "졸업",
+      "turns": [
+        "졸업 신청 방법",
+        "언제까지 해야 해?"
+      ],
+      "query": "졸업  졸업 신청 방법",
+      "state": {
+        "intent": "graduation",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "언제까지 해야 해?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 졸업 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 졸업 안내가 필요한가요?",
+      "documentIds": [
+        "notice-943876",
+        "notice-944360"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943876/artclView.do",
+          "title": "2027년 2월 졸업신청 안내 [학사학위수료자 대상] (Notices for February 2027 Graduation Application)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944360/artclView.do",
+          "title": "2027년 2월 학부 졸업신청 확인 및 변경 안내 (Graduation Application Changes for February 2027)"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 1.108699999999999,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q033",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "캠퍼스 내 복수전공 조건은?"
+      ],
+      "query": "캠퍼스내 복수전공  캠퍼스 내 복수전공 조건은?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "캠퍼스 내 복수전공 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공고에서 확인한 신청 조건이에요. 개인별 최종 자격은 공고의 예외·제한도 확인해야 해요.\n1. 지원자격\n1) 16학번 이후 제1전공이 승인된 학생(휴학생 포함)으로, 3학기부터 졸업직전 학기까지 신청 가능\n(학사편입생, 졸업/수료신청자 신청 불가)\n2) 시스템반도체공학과, 디스플레이융합공학과 학생 신청 불가\n3) 복수전공 취소를 한 경우 해당 전공은 다시 복수전공으로 신청할 수 없음\n2. 모집학과\n1) 지원 가능 현황표에서 확인 가능\n2) 건축학(5년제), 시스템반도체공학과, 디스플레이융합공학과, 음악대학 모든 학과, 의학, 치의학, 간호학, 약학으로 지원 불가\n3) 언더우드국제대학 및 글로벌인재대학 내 전공은 해당대학 소속 학생에 한하여 지원 가능\n3. 승인 기준\n1) 선발인원은 지원인원의 50%와 지원학과 정원의 30% 가운데 적은 수 이상 선발함을 원칙으로 함\n2) 신청 학기까지의 성적(전체학기 평량평균) 및 지원동기, 학업계획으로 평가함\n3) 3학년 일반편입생이 첫 학기(5학기 재학 중)에 신청할 경우 이수한 첫 학기 성적으로 평가함",
+      "documentIds": [
+        "notice-944806",
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.1060999999999694,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q034",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "부전공 신청 방법은?"
+      ],
+      "query": "부전공  부전공 신청 방법은?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "부전공",
+        "major": null,
+        "root": "부전공 신청 방법은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 일반 안내에서 확인한 내용이에요.\n부전공은 미리 신청하지 않고, 부전공 이수요건을 모두 충족한 후 졸업학기 졸업신청 시 부전공을 같이 신청함\n단, 다음 학과로의 부전공은 허용되지 않음.\n졸업사정 시 부전공자격을 심사하여 통과하면 부전공 자격을 인정함\n전공별 이수요건과 제한 학과는 원문을 확인해 주세요.",
+      "documentIds": [
+        "minor-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/384/subview.do",
+          "title": "연세대학교 학사행정 · 부전공"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "추가 확인 필요: 개인 신청 자격이나 불명확한 조건·기간을 확정하지 않습니다. 아래 공식 자료와 담당 부서 안내를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.0892999999999802,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q035",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?"
+      ],
+      "query": "2026학년도 2학기 캠퍼스내 복수전공  2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?",
+      "state": {
+        "intent": "major",
+        "semester": "2026-2",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "2026학년도 2학기 캠퍼스 내 복수전공 기간 지났어?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "신청 기간이 종료되었어요.\n2026-2 캠퍼스내 복수전공 신청: 2026-06-23 09:00 ~ 2026-06-29 17:00\n다음 2027-1학기 신청 일정은 2026-12-22 09:00 ~ 2026-12-28 17:00예요. 공고에서 대상과 준비 항목을 확인해 주세요.",
+      "documentIds": [
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026-2 캠퍼스내 복수전공 신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027-1 캠퍼스내 복수전공 신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 4.684000000000083,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q036",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "전공 변경 어떻게 해?"
+      ],
+      "query": "캠퍼스내 소속변경  전공 변경 어떻게 해?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 소속변경",
+        "major": null,
+        "root": "전공 변경 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "연세포탈서비스(https://portal.yonsei.ac.kr) 전공 → 캠퍼스내 소속변경 신청 메뉴에서 지원학과 선택 → 지원사유 및 학업계획서 작성 → 저장",
+      "documentIds": [
+        "affiliation-guide",
+        "notice-944304"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/378/subview.do",
+          "title": "연세대학교 학사행정 · 캠퍼스 내 소속변경"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944304/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 소속변경 전형 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.165499999999952,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q037",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "이중전공 어디서 신청해?"
+      ],
+      "query": "캠퍼스내 복수전공  이중전공 어디서 신청해?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "이중전공 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 공고의 신청 방법이에요.\n4. 신청 방법\n연세포탈서비스(http://portal.yonsei.ac.kr) 로그인 → 학적 → 캠퍼스내 복수전공 신청 → 캠퍼스내 지원전공 선택 → 지원동기 및 진로희망, 학업계획서 작성 → 임시저장 후 신청\n※ 항목별(지원동기, 학업계획) 500~2000자 내외로 작성\n※ 신청 후 취소하는 경우 학업계획서의 내용은 삭제됨\n※ 지원하는 전공(학과)명을 반드시 확인할 것",
+      "documentIds": [
+        "notice-944806",
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.273400000000038,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q038",
+      "split": "development",
+      "category": "전공 신청",
+      "turns": [
+        "졸업예정자 복수전공이 뭐야?"
+      ],
+      "query": "졸업예정자 복수전공  졸업예정자 복수전공이 뭐야?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": "졸업예정자 복수전공",
+        "major": null,
+        "root": "졸업예정자 복수전공이 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2027학년도 1학기 졸업예정자 복수전공 공고의 주요 내용이에요.\n본 대학교 2027년 2월 졸업예정자로서 졸업사정에 통과된 자\n※ 2027년 2월 수료예정자, 기 수료자, 학사편입생은 지원 불가\n① 졸업예정자 복수전공자는 제1전공 이수 후라도 재학생 신분이므로 제1전공의 졸업증명서를 발급받을 수 없음\n① 졸업예정자 복수전공자는 최소 3학기 이상(4학기부터 초과학기)을 이수하여야 하며, 6학기를 초과할 수 없음\n③ 졸업예정자 복수전공자의 학위증서는 복수전공 이수 시 제1전공 학위증서와 같이 수여함 (학위증서는 각각 수여하나 학위등록번호는 동일함)\n다른 학기에는 해당 학기의 공고를 확인해 주세요.",
+      "documentIds": [
+        "notice-944804"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+          "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.4470000000000027,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q039",
+      "split": "holdout",
+      "category": "전공 신청",
+      "turns": [
+        "복전 신청 어떻게 해?"
+      ],
+      "query": "전공 신청  복수전공 신청 어떻게 해?",
+      "state": {
+        "intent": "major",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "복수전공 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "연세포탈서비스 접속",
+      "documentIds": [
+        "intra-major-guide",
+        "notice-944806",
+        "notice-943397",
+        "notice-944804"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/383/subview.do",
+          "title": "연세대학교 학사행정 · 캠퍼스내 복수전공"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027학년도 1학기 캠퍼스내 복수전공 신청 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026학년도 2학기 캠퍼스내 복수전공 신청 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+          "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 5.348299999999995,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q040",
+      "split": "holdout",
+      "category": "전공 신청",
+      "turns": [
+        "캠퍼스 내 복수전공 신청",
+        "2026-2학기 신청 기간 지났나?"
+      ],
+      "query": "2026학년도 2학기 캠퍼스내 복수전공  2026-2학기 신청 기간 지났나?",
+      "state": {
+        "intent": "major",
+        "semester": "2026-2",
+        "subtype": "캠퍼스내 복수전공",
+        "major": null,
+        "root": "2026-2학기 신청 기간 지났나?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "신청 기간이 종료되었어요.\n2026-2 캠퍼스내 복수전공 신청: 2026-06-23 09:00 ~ 2026-06-29 17:00\n다음 2027-1학기 신청 일정은 2026-12-22 09:00 ~ 2026-12-28 17:00예요. 공고에서 대상과 준비 항목을 확인해 주세요.",
+      "documentIds": [
+        "notice-943397",
+        "intra-major-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943397/artclView.do",
+          "title": "2026-2 캠퍼스내 복수전공 신청"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944806/artclView.do",
+          "title": "2027-1 캠퍼스내 복수전공 신청"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.98599999999999,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q041",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록금 분할 납부 어떻게 해?"
+      ],
+      "query": "등록금 분할납부  등록금 분할 납부 어떻게 해?",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "등록금 분할납부",
+        "major": null,
+        "root": "등록금 분할 납부 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 공고의 신청 방법이에요.\n[신청 및 변경 절차]\n학사포탈(portal.yonsei.ac.kr) → 로그인 → 학사행정 → 등록 → 분할납부신청",
+      "documentIds": [
+        "notice-943470"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 1.4951999999999543,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q042",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록금 반환 기준은?"
+      ],
+      "query": "등록금  등록금 반환 기준은?",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "등록금 반환 기준은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "등록금 반환은 사유에 따라 기준이 달라요.\n휴학, 자퇴, 입학포기, 장학금 차액 중 어떤 반환인지 알려주세요.",
+      "documentIds": [
+        "tuition-guide",
+        "notice-944085",
+        "notice-943747"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/393/subview.do",
+          "title": "연세대학교 등록금 · 납부 및 반환 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+          "title": "2026-2학기 학부/대학원 추가등록 및 학기초과생·특수교육대상자 등록 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943747/artclView.do",
+          "title": "2026-2학기 재학생 등록금 납부 및 자율경비 선택 안내(Registration Guideline for current students)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 9.591499999999996,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q043",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "2027학년도 1학기 등록금 납부 기간은?"
+      ],
+      "query": "2027학년도 1학기 등록금  2027학년도 1학기 등록금 납부 기간은?",
+      "state": {
+        "intent": "tuition",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 등록금 납부 기간은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "아직 신청 기간 전이에요.\n2027-1학기 등록: 2027-02-22 ~ 2027-02-26",
+      "documentIds": [
+        "calendar-2027-1",
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "2027-1학기 등록"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 6.607200000000034,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q044",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "추가 등록은 어떻게 해?"
+      ],
+      "query": "추가등록  추가 등록은 어떻게 해?",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "추가등록",
+        "major": null,
+        "root": "추가 등록은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [
+        "notice-944085"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+          "title": "2026-2학기 학부/대학원 추가등록 및 학기초과생·특수교육대상자 등록 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 5.54950000000008,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q045",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "등록 기간 놓쳤어"
+      ],
+      "query": "",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "등록 기간 놓쳤어",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.41049999999995634,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q046",
+      "split": "development",
+      "category": "등록금",
+      "turns": [
+        "분납 신청은 어디서 해?"
+      ],
+      "query": "등록금 분할납부  분할 납부 신청은 어디서 해?",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "등록금 분할납부",
+        "major": null,
+        "root": "분할 납부 신청은 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 공고의 신청 방법이에요.\n[신청 및 변경 절차]\n학사포탈(portal.yonsei.ac.kr) → 로그인 → 학사행정 → 등록 → 분할납부신청",
+      "documentIds": [
+        "notice-943470"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.1561000000000377,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q047",
+      "split": "holdout",
+      "category": "등록금",
+      "turns": [
+        "학비 납부 방법"
+      ],
+      "query": "등록금  학비 납부 방법",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학비 납부 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 일반 안내에서 확인한 내용이에요.\n학사포탈시스템(https://portal.yonsei.ac.kr)을 통하여 가상계좌 및 등록금액을 확인하여 이체 실행\n입금전용 가상계좌는 학생 1인당 1계좌를 부여함. 학생 본인이 아닌 다른 분이 입금해도(즉, 입금자 이름이 달라도) 입금전용계좌로 입금하면 등록 처리\n수취인은 ‘연세대학교, 홍길동’ 의 형식으로 되어 있으니, 수취인이 학생명의로 되어 있는지 반드시 확인\n등록금 총액을 정확하게 전액 입금 (금액을 나누어서 입금할 수 없으니, 반드시 미리 본인의 일일 이체 한도를 확인)",
+      "documentIds": [
+        "notice-943470",
+        "notice-943747",
+        "notice-944085",
+        "tuition-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/393/subview.do",
+          "title": "연세대학교 등록금 · 납부 및 반환 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 10.736800000000017,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q048",
+      "split": "holdout",
+      "category": "등록금",
+      "turns": [
+        "등록금 납부 방법",
+        "분할 납부도 돼?"
+      ],
+      "query": "등록금  등록금 납부 방법",
+      "state": {
+        "intent": "tuition",
+        "semester": null,
+        "subtype": "등록금 분할납부",
+        "major": null,
+        "root": "분할 납부도 돼?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 등록금 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 등록금 안내가 필요한가요?",
+      "documentIds": [
+        "notice-943470",
+        "notice-943747",
+        "notice-944085",
+        "tuition-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943470/artclView.do",
+          "title": "2026-2 학부/일반대학원 등록금 분할납부 신청안내(Tuition Installment Plan for Undergrad & General Grad)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/943747/artclView.do",
+          "title": "2026-2학기 재학생 등록금 납부 및 자율경비 선택 안내(Registration Guideline for current students)"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/bbs/sc/58/944085/artclView.do",
+          "title": "2026-2학기 학부/대학원 추가등록 및 학기초과생·특수교육대상자 등록 안내"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/393/subview.do",
+          "title": "연세대학교 등록금 · 납부 및 반환 안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 6.225399999999922,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q049",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2026학년도 2학기 기말고사 언제야?"
+      ],
+      "query": "2026학년도 2학기 학사 일정  2026학년도 2학기 기말고사 언제야?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "2026학년도 2학기 기말고사 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 학사 일정에서 확인한 시험 기간이에요.\n학기말 시험: 2026-12-15 ~ 2026-12-21",
+      "documentIds": [
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "학기말 시험"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 9.258800000000065,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q050",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2027학년도 1학기 개강일은?"
+      ],
+      "query": "2027학년도 1학기 학사 일정  2027학년도 1학기 개강일은?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 개강일은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 학사일정 원문에서 찾은 참고 일정이에요.\n2027년 1학기 · 3월March — 02 (Tue) : 개강\n아직 별도 검토가 완료되지 않은 일정이므로 원문에서 최종 확인해 주세요.",
+      "documentIds": [
+        "calendar-2027-1"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "연세대학교 2027-1 학사일정"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2027-1. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.9863000000000284,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q051",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "이번 학기 중간고사 기간"
+      ],
+      "query": "",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "이번 학기 중간고사 기간",
+        "stage": "semester",
+        "general": false,
+        "relative": true,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "2026학년도 2학기를 말씀하신 걸까요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "2026학년도 2학기를 말씀하신 걸까요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.42600000000004457,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q052",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "다음 학기 학사 일정"
+      ],
+      "query": "",
+      "state": {
+        "intent": "calendar",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "다음 학기 학사 일정",
+        "stage": "semester",
+        "general": false,
+        "relative": true,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "2027학년도 1학기를 말씀하신 걸까요?",
+        "choices": [
+          "2027학년도 1학기",
+          "2026학년도 2학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "2027학년도 1학기를 말씀하신 걸까요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.16199999999992087,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q053",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2027학년도 1학기 종강은?"
+      ],
+      "query": "2027학년도 1학기 학사 일정  2027학년도 1학기 종강은?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 종강은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2027-1 학기의 질문에 해당하는 확정 일정을 확인하지 못했어요.\n다른 학기나 다른 신청 절차의 일정을 대신 안내하지 않을게요.",
+      "documentIds": [],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "연세대학교 2027-1 학사일정"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.4628999999999905,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q054",
+      "split": "development",
+      "category": "학사일정",
+      "turns": [
+        "2030학년도 1학기 기말고사는?"
+      ],
+      "query": "2030학년도 1학기 학사 일정  2030학년도 1학기 기말고사는?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2030-1",
+        "subtype": null,
+        "major": null,
+        "root": "2030학년도 1학기 기말고사는?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2030-1 학기의 질문에 해당하는 확정 일정을 확인하지 못했어요.\n다른 학기나 다른 신청 절차의 일정을 대신 안내하지 않을게요.",
+      "documentIds": [],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "연세대학교 2027-1 학사일정"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "선택한 상황에 맞는 공식 자료를 확인하지 못했어요. 다른 학기나 제도로 대신 안내하지 않을게요."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 3.227600000000052,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q055",
+      "split": "holdout",
+      "category": "학사일정",
+      "turns": [
+        "2026년 겨울방학 언제 시작해?"
+      ],
+      "query": "2026학년도 2학기 학사 일정  2026년 겨울방학 언제 시작해?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "2026년 겨울방학 언제 시작해?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 학사일정 원문에서 찾은 참고 일정이에요.\n2026년 2학기 · 12월December — 22 (Tue) : 겨울방학시작\n아직 별도 검토가 완료되지 않은 일정이므로 원문에서 최종 확인해 주세요.",
+      "documentIds": [
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "연세대학교 2026-2 학사일정"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 5.565600000000018,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q056",
+      "split": "holdout",
+      "category": "학사일정",
+      "turns": [
+        "2026학년도 2학기 학사 일정",
+        "기말고사 언제야?"
+      ],
+      "query": "2026학년도 2학기 학사 일정  기말고사 언제야?",
+      "state": {
+        "intent": "calendar",
+        "semester": "2026-2",
+        "subtype": null,
+        "major": null,
+        "root": "기말고사 언제야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 학사 일정에서 확인한 시험 기간이에요.\n학기말 시험: 2026-12-15 ~ 2026-12-21",
+      "documentIds": [
+        "calendar-2026-2"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/schdulMng/sc/28/halfSchdul.do",
+          "title": "학기말 시험"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "관련 공식 자료를 찾았습니다 · 조회 학기 2026-2. 수집일은 시행일·신청 마감일이 아니며 첨부자료와 변경 공지를 확인하세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 8.5231,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q057",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 일정이 어떻게 돼?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "exchange",
+        "semester": null,
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "교환학생 일정이 어떻게 돼?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기에 해외 파견을 희망하나요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기에 해외 파견을 희망하나요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.28300000000001546,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q058",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 지원 조건은?"
+      ],
+      "query": "정규학기 교환학생  교환학생 지원 조건은?",
+      "state": {
+        "intent": "exchange",
+        "semester": null,
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "교환학생 지원 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n학부생 | 본교에서 최소 2학기 이상 이수(3학년 편입생은 최소 1학기 이상) | 전 학년 평량평균 2.8/4.3 이상 (백분위 84점)편입생은 전적대학 평량평균도 2.8/4.3 이상\n개인별 최종 자격은 해당 공고의 전체 조건과 예외를 확인해 주세요.",
+      "documentIds": [
+        "exchange-application",
+        "exchange-overview",
+        "uc-exchange"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+          "title": "국제처 해외파견 지원 자격 및 참가 절차"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 5.879899999999907,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q059",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 어디서 신청해?"
+      ],
+      "query": "정규학기 교환학생  교환학생 어디서 신청해?",
+      "state": {
+        "intent": "exchange",
+        "semester": null,
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "교환학생 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n제출 서류와 경로 Documents and Where to Apply\n연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 국제학생교류 → (국제처)해외파견프로그램신청\n영어권 지원자\n온라인 지원서, TOEFL 성적표 1부\n비영어권 지원자\n온라인 지원서, 해당 언어의 공인어학증명서 1부\n비영어권은 어학증명서를 사전 제출 기간에 먼저 제출한 뒤, 별도로 온라인 지원서와 전형료 납부를 완료해야 접수됩니다.",
+      "documentIds": [
+        "exchange-application",
+        "exchange-overview",
+        "uc-exchange"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+          "title": "국제처 해외파견 지원 자격 및 참가 절차"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.969600000000014,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q060",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 어학 요건 알려줘"
+      ],
+      "query": "정규학기 교환학생  교환학생 어학 요건 알려줘",
+      "state": {
+        "intent": "exchange",
+        "semester": null,
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "교환학생 어학 요건 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n영어권과 비영어권 전형은 어학 요건이 다릅니다. 파견대학의 수업 언어(Language of Instruction)가 영어인 경우 '영어권'으로 분류되며, 한 대학이 두 개 이상의 언어를 제공하더라도 하나의 언어권만 선택하여 지원할 수 있습니다. 두 전형에 동시에 지원할 수 없습니다.\n영어권 전형 (TOEFL iBT) English-track\n최소 점수\n인문·사회계열 79점 / 자연과학·공학·예체능·의치간계열 68점 / 대학원 100점 (120점 만점)\n* 전공계열별 최저 점수는 다르지만, 대학 배정 심사에서는 모든 지원자를 동일하게 평가합니다.\n제출 불가 시험",
+      "documentIds": [
+        "exchange-application",
+        "exchange-overview"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+          "title": "국제처 해외파견 지원 자격 및 참가 절차"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 4.701399999999921,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q061",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "교환학생 IELTS 제출 가능해?"
+      ],
+      "query": "정규학기 교환학생  교환학생 IELTS 제출 가능해?",
+      "state": {
+        "intent": "exchange",
+        "semester": null,
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "교환학생 IELTS 제출 가능해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\nIELTS, TOEFL Home Edition, TOEFL IPT, Duolingo English Test, TOEFL Best Score는 제출할 수 없습니다.\n개인별 최종 자격은 해당 공고의 전체 조건과 예외를 확인해 주세요.",
+      "documentIds": [
+        "exchange-application",
+        "exchange-overview",
+        "uc-exchange",
+        "exchange-faq"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+          "title": "국제처 해외파견 지원 자격 및 참가 절차"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 4.2549999999999955,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q062",
+      "split": "development",
+      "category": "교환학생",
+      "turns": [
+        "2027학년도 1학기 교환학생 마감일은?"
+      ],
+      "query": "2027학년도 1학기 정규학기 교환학생  2027학년도 1학기 교환학생 마감일은?",
+      "state": {
+        "intent": "exchange",
+        "semester": "2027-1",
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "2027학년도 1학기 교환학생 마감일은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2027-1 파견 학기의 확정 모집 일정은 확보한 공식 자료에서 확인하지 못했어요.\n아래 공식 부서에서 해당 학기 모집 공고를 확인해 주세요. 일반 안내의 통상 시기를 확정 마감일로 대신 안내하지 않을게요.",
+      "documentIds": [
+        "exchange-overview",
+        "exchange-faq",
+        "uc-exchange",
+        "exchange-application"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06",
+          "title": "국제처 해외파견 FAQ"
+        },
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_02",
+          "title": "국제처 해외파견 프로그램 안내"
+        },
+        {
+          "url": "https://uc.yonsei.ac.kr/uc/intro/exchange.do",
+          "title": "학부대학 해외파견프로그램"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "2027-1 파견 학기의 확정 모집 기간은 확보한 자료에서 확인하지 못했어요. 일반 안내와 해당 학기 공고를 구분해 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 6.26419999999996,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q063",
+      "split": "holdout",
+      "category": "교환학생",
+      "turns": [
+        "교환학샹 신청 방법"
+      ],
+      "query": "정규학기 교환학생  교환학생 신청 방법",
+      "state": {
+        "intent": "exchange",
+        "semester": null,
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "교환학생 신청 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n제출 서류와 경로 Documents and Where to Apply\n연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 국제학생교류 → (국제처)해외파견프로그램신청\n영어권 지원자\n온라인 지원서, TOEFL 성적표 1부\n비영어권 지원자\n온라인 지원서, 해당 언어의 공인어학증명서 1부\n비영어권은 어학증명서를 사전 제출 기간에 먼저 제출한 뒤, 별도로 온라인 지원서와 전형료 납부를 완료해야 접수됩니다.",
+      "documentIds": [
+        "exchange-application",
+        "exchange-overview",
+        "uc-exchange",
+        "exchange-faq"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+          "title": "국제처 해외파견 지원 자격 및 참가 절차"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 2.019900000000007,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q064",
+      "split": "holdout",
+      "category": "교환학생",
+      "turns": [
+        "2027학년도 2학기 교환학생 일정",
+        "필요한 서류는 뭐야?"
+      ],
+      "query": "2027학년도 2학기 정규학기 교환학생  필요한 서류는 뭐야?",
+      "state": {
+        "intent": "exchange",
+        "semester": "2027-2",
+        "subtype": "정규학기 교환학생",
+        "major": null,
+        "root": "필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n제출 서류와 경로 Documents and Where to Apply\n연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 국제학생교류 → (국제처)해외파견프로그램신청\n영어권 지원자\n온라인 지원서, TOEFL 성적표 1부\n비영어권 지원자\n온라인 지원서, 해당 언어의 공인어학증명서 1부",
+      "documentIds": [
+        "exchange-application",
+        "exchange-faq",
+        "exchange-overview",
+        "uc-exchange"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+          "title": "국제처 해외파견 지원 자격 및 참가 절차"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 11.078699999999913,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q065",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강이 뭐야?"
+      ],
+      "query": "성적·학점  재수강이 뭐야?",
+      "state": {
+        "intent": "grade",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강이 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n재수강의 개념\n동일한 교과목을 2회 이상 수강했을 때 최종으로 이수한 성적과 학점만 인정하는 제도\n이전 이수한 교과목의 학점은 졸업학점에 포함되지 않음\n이미 이수한 과목을 재수강하여 ‘F’의 성적을 받은 경우, 이전에 취득하였던 학점도 인정되지 않음에 유의\n재수강 후 성적이 상향되더라도 이미 받은 성적에 대한 학사경고 사항은 유효함\n05학번 이후 모든 학생은 성적등재가 완료되지 않은 직전 정규학기 과목을 계절제 수업에서 재수강할 수 없음",
+      "documentIds": [
+        "retake-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+          "title": "연세대학교 재수강"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.5381999999999607,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q066",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 성적 상한은?"
+      ],
+      "query": "성적·학점  재수강 성적 상한은?",
+      "state": {
+        "intent": "grade",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강 성적 상한은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n2013학년도 입학자부터 기준: 졸업 시까지 6회의 재수강 기회를 부여하며, 최고 A0까지 취득 가능. 단, 졸업 관련 필수교과에서 낙제하여(F성적 취득) 졸업하지 못하는 학생의 경우, 6회의 재수강 기회를 초과해도 다시 수강할 수는 있으나, 이전 F성적도 평량평균에 반영됨\nF/NP/U 이외의 성적을 취득한 교과목을 재수강할 경우, 반드시 재수강 횟수를 사용하여 수강 신청해야 함\n2005~2007학년도 입학자 기준: C+이하의 성적을 취득한 교과목에 한하여 재수강이 가능하며, 최고 A0까지 취득가능. 단, 학번별 허용된 횟수(05학번: 4회, 06학번: 3회, 07학번: 2회) 이내에서 원수강 성적 제한 없이 재수강 가능하며, 재수강 후 A+까지 취득가능\n2008~2012학년도 입학자 기준: C+이하의 성적을 취득한 교과목에 한하여 재수강이 가능하며, 최고 A0까지 취득가능",
+      "documentIds": [
+        "retake-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+          "title": "연세대학교 재수강"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.5606000000000222,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q067",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "성적 이의신청은 어떻게 해?"
+      ],
+      "query": "성적·학점  성적 이의신청은 어떻게 해?",
+      "state": {
+        "intent": "grade",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "성적 이의신청은 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 직접 답하는 공식 본문은 아직 확보하지 못했어요.\n관련 공식 부서에서 모집 공고·신청 안내를 확인해 주세요.",
+      "documentIds": [
+        "retake-guide",
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "title": "연세대학교 재수강",
+          "url": "https://www.yonsei.ac.kr/sc/279/subview.do"
+        },
+        {
+          "title": "연세대학교 성적 평가 및 출석",
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.4356999999999971,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q068",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "학점 인정 절차 알려줘"
+      ],
+      "query": "학점인정  학점인정 절차 알려줘",
+      "state": {
+        "intent": "credit",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학점인정 절차 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "어떤 학점인정 절차가 필요한가요?\n편입학점인지 해외파견 학점인지 알려주세요. 서로 다른 규정을 대신 적용하지 않을게요.",
+      "documentIds": [
+        "credit-guide"
+      ],
+      "sources": [
+        {
+          "title": "연세대학교 학점인정절차",
+          "url": "https://www.yonsei.ac.kr/sc/385/subview.do"
+        },
+        {
+          "title": "국제처 해외파견 학점인정",
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_05"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.49919999999997344,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q069",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "교환학생 학점 인정 어떻게 해?"
+      ],
+      "query": "교환학생 학점인정  교환학생 학점인정 어떻게 해?",
+      "state": {
+        "intent": "credit",
+        "semester": null,
+        "subtype": "교환학생 학점인정",
+        "major": null,
+        "root": "교환학생 학점인정 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n신청 전 확인 Before You Apply\n귀국신고와 경험보고서 완료\n귀국신고 등록과 경험보고서 제출을 모두 완료한 자에 한해 학점인정을 신청할 수 있습니다. 경로는 연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 국제학생교류 → (국제처)귀국신고등록, (국제처)경험보고서등록입니다.\n국제처의 학점 환산\n국제처가 파견교 성적표를 수령한 뒤 총 취득학점을 본교 학점으로 환산하여 학사포탈시스템에 입력합니다.\n학점인정 요청\n연세포탈서비스 → 로그인 → 학사정보시스템 → 학사행정 → 성적 → 인정학점 → 교류학생학점인정(국제처) → 요청서 작성 및 수강편람·강의계획서 업로드 → 제출",
+      "documentIds": [
+        "exchange-credit"
+      ],
+      "sources": [
+        {
+          "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_05",
+          "title": "국제처 해외파견 학점인정"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.4374000000000251,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q070",
+      "split": "development",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 횟수 몇 번?"
+      ],
+      "query": "성적·학점  재수강 횟수 몇 번?",
+      "state": {
+        "intent": "grade",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강 횟수 몇 번?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n2013학년도 입학자부터 기준: 졸업 시까지 6회의 재수강 기회를 부여하며, 최고 A0까지 취득 가능. 단, 졸업 관련 필수교과에서 낙제하여(F성적 취득) 졸업하지 못하는 학생의 경우, 6회의 재수강 기회를 초과해도 다시 수강할 수는 있으나, 이전 F성적도 평량평균에 반영됨\nF/NP/U 이외의 성적을 취득한 교과목을 재수강할 경우, 반드시 재수강 횟수를 사용하여 수강 신청해야 함\n2005~2007학년도 입학자 기준: C+이하의 성적을 취득한 교과목에 한하여 재수강이 가능하며, 최고 A0까지 취득가능. 단, 학번별 허용된 횟수(05학번: 4회, 06학번: 3회, 07학번: 2회) 이내에서 원수강 성적 제한 없이 재수강 가능하며, 재수강 후 A+까지 취득가능\n2008~2012학년도 입학자 기준: C+이하의 성적을 취득한 교과목에 한하여 재수강이 가능하며, 최고 A0까지 취득가능",
+      "documentIds": [
+        "retake-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+          "title": "연세대학교 재수강"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.49480000000005475,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q071",
+      "split": "holdout",
+      "category": "성적·학점",
+      "turns": [
+        "재수강하면 이전 성적은?"
+      ],
+      "query": "성적·학점  재수강하면 이전 성적은?",
+      "state": {
+        "intent": "grade",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재수강하면 이전 성적은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n졸업 시까지 6회의 재수강 기회를 부여하며, 최고 A0까지 취득 가능. 단, 졸업 관련 필수교과에서 낙제하여(F성적 취득) 졸업하지 못하는 학생의 경우, 6회의 재수강 기회를 초과해도 다시 수강할 수는 있으나, 이전 F성적도 평량평균에 반영됨\nF/NP/U 이외의 성적을 취득한 교과목을 재수강할 경우, 반드시 재수강 횟수를 사용하여 수강 신청해야 함\nF/NP/U 성적의 교과목을 재수강할 경우, 재수강 횟수를 사용하지 않고도 수강신청이 가능하지만 이전 취득성적이 소거되지 않음. 6회의 재수강 횟수를 사용하여 재수강 신청하면 이전 취득성적이 소거됨\n재수강기회 사용여부를 선택한 경우, 수강변경 기간 이후에는 변경할 수 없음\n“F”성적을 취득한 교과목을 재수강기회를 사용하지 않고 다시 수강하여 학점을 취득(D-∼A0 성적 취득)한 교과목을 이후 재수강 횟수를 사용하여 재수강하여 “F”성적을 삭제한 학생의 경우, 2번째 수강에서 취득한 교과목과 3번째 수강에서 취득한 과목의 학점이 성적표와 졸업사정표에 합산 기재되어도 졸업학점은 1회만 인정함",
+      "documentIds": [
+        "retake-guide",
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+          "title": "연세대학교 재수강"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.3486000000000331,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q072",
+      "split": "holdout",
+      "category": "성적·학점",
+      "turns": [
+        "재수강 규정 알려줘",
+        "F도 재수강할 수 있어?"
+      ],
+      "query": "성적·학점  F도 재수강할 수 있어?",
+      "state": {
+        "intent": "grade",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "F도 재수강할 수 있어?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n졸업 시까지 6회의 재수강 기회를 부여하며, 최고 A0까지 취득 가능. 단, 졸업 관련 필수교과에서 낙제하여(F성적 취득) 졸업하지 못하는 학생의 경우, 6회의 재수강 기회를 초과해도 다시 수강할 수는 있으나, 이전 F성적도 평량평균에 반영됨\nF/NP/U 이외의 성적을 취득한 교과목을 재수강할 경우, 반드시 재수강 횟수를 사용하여 수강 신청해야 함\nF/NP/U 성적의 교과목을 재수강할 경우, 재수강 횟수를 사용하지 않고도 수강신청이 가능하지만 이전 취득성적이 소거되지 않음. 6회의 재수강 횟수를 사용하여 재수강 신청하면 이전 취득성적이 소거됨\n재수강기회 사용여부를 선택한 경우, 수강변경 기간 이후에는 변경할 수 없음\n“F”성적을 취득한 교과목을 재수강기회를 사용하지 않고 다시 수강하여 학점을 취득(D-∼A0 성적 취득)한 교과목을 이후 재수강 횟수를 사용하여 재수강하여 “F”성적을 삭제한 학생의 경우, 2번째 수강에서 취득한 교과목과 3번째 수강에서 취득한 과목의 학점이 성적표와 졸업사정표에 합산 기재되어도 졸업학점은 1회만 인정함",
+      "documentIds": [
+        "retake-guide",
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+          "title": "연세대학교 재수강"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.6299999999999955,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q073",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "재학증명서 발급 어떻게 해?"
+      ],
+      "query": "증명서   재학증명서 발급 어떻게 해?",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재학증명서 발급 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n연세포탈서비스 로그인\n인터넷증명서 → 플러그인 자동 설치시 '실행'\n개인정보제공 동의(필수) → 동문 연락처 업데이트 하기(선택)\n인터넷즉시발급",
+      "documentIds": [
+        "certificate-online",
+        "certificate-counter"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+          "title": "연세대학교 인터넷 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.2883999999999105,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q074",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "성적증명서 어디서 뽑아?"
+      ],
+      "query": "증명서   성적증명서 어디서 발급 방법?",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "성적증명서 어디서 발급 방법?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n연세포탈서비스 로그인\n인터넷증명서 → 플러그인 자동 설치시 '실행'\n개인정보제공 동의(필수) → 동문 연락처 업데이트 하기(선택)\n인터넷즉시발급",
+      "documentIds": [
+        "certificate-online",
+        "certificate-counter"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+          "title": "연세대학교 인터넷 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.21749999999997272,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q075",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "휴학증명서 인터넷 발급 돼?"
+      ],
+      "query": "증명서 인터넷 발급  휴학증명서 인터넷 발급 돼?",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": "인터넷 발급",
+        "major": null,
+        "root": "휴학증명서 인터넷 발급 돼?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n인터넷증명서 → 플러그인 자동 설치시 '실행'\n발급증명재학, 휴학, 성적, 졸업(예정), 수료, 재적, 장학(비)수혜 증명서 등\n재학, 휴학, 성적, 졸업(예정), 수료, 재적, 장학(비)수혜 증명서 등",
+      "documentIds": [
+        "certificate-online",
+        "certificate-counter"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+          "title": "연세대학교 인터넷 증명 발급"
+        },
+        {
+          "url": "https://yonsei.ac.kr/sc/409/subview.do",
+          "title": "연세대학교 창구 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.24130000000002383,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q076",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "졸업증명서 수수료는?"
+      ],
+      "query": "증명서   졸업증명서 수수료는?",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "졸업증명서 수수료는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n재학생/재적생 500원, 졸업생 1,000원 (1부 기준, 수수료는 변경될 수 있음)",
+      "documentIds": [
+        "certificate-counter",
+        "certificate-online"
+      ],
+      "sources": [
+        {
+          "url": "https://yonsei.ac.kr/sc/409/subview.do",
+          "title": "연세대학교 창구 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.16579999999999018,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q077",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "영문 증명서 발급 방법"
+      ],
+      "query": "증명서   영문 증명서 발급 방법",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "영문 증명서 발급 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n연세포탈서비스 로그인\n인터넷증명서 → 플러그인 자동 설치시 '실행'\n개인정보제공 동의(필수) → 동문 연락처 업데이트 하기(선택)\n인터넷즉시발급",
+      "documentIds": [
+        "certificate-online",
+        "certificate-counter"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+          "title": "연세대학교 인터넷 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.16290000000003602,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q078",
+      "split": "development",
+      "category": "증명서",
+      "turns": [
+        "증명서 대리 발급 서류는?"
+      ],
+      "query": "증명서 창구 발급  증명서 대리 발급 서류는?",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": "창구 발급",
+        "major": null,
+        "root": "증명서 대리 발급 서류는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n대리인 : 아래 3종류 전부 제시\n위임장 1부 위임장 양식\n위임자 신분증\n수임자 신분증 (인정되는 신분증: 주민등록증, 자동차운전면허증, 여권)",
+      "documentIds": [
+        "certificate-counter",
+        "certificate-online"
+      ],
+      "sources": [
+        {
+          "url": "https://yonsei.ac.kr/sc/409/subview.do",
+          "title": "연세대학교 창구 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.20190000000002328,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q079",
+      "split": "holdout",
+      "category": "증명서",
+      "turns": [
+        "재학증명서 뽑는법"
+      ],
+      "query": "증명서   재학증명서 발급 방법",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "재학증명서 발급 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n연세포탈서비스 로그인\n인터넷증명서 → 플러그인 자동 설치시 '실행'\n개인정보제공 동의(필수) → 동문 연락처 업데이트 하기(선택)\n인터넷즉시발급",
+      "documentIds": [
+        "certificate-online",
+        "certificate-counter"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+          "title": "연세대학교 인터넷 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.16469999999992524,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q080",
+      "split": "holdout",
+      "category": "증명서",
+      "turns": [
+        "증명서 창구 발급 방법",
+        "필요한 서류는 뭐야?"
+      ],
+      "query": "증명서 창구 발급  필요한 서류는 뭐야?",
+      "state": {
+        "intent": "certificate",
+        "semester": null,
+        "subtype": "창구 발급",
+        "major": null,
+        "root": "필요한 서류는 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n본인 : 본인의 공인 신분증 제시\n대리인 : 아래 3종류 전부 제시\n위임장 1부 위임장 양식\n위임자 신분증\n수임자 신분증 (인정되는 신분증: 주민등록증, 자동차운전면허증, 여권)",
+      "documentIds": [
+        "certificate-counter",
+        "certificate-online"
+      ],
+      "sources": [
+        {
+          "url": "https://yonsei.ac.kr/sc/409/subview.do",
+          "title": "연세대학교 창구 증명 발급"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.3232999999999038,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q081",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "기숙사 신청 어떻게 해?"
+      ],
+      "query": "기숙사  기숙사 생활관 신청 어떻게 해?",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "기숙사 생활관 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n매 학기 전 생활관 홈페이지의 <선발 일정>에 올라온 공지를 확인\n기숙사 선발/연장/납부 일정은 정해진 기한 내에서만 가능, 기한 연장은 없으며, 공지문을 숙지 못하여 발생하는 사항에 대한 책임은 본인에게 있음.",
+      "documentIds": [
+        "dorm-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://dorm.yonsei.ac.kr/sub.php?code=020300",
+          "title": "연세대학교 신촌 생활관 신청안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.8149999999999409,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q082",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "신촌 기숙사 어디서 신청해?"
+      ],
+      "query": "신촌 기숙사  신촌 기숙사 생활관 어디서 신청해?",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": "신촌 기숙사",
+        "major": null,
+        "root": "신촌 기숙사 생활관 어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n매 학기 전 생활관 홈페이지의 <선발 일정>에 올라온 공지를 확인\n기숙사 선발/연장/납부 일정은 정해진 기한 내에서만 가능, 기한 연장은 없으며, 공지문을 숙지 못하여 발생하는 사항에 대한 책임은 본인에게 있음.",
+      "documentIds": [
+        "dorm-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://dorm.yonsei.ac.kr/sub.php?code=020300",
+          "title": "연세대학교 신촌 생활관 신청안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.3786999999999807,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q083",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "2027학년도 1학기 기숙사 마감일은?"
+      ],
+      "query": "2027학년도 1학기 기숙사  2027학년도 1학기 기숙사 생활관 마감일은?",
+      "state": {
+        "intent": "dorm",
+        "semester": "2027-1",
+        "subtype": null,
+        "major": null,
+        "root": "2027학년도 1학기 기숙사 생활관 마감일은?",
+        "stage": "ready",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "2027-1 학기의 확정 기간은 확보한 공식 자료에서 확인하지 못했어요.\n아래 공식 부서에서 해당 학기 모집 공고를 확인해 주세요. 일반 안내의 통상 시기를 확정 마감일로 대신 안내하지 않을게요.",
+      "documentIds": [
+        "dorm-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://dorm.yonsei.ac.kr/sub.php?code=020300",
+          "title": "연세대학교 신촌 생활관 신청안내"
+        }
+      ],
+      "retrieval": {
+        "status": "insufficient",
+        "message": "2027-1 학기의 확정 기간은 확보한 자료에서 확인하지 못했어요. 일반 안내와 해당 학기 공고를 구분해 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.4817000000000462,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q084",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "국제캠퍼스 기숙사 일정은?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": "국제캠퍼스 기숙사",
+        "major": null,
+        "root": "국제캠퍼스 기숙사 생활관 일정은?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 기숙사 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 기숙사 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.22749999999996362,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q085",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "기숙사 준비 서류는?"
+      ],
+      "query": "기숙사  기숙사 생활관 준비 서류는?",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "기숙사 생활관 준비 서류는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n매 학기 전 생활관 홈페이지의 <선발 일정>에 올라온 공지를 확인\n기숙사 선발/연장/납부 일정은 정해진 기한 내에서만 가능, 기한 연장은 없으며, 공지문을 숙지 못하여 발생하는 사항에 대한 책임은 본인에게 있음.",
+      "documentIds": [
+        "dorm-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://dorm.yonsei.ac.kr/sub.php?code=020300",
+          "title": "연세대학교 신촌 생활관 신청안내"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.21119999999996253,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q086",
+      "split": "development",
+      "category": "기숙사",
+      "turns": [
+        "미래캠퍼스 기숙사 신청 방법"
+      ],
+      "query": "기숙사  미래캠퍼스 기숙사 생활관 신청 방법",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "미래캠퍼스 기숙사 생활관 신청 방법",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": {
+        "status": "unsupported",
+        "message": "현재 지원 범위는 신촌·국제캠퍼스 학부입니다. 미래캠퍼스·대학원 별도 자료는 지원하지 않습니다."
+      },
+      "expectedDocumentHit": false,
+      "clarification": false,
+      "answerPresent": false,
+      "ms": 0.060100000000034015,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q087",
+      "split": "holdout",
+      "category": "기숙사",
+      "turns": [
+        "기숙사비 얼마야?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "기숙사 생활관비 얼마야?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 기숙사 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 기숙사 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.1408999999999878,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q088",
+      "split": "holdout",
+      "category": "기숙사",
+      "turns": [
+        "신촌 기숙사 신청",
+        "언제까지야?"
+      ],
+      "query": "",
+      "state": {
+        "intent": "dorm",
+        "semester": null,
+        "subtype": "신촌 기숙사",
+        "major": null,
+        "root": "언제까지야?",
+        "stage": "semester",
+        "general": false,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": {
+        "text": "어느 학기의 기숙사 안내가 필요한가요?",
+        "choices": [
+          "2026학년도 2학기",
+          "2027학년도 1학기",
+          "2027학년도 2학기",
+          "아직 정하지 않았어요",
+          "직접 입력"
+        ]
+      },
+      "answer": "어느 학기의 기숙사 안내가 필요한가요?",
+      "documentIds": [],
+      "sources": [],
+      "retrieval": null,
+      "expectedDocumentHit": false,
+      "clarification": true,
+      "answerPresent": true,
+      "ms": 0.19470000000001164,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q089",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "공결 신청 어떻게 해?"
+      ],
+      "query": "출석 인정  출석 인정 신청 어떻게 해?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "출석 인정 신청 어떻게 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n정당한 사유로 결석하게 된 때에는 사유발생 7일 이내에 증빙서류를 첨부하여 담당교수에게 제출하면 담당교수가 출석인정 여부를 결정",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.43840000000000146,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q090",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "출석 인정 조건은?"
+      ],
+      "query": "출석 인정  출석 인정 조건은?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "출석 인정 조건은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n정당한 사유로 결석하게 된 때에는 사유발생 7일 이내에 증빙서류를 첨부하여 담당교수에게 제출하면 담당교수가 출석인정 여부를 결정\n개인별 최종 자격은 해당 공고의 전체 조건과 예외를 확인해 주세요.",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.2602000000000544,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q091",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "결석하면 F야?"
+      ],
+      "query": "출석 인정  결석하면 F야?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "결석하면 F야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n실제 수업 시간 수의 3분의 1 이상을 결석한 과목에 대하여는 F 또는 NP의 성적을 부여함",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.23329999999998563,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q092",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "조기취업 출석 인정 서류는?"
+      ],
+      "query": "출석 인정  조기취업 출석 인정 서류는?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "조기취업 출석 인정 서류는?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n출성인정 신청: “조기취업자 출석인정 신청서”를 작성하고, 재직증명서(취업예정증명서) 및 건강보험자격득실확인서를 첨부하여 학과장의 확인을 거쳐 수업별 담당교수에게 제출\n학기말 평가 전 취업확인 증빙을 다시 제출하여야 하며, 중도퇴사 시 퇴사일까지만 출석을 인정함",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.4621999999999389,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q093",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "병결은 출석으로 인정돼?"
+      ],
+      "query": "출석 인정  병결은 출석으로 인정돼?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "병결은 출석으로 인정돼?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 직접 답하는 공식 본문은 아직 확보하지 못했어요.\n관련 공식 부서에서 모집 공고·신청 안내를 확인해 주세요.",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "title": "연세대학교 성적 평가 및 출석",
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.2807000000000244,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q094",
+      "split": "development",
+      "category": "출석·공결",
+      "turns": [
+        "공결 서류 뭐야?"
+      ],
+      "query": "출석 인정  출석 인정 서류 뭐야?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "출석 인정 서류 뭐야?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n정당한 사유로 결석하게 된 때에는 사유발생 7일 이내에 증빙서류를 첨부하여 담당교수에게 제출하면 담당교수가 출석인정 여부를 결정",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.2075999999999567,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q095",
+      "split": "holdout",
+      "category": "출석·공결",
+      "turns": [
+        "출석인정 신청 어디서 해?"
+      ],
+      "query": "출석 인정  출석인정 신청 어디서 해?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "출석인정 신청 어디서 해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n정당한 사유로 결석하게 된 때에는 사유발생 7일 이내에 증빙서류를 첨부하여 담당교수에게 제출하면 담당교수가 출석인정 여부를 결정",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.18809999999996307,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q096",
+      "split": "holdout",
+      "category": "출석·공결",
+      "turns": [
+        "출석 인정 방법",
+        "나도 인정받을 수 있어?"
+      ],
+      "query": "출석 인정  나도 인정받을 수 있어?",
+      "state": {
+        "intent": "attendance",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "나도 인정받을 수 있어?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n정당한 사유로 결석하게 된 때에는 사유발생 7일 이내에 증빙서류를 첨부하여 담당교수에게 제출하면 담당교수가 출석인정 여부를 결정\n개인별 최종 자격은 해당 공고의 전체 조건과 예외를 확인해 주세요.",
+      "documentIds": [
+        "grade-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+          "title": "연세대학교 성적 평가 및 출석"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.35360000000002856,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q097",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학생 지원 부서 알려줘"
+      ],
+      "query": "학생 지원  학생 지원 부서 알려줘",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학생 지원 부서 알려줘",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 안내에서 확인한 내용이에요.\n학생 주도 사회혁신 실천 학습 및 경험적 학습 지원\n사회문제 해결을 위한 학생 비교과 팀활동 ‘워크스테이션’ 운영 및 지원\n논지당, 학생회관, 중앙도서관, 단과대학 건물 내에 여학생 휴게실 마련",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+          "title": "연세대학교 신촌 행정부서"
+        },
+        {
+          "url": "https://www.yonsei.ac.kr/sc/361/subview.do",
+          "title": "연세대학교 신촌 복지·체육시설"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.32379999999989195,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q098",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "취업 지원 어디서 받아?"
+      ],
+      "query": "학생 지원  취업 지원 어디서 받아?",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "취업 지원 어디서 받아?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 해당하는 구체적인 지원·예약 방법은 확보한 자료에서 확인하지 못했어요.\n이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+          "title": "연세대학교 신촌 행정부서"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.3853000000000293,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q099",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "진로 상담 신청 방법은?"
+      ],
+      "query": "학생 지원  진로 상담 신청 방법은?",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "진로 상담 신청 방법은?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 해당하는 구체적인 지원·예약 방법은 확보한 자료에서 확인하지 못했어요.\n이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+          "title": "연세대학교 신촌 행정부서"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.3250000000000455,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q100",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학교 시설 이용 안내"
+      ],
+      "query": "학생 지원  학교 시설 이용 안내",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학교 시설 이용 안내",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 해당하는 구체적인 지원·예약 방법은 확보한 자료에서 확인하지 못했어요.\n이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.",
+      "documentIds": [
+        "facility-guide",
+        "student-support"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/361/subview.do",
+          "title": "연세대학교 신촌 복지·체육시설"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.274599999999964,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q101",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "학교 체육시설 어디서 예약해?"
+      ],
+      "query": "학생 지원  학교 체육시설 어디서 예약해?",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "학교 체육시설 어디서 예약해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 해당하는 구체적인 지원·예약 방법은 확보한 자료에서 확인하지 못했어요.\n이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/361/subview.do",
+          "title": "연세대학교 신촌 복지·체육시설"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.23889999999994416,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q102",
+      "split": "development",
+      "category": "학생 지원",
+      "turns": [
+        "심리 상담 받을 수 있어?"
+      ],
+      "query": "학생 지원  심리 상담 받을 수 있어?",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "심리 상담 받을 수 있어?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 조직 안내에서 심리상담센터를 확인했어요.\n이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+          "title": "연세대학교 신촌 행정부서"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.2804999999999609,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q103",
+      "split": "holdout",
+      "category": "학생 지원",
+      "turns": [
+        "장애학생 지원 어디서 문의해?"
+      ],
+      "query": "학생 지원  장애학생 지원 어디서 문의해?",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "장애학생 지원 어디서 문의해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "공식 조직 안내에서 장애학생지원센터를 확인했어요.\n이용 방법과 문의처는 공식 부서 안내를 확인해 주세요.",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [
+        {
+          "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+          "title": "연세대학교 신촌 행정부서"
+        }
+      ],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.2723999999999478,
+      "semanticAccuracy": "not_automatically_scored"
+    },
+    {
+      "id": "q104",
+      "split": "holdout",
+      "category": "학생 지원",
+      "turns": [
+        "진로 상담 방법",
+        "어디서 신청해?"
+      ],
+      "query": "학생 지원  어디서 신청해?",
+      "state": {
+        "intent": "support",
+        "semester": null,
+        "subtype": null,
+        "major": null,
+        "root": "어디서 신청해?",
+        "stage": "ready",
+        "general": true,
+        "relative": false,
+        "campus": "신촌·국제"
+      },
+      "prompt": null,
+      "answer": "질문에 직접 답하는 공식 본문은 아직 확보하지 못했어요.\n관련 공식 부서에서 모집 공고·신청 안내를 확인해 주세요.",
+      "documentIds": [
+        "student-support",
+        "facility-guide"
+      ],
+      "sources": [],
+      "retrieval": {
+        "status": "available",
+        "message": "질문에 관련된 공식 안내입니다. 학기별 공고와 대상별 예외를 확인해 주세요."
+      },
+      "expectedDocumentHit": true,
+      "clarification": false,
+      "answerPresent": true,
+      "ms": 0.42469999999991614,
+      "semanticAccuracy": "not_automatically_scored"
+    }
+  ]
+}

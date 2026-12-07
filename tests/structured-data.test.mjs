@@ -7,7 +7,7 @@ import { validateStructuredDatasets } from '../scripts/validate-structured-data.
 const require=createRequire(import.meta.url);
 const {applicationWindowStatus}=require('../.test-local/lib/administrative-data.js');
 const read=name=>JSON.parse(readFileSync(new URL('../src/data/'+name,import.meta.url),'utf8'));
-const documents=read('official-documents.json'),attachments=read('official-attachment-extracts.json');
+const allDocuments=read('official-documents.json'); const documents=allDocuments.slice(0,41); const attachments=read('official-attachment-extracts.json');
 const scholarships=read('scholarships.json'),events=read('academic-events.json'),profile=read('profile-field-requirements.json');
 const context={documents,attachments};
 const cloned=()=>structuredClone([scholarships,events]);

@@ -1,0 +1,138 @@
+{
+  "checkedAt": "2026-12-07T04:03:13.843Z",
+  "minimumIntervalMs": 1600,
+  "robots": [
+    {
+      "origin": "https://oia.yonsei.ac.kr",
+      "status": "reviewed",
+      "policy": "user-agent:*\r\ndisallow:/\r\nallow:/index.php\r\nallow:/about.php\r\nallow:/partnerships.php\r\nallow:/inbound.php\r\nallow:/outbound.php\r\nallow:/news.php\r\nallow:/privacy.php"
+    },
+    {
+      "origin": "https://uc.yonsei.ac.kr",
+      "status": "not_found_404",
+      "policy": ""
+    },
+    {
+      "origin": "https://www.yonsei.ac.kr",
+      "status": "reviewed",
+      "policy": "User-agent: *\nDisallow: /guide/\nDisallow: /ytop/\nDisallow: /dev_sc/\nDisallow: /dev_wj/\nDisallow: /dev_en_sc/\nDisallow: /dev_en_wj/\nDisallow: /en_sc/contents_zh/\nDisallow: /sites/en_sc/contents_zh/\n\n#DaumWebMasterTool:76b8b76b05b2d302ea1d18e2336a1c0e87ead52a3527bf944db0106472b4583e:9SZ6olk93PgFeOIyTuoDdw=="
+    },
+    {
+      "origin": "https://yonsei.ac.kr",
+      "status": "reviewed",
+      "policy": "User-agent: *\nDisallow: /guide/\nDisallow: /ytop/\nDisallow: /dev_sc/\nDisallow: /dev_wj/\nDisallow: /dev_en_sc/\nDisallow: /dev_en_wj/\nDisallow: /en_sc/contents_zh/\nDisallow: /sites/en_sc/contents_zh/\n\n#DaumWebMasterTool:76b8b76b05b2d302ea1d18e2336a1c0e87ead52a3527bf944db0106472b4583e:9SZ6olk93PgFeOIyTuoDdw=="
+    },
+    {
+      "origin": "https://dorm.yonsei.ac.kr",
+      "status": "not_found_404",
+      "policy": ""
+    },
+    {
+      "origin": "https://cs.yonsei.ac.kr",
+      "status": "reviewed",
+      "policy": "User-agent: *\r\nUser-agent: *\r\n\r\nSitemap: http://devcms.yonsei.ac.kr/sitemap_index.xml\r\n\r\nDisallow: /ics/admin\r\nDisallow: /ics_en\r\nDisallow: /board01\r\n\r\nDisallow: /_attach/\r\nDisallow: /_custom/\r\nDisallow: /_res/\r\n\r\nUser-agent: Amazonbot\r\nDisallow: /\r\n\r\nUser-agent: Applebot-Extended\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nUser-agent: PetalBot\r\nDisallow: /\r\n\r\nUser-agent: uptimerobot\r\nDisallow: /\r\n\r\nUser-agent: viberbot\r\nDisallow: /\r\n\r\nUser-agent: YaK\r\nDisallow: /\r\n\r\nUser-agent: Yandex\r\nDisallow: /\r\n\r\nUser-agent: meta-externalagent\r\nDisallow: /\r\n\r\nUser-agent: facebookexternalhit\r\nDisallow: /\r\n\r\nUser-agent: velenpublicwebcrawler\r\nDisallow: /\r\n\r\nUser-agent: Bytespider\r\nUser-agent: bytespider\r\nDisallow: /\r\n\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: Sogou web spider\r\nDisallow: /\r\nUser-agent: Baiduspider\r\nDisallow: /\r\n"
+    }
+  ],
+  "documents": [
+    {
+      "id": "exchange-application",
+      "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_03",
+      "status": "existing_preserved",
+      "sections": 6,
+      "bodySha256": "81d986b5bd659d1ca089da04dca5c81020b6866d3fe93c8afde755656304da2f"
+    },
+    {
+      "id": "exchange-overview",
+      "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_02",
+      "status": "existing_preserved",
+      "sections": 7,
+      "bodySha256": "042046d7e2b6211e3827b9ada56af4e7995bdcbae8f2a03e5651bba118eb5f1c"
+    },
+    {
+      "id": "exchange-faq",
+      "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_06",
+      "status": "existing_preserved",
+      "sections": 22,
+      "bodySha256": "f6ab16338dbcaab1594b6e88d04de8ceaf86a2ed82c199c2c3c7f2ca0d41af91"
+    },
+    {
+      "id": "exchange-credit",
+      "url": "https://oia.yonsei.ac.kr/outbound.php?mid=m04_05",
+      "status": "existing_preserved",
+      "sections": 9,
+      "bodySha256": "94647d42508e532cfda62cb59a9ee50318026d744e477ab00635fc6fa0d5c2d7"
+    },
+    {
+      "id": "uc-exchange",
+      "url": "https://uc.yonsei.ac.kr/uc/intro/exchange.do",
+      "status": "existing_preserved",
+      "sections": 7,
+      "bodySha256": "2e467034d78d39d8246bc2c5206ccd449abf8157cf5eb6c852ceb4bca0adff4e"
+    },
+    {
+      "id": "retake-guide",
+      "url": "https://www.yonsei.ac.kr/sc/279/subview.do",
+      "status": "existing_preserved",
+      "sections": 6,
+      "bodySha256": "bd801a5c25c826df33b5eecddd411cfdf10706aa8a5e2253ab46b1424e1e0c8b"
+    },
+    {
+      "id": "grade-guide",
+      "url": "https://www.yonsei.ac.kr/sc/277/subview.do",
+      "status": "existing_preserved",
+      "sections": 5,
+      "bodySha256": "db3f3f8ae3f776379a1ece7326cff3ea78794f15cbd68353661f10e0c016f08a"
+    },
+    {
+      "id": "credit-guide",
+      "url": "https://www.yonsei.ac.kr/sc/385/subview.do",
+      "status": "existing_preserved",
+      "sections": 4,
+      "bodySha256": "9fac62c57cb62761decddc31d8dea222e134e36c70b634cd4c9446091d712578"
+    },
+    {
+      "id": "certificate-online",
+      "url": "https://www.yonsei.ac.kr/sc/405/subview.do",
+      "status": "existing_preserved",
+      "sections": 4,
+      "bodySha256": "fd64fe8220eaa65e2bbc5c701d096dd56580644c17c5f58d93f124f95cba9258"
+    },
+    {
+      "id": "certificate-counter",
+      "url": "https://yonsei.ac.kr/sc/409/subview.do",
+      "status": "existing_preserved",
+      "sections": 3,
+      "bodySha256": "4c66a48cde5be4fbd2b684601dea1ff712e7e5a8ba89fee2a482cd957d8ddf16"
+    },
+    {
+      "id": "facility-guide",
+      "url": "https://www.yonsei.ac.kr/sc/361/subview.do",
+      "status": "existing_preserved",
+      "sections": 5,
+      "bodySha256": "d6c2ec0db25a24921207e858345f7216f2ed30d828ce5dcc5d6537f9bdb6dc4a"
+    },
+    {
+      "id": "student-support",
+      "url": "https://www.yonsei.ac.kr/sc/359/subview.do",
+      "status": "existing_preserved",
+      "sections": 14,
+      "bodySha256": "9454ee3ef829a287f43b6c0fecdf6ed857c37d81e6c6b336529de6e9ac6a8892"
+    },
+    {
+      "id": "dorm-guide",
+      "url": "https://dorm.yonsei.ac.kr/sub.php?code=020300",
+      "status": "existing_preserved",
+      "sections": 7,
+      "bodySha256": "65b914916978ea06941157c947a4daf41f757354be31640031133c7f3fee6d85"
+    },
+    {
+      "id": "exchange-call-2027-2",
+      "url": "https://cs.yonsei.ac.kr/csai_en/board/facultyBoard.do?article.offset=0&articleLimit=10&articleNo=482418&mode=view",
+      "status": "failed",
+      "error": "Content selector not found: .b-content-box"
+    }
+  ],
+  "requestCount": 20,
+  "originalDocuments": 54,
+  "totalDocuments": 54
+}

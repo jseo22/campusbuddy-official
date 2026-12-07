@@ -17,7 +17,7 @@ test('saved dataset passes schema validation and contains real new bodies', () =
   assert.ok(documents.length > 2);
   for(const doc of documents.filter(d=>!['leave','return'].includes(d.id))) {
     assert.ok(doc.sections.some(s=>s.text.length>=80),doc.id);
-    assert.ok(doc.discoveryUrl.startsWith('https://www.yonsei.ac.kr/'));
+    assert.ok(['www.yonsei.ac.kr','oia.yonsei.ac.kr','uc.yonsei.ac.kr','dorm.yonsei.ac.kr'].includes(new URL(doc.discoveryUrl).hostname));
   }
 });
 test('both semester calendar views exist and are not copies', () => {

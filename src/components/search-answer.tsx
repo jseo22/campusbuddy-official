@@ -18,13 +18,11 @@ function ExcerptCard({ excerpt: e }: { excerpt: OfficialExcerpt }) {
 }
 
 function CitedText({ block }: { block: AnswerBlock }) {
-  let offset = 0;
   const parts = block.citations.map((citation, index) => {
-    const before = block.text.slice(offset, citation.start);
-    offset = citation.end;
+    const before = block.text.slice(index === 0 ? 0 : block.citations[index - 1].end, citation.start);
     return <Fragment key={`${citation.start}-${index}`}>{before}<a className="inline-citation" href={citation.url} target="_blank" rel="noreferrer" title={citation.title}>[원문]</a></Fragment>;
   });
-  return <p className="ai-answer-text">{parts}{block.text.slice(offset)}</p>;
+  return <p className="ai-answer-text">{parts}{block.text.slice(block.citations[block.citations.length - 1]?.end ?? 0)}</p>;
 }
 
 export function SearchAnswerView({ result, question = "", onlySources=false }: { result: SearchAnswer; question?: string;onlySources?:boolean }) {

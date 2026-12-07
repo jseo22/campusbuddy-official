@@ -8,6 +8,8 @@ import {readTasks} from '@/lib/planner-store';
 import {studentFieldLabel} from '@/lib/student-presentation';
 export function ProfileEditor() {
  const [profile,setProfile]=useState<Profile>(emptyProfile),[ready,setReady]=useState(false),[blocked,setBlocked]=useState(false),[notice,setNotice]=useState(''),[errors,setErrors]=useState<Record<string,string>>({}),[revision,setRevision]=useState(0),[confirmDelete,setConfirmDelete]=useState(false);
+ // Browser storage is unavailable during SSR; initialize after mounting.
+ // eslint-disable-next-line react-hooks/set-state-in-effect
  useEffect(()=>{try {const loaded=loadProfile(localStorage);setProfile(loaded.profile);setBlocked(!['empty','valid'].includes(loaded.status));if(!['empty','valid'].includes(loaded.status))setNotice('저장한 정보를 읽을 수 없어요. 기존 정보는 유지했어요. 다시 입력하려면 프로필을 삭제해 주세요.');}catch{setBlocked(true);setNotice('브라우저 저장소에 접근할 수 없습니다.');}setReady(true);},[]);
  function submit(e:FormEvent<HTMLFormElement>) {
   e.preventDefault();const form=new FormData(e.currentTarget);const parsed=parseProfile(Object.fromEntries(form),form.getAll('interests'));setErrors(parsed.errors);

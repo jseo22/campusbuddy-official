@@ -3,6 +3,7 @@ import {forwardRef,useEffect,useImperativeHandle,useMemo,useRef,useState} from '
 import {advanceConsultation,consultationQuery,followup,generalQuery,scopeNotice,scopeResult,semesterLabel,safeConversationEvidence,type Consultation,type Followup} from '@/lib/consultation';
 import type {SearchAnswer} from '@/lib/ai-contract';
 import {ConsultationAnswer} from './consultation-answer';
+import {directConsultationAnswer,questionAspect} from '@/lib/consultation-evidence';
 import {BrowserAssistant} from './browser-assistant';
 import {PreparationButton} from './preparation-button';
 import {plansForSearch} from '@/lib/smart-planner';
@@ -12,7 +13,7 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
  const [turns,setTurns]=useState<Turn[]>([]),[draft,setDraft]=useState(''),[loading,setLoading]=useState(false);
  const state=useRef<Consultation|null>(null),request=useRef<AbortController|null>(null),sequence=useRef(0),composer=useRef<HTMLInputElement>(null),lastTurn=useRef<HTMLDivElement>(null);
  const latest=turns[turns.length-1];
- const aiResult=useMemo(()=>safeConversationEvidence(latest?.result??null),[latest?.result]);
+ const aiResult=useMemo(()=>latest?.result&&(directConsultationAnswer(latest.state,latest.result)||questionAspect(latest.state.root)==='period')?null:safeConversationEvidence(latest?.result??null),[latest]);
  useEffect(()=>()=>request.current?.abort(),[]);
  useEffect(()=>{if(turns.length)lastTurn.current?.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});},[turns,loading]);
  async function run(next:Consultation,user?:string){
@@ -33,7 +34,7 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
    }
    if(controller.signal.aborted)return;
    const note=scopeNotice(next,result);
-   const effective=result.excerpts?.every(e=>e.kind==='general-guidance')&&!next.general?generalQuery(next):query;
+   const effective=query;
    setTurns(t=>t.map(turn=>turn.id===id?{...turn,result,query:effective,notice:note}:turn));
   }catch{if(!controller.signal.aborted)setTurns(t=>t.map(turn=>turn.id===id?{...turn,error:'공식 자료를 불러오지 못했어요. 입력한 상담 내용은 그대로예요.'}:turn));}
   finally{if(!controller.signal.aborted)setLoading(false);}
@@ -47,7 +48,7 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
  <div className="chat-history">{turns.map((turn,index)=><div key={turn.id} className="chat-turn" ref={index===turns.length-1?lastTurn:undefined}>{turn.user&&<div className="chat-user"><span className="sr-only">나: </span>{turn.user}</div>}<div className="chat-buddy"><span className="buddy-face" aria-hidden="true">🧸</span><div className="buddy-response">
  {turn.prompt&&<><p>{turn.prompt.text}</p>{index===turns.length-1&&<div className="reply-choices">{turn.prompt.choices.map(choice=><button key={choice} type="button" onClick={()=>ask(choice)}>{choice}</button>)}</div>}</>}
  {turn.notice&&<p className="consultation-note">{turn.notice}</p>}
- {turn.result&&<><ConsultationAnswer result={turn.result} state={turn.state} query={turn.query??''}/>{turn.state.subtype!=='unsure'&&plansForSearch(turn.result,turn.query??'').map(plan=><PreparationButton key={plan.id} planId={plan.id}/>)}</>}
+ {turn.result&&<><ConsultationAnswer result={turn.result} state={turn.state} query={turn.query??''}/>{turn.state.subtype!=='unsure'&&!(questionAspect(turn.state.root)==='period'&&directConsultationAnswer(turn.state,turn.result)?.lines.length===0)&&plansForSearch(turn.result,turn.query??'').map(plan=><PreparationButton key={plan.id} planId={plan.id}/>)}</>}
  {turn.error&&<div role="alert"><p>{turn.error}</p>{index===turns.length-1&&<button className="text-button" onClick={()=>void run(turn.state)}>다시 불러오기</button>}</div>}
  {!turn.prompt&&!turn.result&&!turn.error&&index===turns.length-1&&loading&&<p role="status">관련 공식 안내를 찾고 있어요…</p>}
  </div></div></div>)}</div>

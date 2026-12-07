@@ -1,12 +1,14 @@
 import type {SearchAnswer,OfficialExcerpt} from './ai-contract';
 import {isOfficialUrl} from './ai-contract';
 import {browserEvidence,validateBrowserAnswer} from './browser-rag';
+import {expandedLines} from './expanded-search';
 export type ConciseAnswer={text:string;title:string;heading:string;url:string};
 const from=(e:OfficialExcerpt,text:string):ConciseAnswer=>({text,title:e.title,heading:e.heading,url:e.url});
 // Extract source text only. Relevance and source context matter as well as literal matching.
 export function conciseAnswer(result:SearchAnswer,question:string):ConciseAnswer[]{
  if(result.status!=='answered'||result.retrieval&&result.retrieval.status!=='available')return [];
  const excerpts=(result.excerpts??[]).filter(e=>isOfficialUrl(e.url));
+ const expanded=expandedLines(result,question);if(expanded.length)return expanded;
  if(/졸업/.test(question)&&/수료/.test(question)&&/차이|다르/.test(question)){
   const rows=['졸업','수료'].map(heading=>excerpts.find(e=>e.heading===heading));
   return rows.every(Boolean)?rows.map(e=>from(e!,e!.text)):[];

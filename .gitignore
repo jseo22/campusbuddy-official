@@ -156,3 +156,6 @@ vite.config.ts.timestamp-*
 .local-data/
 .test-experience/
 .test-engagement/
+.test-chat/
+
+/campusbuddy-review.tar.gz
