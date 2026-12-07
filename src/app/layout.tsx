@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import {ServiceNav} from '@/components/service-nav';
 import './design-system.css';
+import {UsageConsent} from '@/components/usage-consent';
 import {GrowthToast} from '@/components/buddy-growth';
 
 export const metadata: Metadata = {
@@ -10,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="ko"><body><ServiceNav/>{children}<GrowthToast/></body></html>;
+  return <html lang="ko"><body><ServiceNav/>{children}<UsageConsent/><GrowthToast/></body></html>;
 }

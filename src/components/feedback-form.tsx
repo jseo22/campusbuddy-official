@@ -1,4 +1,5 @@
 'use client';
+import {recordUsage} from '@/lib/usage-client';
 import Link from "next/link";
 import {useRef,useState,type FormEvent} from 'react';
 import {emptyFeedback,feedbackQuestions,parseFeedback,preferredFeatures,type Feedback,type Rating} from '@/lib/feedback';
@@ -7,7 +8,7 @@ export function FeedbackForm(){
  const submission=useRef('');
  async function submit(e:FormEvent){e.preventDefault();if(busy)return;setError('');if(!submission.current)submission.current=crypto.randomUUID();
   let payload:Feedback;try{payload=parseFeedback({...value,feedbackId:submission.current});}catch(e){setError(e instanceof Error?e.message:'응답을 확인해 주세요.');return;}
-  setBusy(true);try{const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await response.json().catch(()=>null);if(!response.ok||result?.ok!==true||result.feedbackId!==payload.feedbackId||!result.submittedAt)throw Error(result?.message||'저장 완료를 확인하지 못했어요. 다시 시도해 주세요.');setTest(result.isTest===true);setSuccess(true);}catch(e){setError(e instanceof Error?e.message:'연결하지 못했어요. 입력 내용은 유지했으니 다시 시도해 주세요.');}finally{setBusy(false);}
+  setBusy(true);try{const response=await fetch('/api/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await response.json().catch(()=>null);if(!response.ok||result?.ok!==true||result.feedbackId!==payload.feedbackId||!result.submittedAt)throw Error(result?.message||'저장 완료를 확인하지 못했어요. 다시 시도해 주세요.');setTest(result.isTest===true);setSuccess(true);recordUsage('feedback_submit');}catch(e){setError(e instanceof Error?e.message:'연결하지 못했어요. 입력 내용은 유지했으니 다시 시도해 주세요.');}finally{setBusy(false);}
  }
  if(success)return <section className="feedback-thanks" aria-live="polite"><span className="buddy-avatar" aria-hidden="true">🧸</span><h1>소중한 의견 감사합니다!</h1><p>더 좋은 버디가 될 수 있도록 참고할게요.</p>{test&&<p className="feedback-privacy">이번 응답은 테스트 의견으로 구분해 저장했어요.</p>}<Link className="primary" href="/">홈으로</Link><button className="text-button" onClick={()=>{setValue(emptyFeedback(''));submission.current='';setSuccess(false);}}>다른 의견 남기기</button></section>;
  return <form className="feedback-form" onSubmit={submit}><div className="feedback-heading"><span className="buddy-avatar" aria-hidden="true">🧸</span><h1>버디에게 의견을 들려주세요!</h1><p>여러분의 의견으로 캠퍼스 버디가 성장해요.</p></div><p className="feedback-privacy">약 1–2분 · 모두 선택 항목이에요. 이름·학번·연락처 등 개인정보는 적지 말아 주세요.</p>

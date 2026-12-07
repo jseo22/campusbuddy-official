@@ -159,3 +159,8 @@ vite.config.ts.timestamp-*
 .test-chat/
 
 /campusbuddy-review.tar.gz
+
+/campusbuddy-analytics-review.tar.gz
+
+.test-usage/
+/campusbuddy-analytics-review.tar.gz
