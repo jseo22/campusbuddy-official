@@ -1,4 +1,5 @@
 "use client";
+import {recordUsage} from '@/lib/usage-client';
 import { useEffect, useRef, useState } from "react";
 import { BrowserModel, probeWebGPU, type ModelPhase, type WorkerPort } from "@/lib/browser-ai/client";
 import { type Result } from "@/lib/browser-ai/protocol";
@@ -38,14 +39,14 @@ export function BrowserAssistant({ question, result }: { question: string; resul
       }
       else if (event.type === "status") setStatus(event.message);
       else if (event.type === "progress") setFiles(current => ({ ...current, [event.file]: event.done ? { loaded: current[event.file]?.total || current[event.file]?.loaded || 0, total: current[event.file]?.total || 0, done: true } : { loaded: event.loaded, total: event.total, done: false } }));
-      else if (event.type === "ready") setStatus("모델 준비 완료 · 관련 공식 자료로 AI 안내를 만들 수 있어요.");
+      else if (event.type === "ready") {recordUsage('browser_ai_ready');setStatus("모델 준비 완료 · 관련 공식 자료로 AI 안내를 만들 수 있어요.");}
       else if (event.type === "stream") setDraft(text => text + event.text);
       else if (event.type === "answer") {
         const snapshot = context.current;
         const validated = snapshot ? validateBrowserAnswer(event.result.text, snapshot.chunks, event.result.question) : null;
         setDraft(""); setMetrics(event.result); setChecked(validated); setCheckedFor(snapshot?.result || null);
         setStatus(validated ? "원문 문장·숫자·출처 대조를 통과했습니다. 적용 맥락은 원문에서 확인하세요." : "AI 초안을 원문과 대조하지 못해 폐기했습니다. 아래 공식 검색 결과를 확인하세요.");
-      } else if (event.type === "error") { setDraft(""); setChecked(null); setError(event.message); setStatus("AI를 실행하지 못했어요. 공식 검색 결과는 그대로 이용할 수 있어요."); const fallback=execution.current.failed(event.mode??""); if(fallback)queueMicrotask(()=>{if(alive.current&&execution.current.active)load(fallback);}); }
+      } else if (event.type === "error") { recordUsage('browser_ai_error');setDraft(""); setChecked(null); setError(event.message); setStatus("AI를 실행하지 못했어요. 공식 검색 결과는 그대로 이용할 수 있어요."); const fallback=execution.current.failed(event.mode??""); if(fallback)queueMicrotask(()=>{if(alive.current&&execution.current.active)load(fallback);}); }
       else if (event.type === "cancelled") { setDraft(""); setStatus("AI 실행을 취소하고 모델 메모리를 해제했어요. 공식 검색 결과는 유지됩니다."); }
     });
     modelRef.current = model;
@@ -74,7 +75,7 @@ export function BrowserAssistant({ question, result }: { question: string; resul
   const loaded=Object.values(files).reduce((n,f)=>n+f.loaded,0);
   const total=Object.values(files).reduce((n,f)=>n+f.total,0);
   const message=!enabled?'필요할 때 AI가 관련 공식 문장을 찾아드려요.':phase==='loading'?'AI를 준비하고 있어요.':phase==='generating'?'공식 자료에서 답변을 확인하고 있어요.':phase==='failed'?'AI를 실행하지 못했어요. 기본 검색을 이용해 주세요.':checked&&checkedFor===result?'공식 자료에서 찾은 안내예요.':phase==='ready'?'AI가 준비됐어요.': 'AI 실행을 멈췄어요.';
-  function start(){setConfirm(false);load(execution.current.begin(automatic,gpu,mode));}
+  function start(){recordUsage('browser_ai_activate');setConfirm(false);load(execution.current.begin(automatic,gpu,mode));}
   if(!result&&!enabled&&!confirm)return null;
   return <section className="browser-assistant" aria-label="브라우저 AI 안내"><div className="ai-toolbar"><strong>AI로 확인하기</strong>{!busy&&<button className="text-button" onClick={()=>enabled?start():setConfirm(true)}>{enabled?'다시 확인':'AI 사용'}</button>}{busy&&<button className="text-button" onClick={cancel}>AI 실행 취소</button>}{enabled&&<button className="text-button" onClick={()=>{cancel();setEnabled(false);}}>AI 끄기</button>}</div><p role="status">{message}</p>
   {confirm&&<div className="ai-consent"><p>처음에는 약 540MB를 다운로드해요. 기기에 따라 답변에 수십 초 이상 걸릴 수 있어요. 다운로드한 모델은 다음에도 재사용해요.</p><button className="primary" disabled={automatic&&gpu===null} onClick={start}>다운로드하고 시작</button> <button className="text-button" onClick={()=>setConfirm(false)}>취소</button></div>}

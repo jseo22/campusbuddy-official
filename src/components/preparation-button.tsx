@@ -1,4 +1,5 @@
 'use client';
+import {recordUsage} from '@/lib/usage-client';
 import {ShareTools} from './share-tools';
 import {Modal} from './modal';
 import {PreparationDetails} from './preparation-details';
@@ -13,7 +14,7 @@ export function PreparationButton({planId}:{planId:string}){
  const existing=planner.tasks.filter(t=>t.preparation?.groupId===groupId);
  const choices:PreparationSelection[]=plan.items.filter(i=>selection[i.id]?.checked&&!existing.some(t=>t.preparation?.itemId===i.id)).map(i=>({itemId:i.id,date:selection[i.id].date}));
  let error='';try{validateSelection(plan,choices);}catch(e){error=e instanceof Error?e.message:'날짜를 확인해 주세요.';}
- function show(){if(!plan)return;const fresh=preparationPreview(plan);setSelection(Object.fromEntries(fresh.items.map(i=>[i.id,{checked:i.requirement!=='conditional',date:i.suggestedDate}])));setMessage('');setOpen(!open);}
+ function show(){if(!plan)return;if(!open)recordUsage('preparation_view');const fresh=preparationPreview(plan);setSelection(Object.fromEntries(fresh.items.map(i=>[i.id,{checked:i.requirement!=='conditional',date:i.suggestedDate}])));setMessage('');setOpen(!open);}
  return <div className="preparation-entry"><button type="button" className="prepare-button" aria-expanded={open} onClick={show}>신청 준비하기</button>{open&&<Modal label={plan.title+' 준비 목록'} onClose={()=>setOpen(false)}><section className="preparation-preview" aria-label={plan.title+' 준비 목록 미리보기'}><h4>{plan.title}</h4><ShareTools kind="plan" id={plan.id}/>{plan.officialDeadline&&<p><strong>공식 마감 {plan.officialDeadline.date}{plan.officialDeadline.time?' '+plan.officialDeadline.time:''}</strong></p>}{preview.message&&<p className="preparation-notice">{preview.message}</p>}<p className="prep-hint">권장 준비일은 버디의 제안이에요. 필요한 항목만 선택하고 날짜를 바꿔 보세요.</p><div className="prep-choices">{preview.items.map(item=>{
  const saved=existing.some(t=>t.preparation?.itemId===item.id);
  return <article key={item.id}><label className="prep-choice"><input type="checkbox" aria-label={item.title+' 선택'} disabled={saved} checked={saved||selection[item.id]?.checked||false} onChange={e=>{const checked=e.target.checked;setSelection(s=>({...s,[item.id]:{...s[item.id],checked}}));}}/><span>{item.title}{saved&&<small>이미 추가됨</small>}</span></label>

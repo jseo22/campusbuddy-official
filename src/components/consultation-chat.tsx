@@ -1,4 +1,5 @@
 'use client';
+import {recordUsage} from '@/lib/usage-client';
 import {forwardRef,useEffect,useImperativeHandle,useMemo,useRef,useState} from 'react';
 import {advanceConsultation,consultationQuery,followup,generalQuery,scopeNotice,scopeResult,semesterLabel,safeConversationEvidence,type Consultation,type Followup} from '@/lib/consultation';
 import type {SearchAnswer} from '@/lib/ai-contract';
@@ -18,7 +19,7 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
  useEffect(()=>{if(turns.length)lastTurn.current?.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});},[turns,loading]);
  async function run(next:Consultation,user?:string){
   request.current?.abort();setLoading(false);const id=++sequence.current;state.current=next;onActiveChange(true);const prompt=followup(next);
-  setTurns(t=>[...t.map(turn=>!turn.prompt&&!turn.result&&!turn.error?{...turn,notice:turn.notice??'새 질문으로 이어갈게요.'}:turn),{id,user,state:next,prompt}]);if(prompt)return;
+  setTurns(t=>[...t.map(turn=>!turn.prompt&&!turn.result&&!turn.error?{...turn,notice:turn.notice??'새 질문으로 이어갈게요.'}:turn),{id,user,state:next,prompt}]);if(prompt){recordUsage('chat_clarification');return;}
   const controller=new AbortController();request.current=controller;setLoading(true);
   const query=consultationQuery(next);
   try{
@@ -34,12 +35,12 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
    }
    if(controller.signal.aborted)return;
    const note=scopeNotice(next,result);
-   const effective=query;
+   const effective=query;recordUsage('chat_response');
    setTurns(t=>t.map(turn=>turn.id===id?{...turn,result,query:effective,notice:note}:turn));
-  }catch{if(!controller.signal.aborted)setTurns(t=>t.map(turn=>turn.id===id?{...turn,error:'공식 자료를 불러오지 못했어요. 입력한 상담 내용은 그대로예요.'}:turn));}
+  }catch{if(!controller.signal.aborted)recordUsage('chat_error');if(!controller.signal.aborted)setTurns(t=>t.map(turn=>turn.id===id?{...turn,error:'공식 자료를 불러오지 못했어요. 입력한 상담 내용은 그대로예요.'}:turn));}
   finally{if(!controller.signal.aborted)setLoading(false);}
  }
- function ask(text:string){const clean=text.trim();if(!clean||clean.length>1000)return;if(clean==='직접 입력'){composer.current?.focus();return;}setDraft('');void run(advanceConsultation(state.current,clean,campus),clean);}
+ function ask(text:string){const clean=text.trim();if(!clean||clean.length>1000)return;if(clean==='직접 입력'){composer.current?.focus();return;}recordUsage(state.current?'chat_followup':'chat_submit');setDraft('');void run(advanceConsultation(state.current,clean,campus),clean);}
  useImperativeHandle(ref,()=>({ask}));
  function restart(){request.current?.abort();sequence.current++;state.current=null;setTurns([]);setDraft('');setLoading(false);onActiveChange(false);}
  function edit(field:'semester'|'type'){if(!state.current)return;const s={...state.current,stage:field,general:false,relative:false};if(field==='semester')s.semester=null;else s.subtype=null;void run(s);}

@@ -1,4 +1,5 @@
 'use client';
+import {recordUsage} from '@/lib/usage-client';
 import {FeatureIcon} from './feature-icon';
 import { useEffect, useState, type FormEvent } from 'react';
 import { deleteProfile, emptyProfile, interestOptions, loadProfile, parseProfile, profileFields, saveProfile, type Profile } from '@/lib/profile';
@@ -14,7 +15,7 @@ export function ProfileEditor() {
  function submit(e:FormEvent<HTMLFormElement>) {
   e.preventDefault();const form=new FormData(e.currentTarget);const parsed=parseProfile(Object.fromEntries(form),form.getAll('interests'));setErrors(parsed.errors);
   if(Object.keys(parsed.errors).length){setNotice('표시된 입력값을 확인해 주세요.');return;}
-  try {const before=loadProfile(localStorage).profile;saveProfile(localStorage,parsed.profile);trackProfile(localStorage,readTasks(localStorage).tasks,before,parsed.profile);window.dispatchEvent(new Event('campusbuddy:profile-change'));setProfile(parsed.profile);setNotice('프로필을 이 브라우저에 저장했어요.');}catch(e){setNotice(e instanceof Error?e.message:'저장하지 못했어요.');}
+  try {const before=loadProfile(localStorage).profile;saveProfile(localStorage,parsed.profile);trackProfile(localStorage,readTasks(localStorage).tasks,before,parsed.profile);window.dispatchEvent(new Event('campusbuddy:profile-change'));setProfile(parsed.profile);setNotice('프로필을 이 브라우저에 저장했어요.');recordUsage('profile_save');}catch(e){setNotice(e instanceof Error?e.message:'저장하지 못했어요.');}
  }
  function remove(){try{deleteProfile(localStorage);window.dispatchEvent(new Event('campusbuddy:profile-change'));setProfile(emptyProfile());setRevision(n=>n+1);setBlocked(false);setErrors({});setConfirmDelete(false);setNotice('저장된 프로필을 삭제했어요. 플래너 일정은 유지됩니다.');}catch{setNotice('삭제하지 못했어요. 브라우저 저장소 설정을 확인해 주세요.');}}
  return <div className="profile-shell"><main><h1 className="feature-title"><FeatureIcon kind="profile"/>내 프로필</h1><a href="/buddy" className="text-button">나의 버디·성장 기록 →</a><p>필요한 정보만 입력해 주세요.</p><div className="profile-overview"><FeatureIcon kind="profile"/><div><strong>{profile.values.major||'나의 학교생활 정보'}</strong><p>{[profile.values.campus,profile.values.yearLevel?profile.values.yearLevel+'학년':null,profile.values.enrollmentStatus].filter(Boolean).join(' · ')||'필요한 정보만 선택해서 저장해 보세요.'}</p></div></div><aside>입력한 정보는 이 기기에만 저장돼요. 검색 서버나 외부 AI로 보내지 않으며, 언제든 삭제할 수 있어요.</aside><p role="status" aria-live="polite">{notice}</p>{ready&&<form key={revision} onSubmit={submit} noValidate>
