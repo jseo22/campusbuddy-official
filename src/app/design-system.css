@@ -84,3 +84,48 @@ footer{max-width:var(--page-width);display:flex;align-items:center;gap:20px;bord
 
 /* Keep desktop navigation inline in split-screen windows; stack only on phones. */
 @media(min-width:701px) and (max-width:1050px){}
+
+/* Home layout: one shared content edge, balanced desktop columns. */
+.home-shell > main > .hero {width:100%;max-width:none;margin:24px 0;padding:28px clamp(16px,5vw,64px) 24px;}
+.home-shell > main > .hero .question-box {max-width:880px;}
+.home-shell > main > .hero.chatting {margin:16px 0 8px;padding:8px 16px;}
+.home-shell > main > .consultation-chat {max-width:none;width:100%;}
+.home-shell .shortcut-grid {max-width:none;width:100%;margin:0 0 24px;gap:20px;}
+.home-shell .home-dashboard {max-width:none;width:100%;margin:0;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:24px;align-items:stretch;}
+.home-shell .home-dashboard > .official-events {display:flex;flex-direction:column;min-width:0;}
+.home-shell .home-dashboard .event-list {flex:1;display:flex;flex-direction:column;}
+.home-shell .home-dashboard .official-event {flex:1;}
+.home-sidebar {display:flex;flex-direction:column;gap:16px;min-width:0;}
+.home-shell .home-sidebar > .g-panel {width:100%;max-width:none;margin:0;padding:20px;flex:1;min-width:0;}
+.home-shell .home-sidebar > .buddy-growth {width:100%;max-width:none;margin:0;padding:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;}
+.home-shell .home-sidebar > .buddy-growth > div {min-width:0;}
+.home-shell .home-sidebar > .buddy-growth > .primary {grid-column:1/-1;width:100%;margin:0;}
+.home-shell .home-sidebar .g-xp {max-width:100%;}
+.home-shell footer {margin-top:24px;}
+@media(max-width:1050px) {
+ .home-shell .home-dashboard {grid-template-columns:minmax(0,1fr) 280px;gap:16px;}
+ .home-shell .home-dashboard .event-actions {grid-column:2;flex-direction:row;justify-content:space-between;align-items:center;max-width:none;width:100%;flex-wrap:wrap;}
+ .home-shell .home-dashboard .official-event {grid-template-columns:48px minmax(0,1fr);}
+}
+@media(max-width:800px) {
+ .home-shell .home-dashboard {grid-template-columns:minmax(0,1fr);gap:20px;}
+ .home-shell .home-sidebar > .g-panel {flex:none;}
+ .home-shell .shortcut-grid {gap:12px;margin-bottom:20px;}
+ .home-shell > main > .hero {margin:16px 0 20px;padding:24px 16px;}
+}
+@media(max-width:600px) {
+ .home-shell .home-dashboard .official-event {grid-template-columns:44px minmax(0,1fr);}
+ .home-shell .home-dashboard .event-actions {grid-column:1/-1;padding-left:54px;}
+ .home-shell .home-sidebar > .buddy-growth,.home-shell .home-sidebar > .g-panel {padding:16px;}
+}
+
+/* Keep Korean words intact and separate the first preparation action. */
+.home-shell .home-sidebar :is(p,h2,h3,small,strong){word-break:keep-all;overflow-wrap:anywhere;}
+.home-shell .home-sidebar .g-top {display:grid;grid-template-columns:minmax(0,1fr);gap:10px;}
+.home-shell .home-sidebar .g-character-link {width:100%;}
+.home-shell .home-sidebar .g-character-link > span:last-child {flex:1;min-width:0;}
+.home-shell .home-sidebar .g-xp {width:100%;}
+.home-shell .home-sidebar .g-top > .text-button {margin:0;justify-self:start;}
+.g-first-preparation {display:grid;gap:12px;margin:16px 0;}
+.g-first-preparation > p {margin:0;word-break:keep-all;overflow-wrap:anywhere;}
+.g-first-preparation > .primary {width:100%;white-space:normal;text-align:center;word-break:keep-all;overflow-wrap:anywhere;}

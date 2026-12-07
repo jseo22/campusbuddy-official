@@ -1,2 +1,6 @@
 .usage-settings{max-width:960px;margin:16px auto 28px;padding:0 20px;font-size:13px;color:var(--muted,#56627a);line-height:1.65;}
 .usage-settings summary{cursor:pointer;color:var(--action,#6250bd);font-weight:600;}.usage-settings details[open]{padding:12px;border:1px solid var(--line,#e0e4ee);border-radius:12px;}.usage-settings p{margin:10px 0;}.usage-actions{display:flex;flex-wrap:wrap;gap:10px;}.usage-actions button{min-height:44px;border:1px solid var(--action,#6250bd);border-radius:10px;background:#fff;color:var(--action,#6250bd);padding:8px 14px;cursor:pointer;}.usage-actions button:hover{background:var(--lav,#eee8ff);}
+
+/* Align the privacy footer with the shared app-shell content edge. */
+.usage-settings{box-sizing:border-box;width:100%;max-width:1168px;padding:0 24px;margin:0 auto 28px;}
+@media(max-width:600px){.usage-settings{padding:0 16px;}}
