@@ -9,15 +9,12 @@ import {scheduleCategories,studentScheduleOrder} from '@/lib/student-presentatio
 import {planForDocument} from '@/lib/smart-planner';
 import {PreparationButton} from './preparation-button';
 import {todayKst} from '@/lib/calendar-utils';
-import {hasOfficialTask} from '@/lib/planner-store';
-import {useLocalPlanner} from './use-local-planner';
+import {ScheduleSelection} from './schedule-selection';
 import {useProfileInterests} from './use-profile-interests';
 
 export function AddOfficialButton({source}:{source:OfficialPlanSource|null}){
- const planner=useLocalPlanner(),[notice,setNotice]=useState('');
- const exists=!!source&&hasOfficialTask(planner.tasks,source);
  if(!source)return null;
- return <div className="official-add">{source?<button type="button" disabled={!planner.ready||!planner.writable||exists} onClick={()=>{const result=planner.addOfficial(source);if(result)setNotice(result.added?'플래너에 추가했어요.':'이미 추가된 일정입니다.');}}>{exists?'추가됨':'일정 추가'}</button>:null}<span role="status">{notice||planner.error}</span>{exists&&<a href="/planner">캘린더에서 확인 →</a>}</div>;
+ return <div className="official-add"><ScheduleSelection title={source.title} identity={source.officialKind+':'+source.officialEventId} source={source} allowPast/></div>;
 }
 function EventCard({event,day}:{event:AcademicEvent;day:string}){
  const phase=eventPhase(event,day),source=academicSource(event);

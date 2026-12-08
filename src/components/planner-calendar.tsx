@@ -4,6 +4,8 @@ import {EmptyState,Icon} from "./ui";
 import {PreparationDetails} from "./preparation-details";
 import {PreparationGroup} from "./preparation-group";
 import { useState } from "react";
+import {weekSegments,calendarEventColors} from "@/lib/calendar-week-layout";
+import "./planner-calendar-ranges.css";
 import {dateKey,validDate,todayKst} from '@/lib/calendar-utils';
 import {savedSourceState,type Task} from '@/lib/planner-store';
 export {dateKey,validDate} from '@/lib/calendar-utils';
@@ -29,6 +31,7 @@ export function PlannerCalendar({ tasks, onChange }: { tasks: Task[]; onChange: 
   for(const task of tasks){const meta=task.preparation;if(!meta)continue;for(const due of [meta.groupDeadline,meta.officialDeadline]){if(!due)continue;const key=meta.groupId+':'+due.date;markerMap.set(key,{id:'deadline:'+key,title:meta.groupTitle+(due.date===meta.groupDeadline?.date?' · 공식 신청 마감':' · 공식 서류 마감'),done:false,topic:task.topic,startDate:due.date,endDate:due.date,sourceUrl:meta.sourceUrl,marker:true});}}
   const calendarTasks:(Task & {marker?:boolean})[]=[...tasks,...markerMap.values()];
   const scheduled=calendarTasks.filter(task=>task.startDate||task.endDate);
+  const eventColors=calendarEventColors(calendarTasks.map(task=>task.id));
   const groups=[...new Set(tasks.flatMap(t=>t.preparation?[t.preparation.groupId]:[]))].map(id=>tasks.filter(t=>t.preparation?.groupId===id));
   const onDay = (task: Task, day: string) => day >= (task.startDate || task.endDate!) && day <= (task.endDate || task.startDate!);
   const selectedTasks = scheduled.filter(task => onDay(task, selected));
@@ -73,19 +76,18 @@ export function PlannerCalendar({ tasks, onChange }: { tasks: Task[]; onChange: 
       <p className="calendar-help">할 일에 시작일과 마감일을 입력하면 기간 전체가 표시돼요.</p>
       <div className="calendar-grid" role="group" aria-label={`${year}년 ${monthIndex + 1}월 날짜 선택`}>
         {["일", "월", "화", "수", "목", "금", "토"].map(day => <span className="calendar-weekday" key={day}>{day}</span>)}
-        {Array.from({ length: cellCount }, (_, i) => {
-          const day = i - offset + 1;
-          if (day < 1 || day > days) return <div className="calendar-blank" key={i} />;
-          const key = dateKey(new Date(year, monthIndex, day));
-          const items = scheduled.filter(task => onDay(task, key));
-          return <button className={`calendar-cell${key === today ? " is-today" : ""}${selected === key ? " is-selected" : ""}`} data-weekend={i%7===0?'sun':i%7===6?'sat':undefined} key={key} onClick={() => setSelected(key)} aria-pressed={selected === key} aria-label={`${monthIndex + 1}월 ${day}일, 할 일 ${items.length}개${key === today ? ", 오늘" : ""}`}>
-            <span className="day-number">{day}</span>
-            <span className="calendar-bars">{items.slice(0, 2).map(task => <span key={task.id} className={`calendar-bar${task.marker?" official-marker":task.official?" official-period":task.preparation?" preparation-date":" personal-date"}${task.done ? " completed" : ""}${task.endDate === key ? " deadline" : ""}`} title={task.title}>{task.marker?"공식 · ":task.done?"✓ ":task.official?"공식 · ":task.preparation?"준비 · ":"내 일정 · "}{task.title}</span>)}{items.length > 2 && <span className="calendar-more">+{items.length - 2}개</span>}</span>
-          </button>;
+        {Array.from({length:cellCount/7},(_,week)=>{
+          const keys=Array.from({length:7},(_,col)=>{const day=week*7+col-offset+1;return day<1||day>days?null:dateKey(new Date(year,monthIndex,day));});
+          const segments=weekSegments(scheduled,keys,3);
+          return <div className="calendar-range-week" key={week}>
+            {keys.map((key,col)=>{const items=key?scheduled.filter(task=>onDay(task,key)):[];return key?<button type="button" className={`calendar-cell${key===today?" is-today":""}${selected===key?" is-selected":""}`} data-weekend={col===0?'sun':col===6?'sat':undefined} style={{gridColumn:col+1}} key={key} onClick={()=>setSelected(key)} aria-pressed={selected===key} aria-label={`${monthIndex+1}월 ${Number(key.slice(8))}일, 할 일 ${items.length}개${key===today?', 오늘':''}`}><span className="day-number">{Number(key.slice(8))}</span></button>:<div className="calendar-blank" style={{gridColumn:col+1}} key={col}/>;})}
+            {segments.visible.map(({task,first,last,lane})=><span key={task.id} className={`calendar-bar range-bar${task.marker?' official-marker':task.official?' official-period':task.preparation?' preparation-date':' personal-date'}${task.done?' completed':''}${task.endDate===keys[last]?' deadline':''}`} style={{gridColumn:`${first+1} / ${last+2}`,gridRow:lane+2,...eventColors.get(task.id)}} title={task.title}>{task.marker?'공식 · ':task.done?'✓ ':task.official?'공식 · ':task.preparation?'준비 · ':'내 일정 · '}{task.title}</span>)}
+            {segments.hiddenCounts.map((count,col)=>count>0&&<span key={col} className="calendar-more range-more" style={{gridColumn:col+1,gridRow:5}}>+{count}개</span>)}
+          </div>;
         })}
       </div>
-      <div className="calendar-legend"><span>● 공식 기간·기한</span><span>● 준비 일정</span><span>● 내 일정·완료</span></div>
-      <section className="day-agenda" aria-label="선택한 날짜의 할 일"><h3>{Number(selected.slice(5, 7))}월 {Number(selected.slice(8))}일 <span>{selectedTasks.length}개</span></h3>{selectedTasks.length ? selectedTasks.map(task => <div className="agenda-item" key={task.id}><span className={task.done ? "done" : ""}>{task.title}</span><small>{task.preparation?.groupTitle??task.topic} · {task.marker?"공식 기한":task.done?"완료":task.official?"공식 일정":task.preparation?"준비 일정":"내 일정"}</small></div>) : <EmptyState title="이날 예정된 일정이 없어요"/>}</section>
+      <p className="calendar-event-color-note">일정마다 색상을 구분해 표시해요. ✓ 완료된 일정</p>
+      <section className="day-agenda" aria-label="선택한 날짜의 할 일"><h3>{Number(selected.slice(5, 7))}월 {Number(selected.slice(8))}일 <span>{selectedTasks.length}개</span></h3>{selectedTasks.length ? selectedTasks.map(task => <div className="agenda-item" key={task.id}><span className={task.done ? "done" : ""}><span className="agenda-event-dot" style={eventColors.get(task.id)} aria-hidden="true"/>{task.title}</span><small>{task.preparation?.groupTitle??task.topic} · {task.marker?"공식 기한":task.done?"완료":task.official?"공식 일정":task.preparation?"준비 일정":"내 일정"}</small></div>) : <EmptyState title="이날 예정된 일정이 없어요"/>}</section>
     </section>
     <section className="scheduled-tasks" aria-label="할 일 기간 설정"><div className="task-list-heading"><h2>나의 할 일</h2><span>날짜 미설정 {tasks.filter(t=>!t.startDate&&!t.endDate).length}개</span></div><p className="calendar-help">완료한 일은 체크해 주세요.</p>
       {error && <p className="date-error" role="alert">{error}</p>}

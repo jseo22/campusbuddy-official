@@ -5,13 +5,13 @@ import type {SearchAnswer} from '@/lib/ai-contract';
 import {conciseAnswer} from '@/lib/concise-answer';
 import {confirmedCalendarLine,generalQuery,type Consultation} from '@/lib/consultation';
 import {SearchAnswerView} from './search-answer';
-import {AddOfficialButton} from './official-events';
+import {ScheduleSelection} from './schedule-selection';
 import {resolveSource} from '@/lib/official-calendar';
 export function ConsultationAnswer({result,state,query}:{result:SearchAnswer;state:Consultation;query:string}){
  const mode=scholarshipMode(state);
  if(result.retrieval?.status!=='unsupported'&&(mode==='open'||mode==='personal'))return <ScholarshipConsultation state={state}/>;
  const direct=directConsultationAnswer(state,result);
- if(direct)return <div className="consultation-overview"><p><strong>{direct.lead}</strong></p>{direct.lines.map((line,i)=><p key={i} style={{whiteSpace:'pre-line'}}>{line}</p>)}{direct.next&&<p>{direct.next}</p>}<div className="event-links">{direct.links.map(link=><a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.title} ↗</a>)}</div>{direct.officialEventIds?.map(id=>{const source=resolveSource({officialKind:"academic",officialEventId:id});return source&&<div className="chat-schedule-action" key={id}><small>{source.title}</small><AddOfficialButton source={source}/></div>;})}<SearchAnswerView result={result} question={query} onlySources/></div>;
+ if(direct)return <div className="consultation-overview"><p><strong>{direct.lead}</strong></p>{direct.lines.map((line,i)=><p key={i} style={{whiteSpace:'pre-line'}}>{line}</p>)}{direct.next&&<p>{direct.next}</p>}<div className="event-links">{direct.links.map(link=><a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.title} ↗</a>)}</div>{direct.officialEventIds?.map(id=>{const source=resolveSource({officialKind:"academic",officialEventId:id});return source&&<div className="chat-schedule-action" key={id}><ScheduleSelection title={source.title} identity={source.officialKind+':'+source.officialEventId} source={source}/></div>;})}{!mode&&<SearchAnswerView result={result} question={query} onlySources/>}</div>;
  const excerpts=result.excerpts??[];
  const maximum=state.general&&/최대|몇\s*학기/.test(state.root)?excerpts.filter(e=>/최대학기/.test(e.heading)):[];
  if(maximum.length)return <div className="general-rule"><p>입학 유형에 따라 달라요. 해당하는 기준을 확인해 주세요.</p>{maximum.map(e=><div key={e.url+e.heading}><p>{e.text}</p><a href={e.url} target="_blank" rel="noreferrer">공식 안내 ↗</a></div>)}</div>;
