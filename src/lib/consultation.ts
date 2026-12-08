@@ -1,3 +1,4 @@
+import {seniorTopic} from './senior-consultation';
 import {resolveKnowledge} from './administrative-knowledge';
 import {procedureOf} from './administrative-scope';
 import {expandedCategory,normalizeQuestion} from './question-normalization';
@@ -21,6 +22,7 @@ export function intentOf(q:string):Intent|null{
  if(/휴학|학업.{0,4}(쉬|중단)/.test(q))return 'leave';
  if(/장학|학비\s*지원|국장/.test(q))return 'scholarship';
  if(/수강|과목.{0,4}신청/.test(q))return 'course';
+ if(/마일리지|대기\s*(?:순번|번호)|초과\s*수강/.test(q))return 'course';
  if(/복수\s*전공|이중\s*전공|부전공|연계전공|융합심화전공|전공\s*(신청|변경)|소속\s*변경/.test(q))return 'major';
  if(/졸업|수료/.test(q))return 'graduation';
  if(/학사\s*일정|기말|중간고사|개강|종강|방학/.test(q))return 'calendar';
@@ -74,6 +76,7 @@ export function advanceConsultation(previous:Consultation|null,input:string,camp
  if(/아직 정하지|학기.*모르|학기 미정/.test(q)){state.semester='undecided';state.relative=false;}
  const subtype=answering&&previous.stage==='type'&&state.intent==='leave'&&q==='일반'?'일반휴학':explicitType(state.intent==='scholarship'?scholarshipText:q,state.intent);if(subtype)state.subtype=subtype;
  if(broadScholarship)state.subtype=null;
+ if(seniorTopic(q,state.intent)){state.root=q;state.stage='ready';state.relative=false;state.general=!state.semester;return state;}
  if(continuing&&state.intent==='graduation'&&subtype&&q.length<20&&!/언제|기간|마감/.test(q))state.root=previous.root;
  if(answering&&previous.stage==='type'&&/잘 모르/.test(q))state.subtype='unsure';
  if(answering&&previous.stage==='major'&&!detected&&q.length<=80)state.major=q;
