@@ -26,6 +26,16 @@ export function preparationPreview(plan:PreparationPlan,now=new Date()){
   let suggestedDate:string|null=null;
   if(limit&&!expired(limit)){
    suggestedDate=shiftDay(limit.date,-item.leadDays);
+   // For major applications, aim to finish preparatory work before opening.
+   // Preserve any item-specific official dates and separate submission windows.
+   if(plan.category==='전공 신청'&&plan.officialStart&&!item.officialStart&&!item.officialDeadline&&['check','document','writing','request'].includes(item.type)){
+    const beforeOpening=shiftDay(plan.officialStart.date,-Math.max(1,item.leadDays));
+    if(beforeOpening<suggestedDate)suggestedDate=beforeOpening;
+   }
+   if(plan.category==='전공 신청'&&plan.officialStart&&item.type==='submission'){
+    const early=shiftDay(item.officialStart?.date??plan.officialStart.date,1);
+    if(early<suggestedDate)suggestedDate=early;
+   }
    if(suggestedDate<today)suggestedDate=today;
    const earliest=item.officialStart?.date??(item.type==='submission'?plan.officialStart?.date:null);
    if(earliest&&suggestedDate<earliest)suggestedDate=earliest;

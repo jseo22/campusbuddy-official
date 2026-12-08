@@ -84,7 +84,8 @@ export function advanceConsultation(previous:Consultation|null,input:string,camp
  return state;
 }
 export function followup(s:Consultation,now=new Date()):Followup|null{
- if(s.stage==='semester')return {text:s.relative&&s.semester?`${semesterLabel(s.semester)}를 말씀하신 걸까요?`:s.intent==='exchange'?'어느 학기에 해외 파견을 희망하나요?':s.intent==='leave'?'어느 학기에 휴학할 예정인가요?':`어느 학기의 ${s.intent?labels[s.intent]:'학교 행정'} 안내가 필요한가요?`,choices:[...new Set([...(s.relative&&s.semester?[semesterLabel(s.semester)]:[]),...semesterChoices(now)]),'아직 정하지 않았어요','직접 입력']};
+ if(s.stage==='semester')return {text:s.relative&&s.semester?`${semesterLabel(s.semester)}를 말씀하신 걸까요?`:s.intent==='exchange'?'어느 학기에 해외 파견을 희망하나요?':s.intent==='leave'?'어느 학기에 휴학할 예정인가요?':s.intent==='major'&&s.subtype?.includes('복수전공')?'어느 학기의 복수전공을 준비하고 있나요?':`어느 학기의 ${s.intent?labels[s.intent]:'학교 행정'} 안내가 필요한가요?`,choices:[...new Set([...(s.relative&&s.semester?[semesterLabel(s.semester)]:[]),...semesterChoices(now)]),'아직 정하지 않았어요','직접 입력']};
+ if(s.stage==='type'&&s.intent==='major'&&/복수\s*전공|이중\s*전공/.test(s.root))return {text:'어떤 복수전공을 준비하고 있나요?',choices:['캠퍼스내 복수전공','캠퍼스간 복수전공','졸업예정자 복수전공','잘 모르겠어요']};
  if(s.stage==='type')return s.intent==='exchange'?{text:'정규학기 교환학생인가요, 단기 해외파견인가요?',choices:['정규학기 교환학생','단기 해외파견']}:s.intent==='leave'?{text:'어떤 휴학을 생각하고 있나요?',choices:[...leaveTypes,'잘 모르겠어요']}:{text:'어떤 전공 신청 제도인가요?',choices:['캠퍼스내 복수전공','캠퍼스간 복수전공','졸업예정자 복수전공','부전공','캠퍼스내 소속변경','잘 모르겠어요']};
  if(s.stage==='major')return {text:'지원하려는 학과나 전공을 알려주세요. 아직 정하지 않았다면 그렇게 적어도 괜찮아요.',choices:[]};
  return null;
