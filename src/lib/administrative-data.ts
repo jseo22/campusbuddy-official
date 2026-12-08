@@ -1,5 +1,6 @@
 import scholarships from '../data/scholarships.json';
 import events from '../data/academic-events.json';
+import {nationalScholarshipRecords} from './national-scholarship-integration';
 
 export type ReviewStatus = 'extracted_unreviewed' | 'partially_reviewed' | 'reviewed_against_source' | 'needs_review';
 export type Evidence = {
@@ -40,7 +41,8 @@ export type AcademicEvent = {
 };
 export type Dataset<T> = { schemaVersion: 1; generatedAt: string; sourceDatasetSha256: string; records: T[] };
 // Public datasets validated by test:structured. Personal comparisons run in the browser.
-export const scholarshipData = scholarships as unknown as Dataset<Scholarship>;
+const storedScholarships = scholarships as unknown as Dataset<Scholarship>;
+export const scholarshipData:Dataset<Scholarship> = {...storedScholarships,records:[...storedScholarships.records,...nationalScholarshipRecords.filter(r=>!storedScholarships.records.some(s=>s.id===r.id))]};
 export const academicEventData = events as unknown as Dataset<AcademicEvent>;
 
 export type WindowStatus = 'unknown' | 'upcoming' | 'within_window' | 'closed' | 'start_day_time_unknown' | 'deadline_day_time_unknown';

@@ -1,4 +1,5 @@
 import {academicCategory} from './official-calendar';
+import {isReviewedNationalNotice} from './national-scholarship-integration';
 import type {Scholarship,ConditionTree,Evidence,AcademicEvent} from './administrative-data';
 import type {ConditionResult} from './scholarship-eligibility';
 import {profileFields,type Profile} from './profile';
@@ -39,7 +40,7 @@ export function scholarshipLinks(record:Scholarship){
  const items:Evidence[]=[...record.sourceEvidence,...record.requiredDocuments.flatMap(d=>d.sourceEvidence),...(record.applicationMethod?.sourceEvidence??[])];
  function walk(n:ConditionTree|null){if(!n)return;items.push(...n.sourceEvidence);if(n.kind==='group')n.children.forEach(walk);if(n.kind==='exception'){walk(n.when);walk(n.override);}}
  walk(record.eligibilityConditions);
- return [...new Map(items.filter(e=>isOfficialUrl(e.sourceUrl)).map(e=>[e.sourceUrl,{url:e.sourceUrl,attachment:e.sourceType==='attachment'}])).values()];
+ return [...new Map(items.filter(e=>isOfficialUrl(e.sourceUrl)||isReviewedNationalNotice(e.sourceUrl)).map(e=>[e.sourceUrl,{url:e.sourceUrl,attachment:e.sourceType==='attachment'}])).values()];
 }
 // Presentation order only: ongoing first by nearest end; upcoming by actual start; past newest first.
 export function studentScheduleOrder(events:AcademicEvent[],day:string){
