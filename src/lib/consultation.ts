@@ -1,3 +1,4 @@
+import {resolveKnowledge} from './administrative-knowledge';
 import {procedureOf} from './administrative-scope';
 import {expandedCategory,normalizeQuestion} from './question-normalization';
 import events from '../data/academic-events.json';
@@ -128,6 +129,7 @@ export function scopeResult(result:SearchAnswer,s:Consultation,generalOnly=false
 }
 export function scopeNotice(s:Consultation,result:SearchAnswer){
  if(s.general||!s.intent||s.intent==='graduation'||!/기간|언제|마감|지났/.test(s.root))return '';
+ if(result.retrieval?.status!=='unsupported'&&s.intent==='major'&&s.subtype==='졸업예정자 복수전공'&&s.semester&&resolveKnowledge(s.subtype,s.semester,s.campus).period?.status==='exact')return '';
  const exact=s.semester&&s.semester!=='undecided'&&(result.excerpts??[]).some(e=>e.applicableSemester===s.semester||e.kind==='academic-calendar'&&e.text.includes(s.semester+'학기'));
  if(!exact)return `${s.semester&&s.semester!=='undecided'?semesterLabel(s.semester)+'의 ':''}확정 신청 기간은 확인하지 못했어요. 일반 안내를 참고하고 서류와 세부 일정은 공식 공고에서 확인해 주세요.`;
  return '';

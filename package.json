@@ -29,7 +29,8 @@
     "test:engagement": "tsc src/lib/engagement.ts src/lib/public-share.ts src/lib/planner-store.ts src/lib/feedback.ts --outDir .test-engagement --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/engagement.test.cjs",
     "test:design": "node --test tests/design-contrast.test.cjs",
     "test:history": "tsc src/lib/consultation-history.ts src/lib/consultation.ts --outDir .test-experience --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/consultation-history.test.cjs",
-    "test:usage": "tsc src/lib/usage-contract.ts --outDir .test-usage --module commonjs --target es2022 --skipLibCheck && node --test tests/usage.test.cjs"
+    "test:usage": "tsc src/lib/usage-contract.ts --outDir .test-usage --module commonjs --target es2022 --skipLibCheck && node --test tests/usage.test.cjs",
+    "test:knowledge": "tsc src/lib/consultation-preparation.ts src/lib/consultation-evidence.ts src/lib/consultation.ts --outDir .test-experience --rootDir src --module commonjs --target es2022 --resolveJsonModule --esModuleInterop --skipLibCheck && node --test tests/administrative-knowledge.test.cjs tests/consultation-v2.test.cjs"
   },
   "dependencies": {
     "@huggingface/transformers": "4.3.2",

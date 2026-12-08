@@ -17,7 +17,7 @@ export function UsageConsent(){
   document.addEventListener('click',click);document.addEventListener('visibilitychange',flush);window.addEventListener('pagehide',hide);
   return()=>{document.removeEventListener('click',click);document.removeEventListener('visibilitychange',flush);window.removeEventListener('pagehide',hide);};
  },[]);
- return <aside className="usage-settings" aria-label="개인정보 및 이용 분석">
+ return <footer className="service-footer"><aside className="usage-settings" aria-label="개인정보 및 이용 분석">
   <nav className="policy-links" aria-label="서비스 안내"><Link href="/privacy">개인정보 처리방침</Link><Link href="/contact">서비스 문의</Link></nav>
   <p>기본 방문 정보는 서비스 개선을 위해 기록돼요. 상세 기능 이용 분석은 선택 사항이에요.</p>
   <details><summary>개인정보 및 이용 분석 설정</summary>
@@ -27,5 +27,7 @@ export function UsageConsent(){
    <p>현재 상세 분석: {consent==='allowed'?'동의함':'수집 안 함'}</p>
    <div className="usage-actions"><button type="button" onClick={()=>chooseUsageConsent(true)}>상세 분석 동의</button><button type="button" onClick={()=>chooseUsageConsent(false)}>동의하지 않음 / 철회</button></div>
   </details>
- </aside>;
+ </aside>
+ <div className="service-footer-branding"><Link className="footer-brand" href="/">🧸 캠퍼스 버디</Link><p>연세대학교 공식 서비스는 아닙니다.</p></div>
+ </footer>;
 }

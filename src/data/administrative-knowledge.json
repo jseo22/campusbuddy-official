@@ -1,0 +1,290 @@
+[
+  {
+    "id": "kb-942062-period",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "period",
+    "value": "2025-12-22 09:00 ~ 2025-12-29 17:00",
+    "evidence": "2025. 12. 22.(월) 09:00 ~ 12. 29.(월) 17:00",
+    "source": {
+      "id": "kb-942062",
+      "title": "2026학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/942062/artclView.do",
+      "publishedAt": "2025-12-02"
+    }
+  },
+  {
+    "id": "kb-942062-eligibility",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "eligibility",
+    "value": "2026년 2월 졸업예정자로서 졸업사정 통과자 (수료예정자·기 수료자·학사편입생 제외)",
+    "evidence": "본 대학교 2026년 2월 졸업예정자로서 졸업사정에 통과된 자\n※ 2026년 2월 수료예정자, 기 수료자, 학사편입생은 지원 불가",
+    "source": {
+      "id": "kb-942062",
+      "title": "2026학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/942062/artclView.do",
+      "publishedAt": "2025-12-02"
+    }
+  },
+  {
+    "id": "kb-942062-documents",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "documents",
+    "value": "지원동기·진로희망·학업계획서 작성 및 졸업예정증명서 업로드",
+    "evidence": "지원동기 및 진로희망, 학업계획서 작성 → 졸업예정증명서 업로드",
+    "source": {
+      "id": "kb-942062",
+      "title": "2026학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/942062/artclView.do",
+      "publishedAt": "2025-12-02"
+    }
+  },
+  {
+    "id": "kb-942062-method",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "method",
+    "value": "연세포탈 → 학사정보시스템 → 학적 → 졸업예정자 복수전공 신청 → 지원전공 선택",
+    "evidence": "학사정보시스템 → 학적 → 졸업예정자 복수전공 신청 → 지원전공 선택",
+    "source": {
+      "id": "kb-942062",
+      "title": "2026학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/942062/artclView.do",
+      "publishedAt": "2025-12-02"
+    }
+  },
+  {
+    "id": "kb-942062-selection",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "selection",
+    "value": "서류심사 및 대면 면접 (필요 시 필기시험)",
+    "evidence": "서류심사 및 면접시험(면접시험은 대면 면접으로 진행, 필요 시 필기시험 부과)",
+    "source": {
+      "id": "kb-942062",
+      "title": "2026학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/942062/artclView.do",
+      "publishedAt": "2025-12-02"
+    }
+  },
+  {
+    "id": "kb-943399-period",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-2",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "period",
+    "value": "2026-06-23 09:00 ~ 2026-06-29 17:00",
+    "evidence": "2026.6.23.(화) 09:00 ~ 6.29.(월) 17:00",
+    "source": {
+      "id": "kb-943399",
+      "title": "2026학년도 2학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943399/artclView.do",
+      "publishedAt": "2026-06-05"
+    }
+  },
+  {
+    "id": "kb-943399-eligibility",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-2",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "eligibility",
+    "value": "2026년 8월 졸업예정자로서 졸업사정 통과자 (수료예정자·기 수료자·학사편입생 제외)",
+    "evidence": "본 대학교 2026년 8월 졸업예정자로서 졸업사정에 통과된 자\n※ 2026년 8월 수료예정자, 기 수료자, 학사편입생은 지원 불가",
+    "source": {
+      "id": "kb-943399",
+      "title": "2026학년도 2학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943399/artclView.do",
+      "publishedAt": "2026-06-05"
+    }
+  },
+  {
+    "id": "kb-943399-documents",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-2",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "documents",
+    "value": "지원동기·진로희망·학업계획서 작성 및 졸업예정증명서 업로드",
+    "evidence": "지원동기 및 진로희망, 학업계획서 작성 → 졸업예정증명서 업로드",
+    "source": {
+      "id": "kb-943399",
+      "title": "2026학년도 2학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943399/artclView.do",
+      "publishedAt": "2026-06-05"
+    }
+  },
+  {
+    "id": "kb-943399-method",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-2",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "method",
+    "value": "연세포탈 → 학사정보시스템 → 학적 → 졸업예정자 복수전공 신청 → 지원전공 선택",
+    "evidence": "학사정보시스템 → 학적 → 졸업예정자 복수전공 신청 → 지원전공 선택",
+    "source": {
+      "id": "kb-943399",
+      "title": "2026학년도 2학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943399/artclView.do",
+      "publishedAt": "2026-06-05"
+    }
+  },
+  {
+    "id": "kb-943399-selection",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2026-2",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "selection",
+    "value": "서류심사 및 대면 면접 (필요 시 필기시험)",
+    "evidence": "서류심사 및 면접시험(면접시험은 대면 면접으로 진행, 필요 시 필기시험 부과)",
+    "source": {
+      "id": "kb-943399",
+      "title": "2026학년도 2학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/943399/artclView.do",
+      "publishedAt": "2026-06-05"
+    }
+  },
+  {
+    "id": "kb-943038-documents",
+    "procedure": "질병휴학",
+    "semester": null,
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "documents",
+    "value": "진단서 및 건강센터 확인서",
+    "evidence": "(진단서 및 건강센터 확인서 첨부 필수)",
+    "source": {
+      "id": "kb-943038",
+      "title": "일반휴학신청원(질병) (Application Form for Medical Leave of Absence) 및 건강센터 안내사항",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/64/943038/artclView.do",
+      "publishedAt": "2026-04-17"
+    }
+  },
+  {
+    "id": "kb-943038-method",
+    "procedure": "질병휴학",
+    "semester": null,
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "method",
+    "value": "학사포탈시스템에서 질병휴학 신청",
+    "evidence": "질병휴학은 학사포탈시스템 내에서 신청하시기 바랍니다",
+    "source": {
+      "id": "kb-943038",
+      "title": "일반휴학신청원(질병) (Application Form for Medical Leave of Absence) 및 건강센터 안내사항",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/64/943038/artclView.do",
+      "publishedAt": "2026-04-17"
+    }
+  },
+  {
+    "id": "kb-943038-eligibility",
+    "procedure": "질병휴학",
+    "semester": null,
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "eligibility",
+    "value": "휴학연한 만료 후 질병휴학을 신청하려면 소속대학 행정실 문의",
+    "evidence": "휴학연한이 만료되었으나 신병 치료를 이유로 질병휴학을 신청하고자 하는 경우에는 소속대학 행정실로 문의하여 주시기 바랍니다.",
+    "source": {
+      "id": "kb-943038",
+      "title": "일반휴학신청원(질병) (Application Form for Medical Leave of Absence) 및 건강센터 안내사항",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/64/943038/artclView.do",
+      "publishedAt": "2026-04-17"
+    }
+  },
+  {
+    "id": "notice-944804-period",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2027-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "period",
+    "value": "2026-12-22 09:00 ~ 2026-12-28 17:00",
+    "evidence": "2026. 12. 22.(화) 09:00 ~ 12. 28.(월) 17:00",
+    "source": {
+      "id": "notice-944804",
+      "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+      "publishedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "notice-944804-eligibility",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2027-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "eligibility",
+    "value": "2027년 2월 졸업예정자로서 졸업사정 통과자 (수료예정자·기 수료자·학사편입생 제외)",
+    "evidence": "본 대학교 2027년 2월 졸업예정자로서 졸업사정에 통과된 자\n※ 2027년 2월 수료예정자, 기 수료자, 학사편입생은 지원 불가",
+    "source": {
+      "id": "notice-944804",
+      "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+      "publishedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "notice-944804-documents",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2027-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "documents",
+    "value": "지원동기·진로희망·학업계획서 작성 및 졸업예정증명서 업로드",
+    "evidence": "지원동기 및 진로희망, 학업계획서 작성 → 졸업예정증명서 업로드",
+    "source": {
+      "id": "notice-944804",
+      "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+      "publishedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "notice-944804-method",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2027-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "method",
+    "value": "연세포탈 → 학사정보시스템 → 학적 → 졸업예정자 복수전공 신청 → 지원전공 선택",
+    "evidence": "학사정보시스템 → 학적 → 졸업예정자 복수전공 신청 → 지원전공 선택",
+    "source": {
+      "id": "notice-944804",
+      "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+      "publishedAt": "2026-12-04"
+    }
+  },
+  {
+    "id": "notice-944804-selection",
+    "procedure": "졸업예정자 복수전공",
+    "semester": "2027-1",
+    "campus": "신촌·국제",
+    "degree": "학부",
+    "field": "selection",
+    "value": "서류심사 및 대면 면접 (필요 시 필기시험)",
+    "evidence": "서류심사 및 면접시험(면접시험은 대면 면접으로 진행, 필요 시 필기시험 부과)",
+    "source": {
+      "id": "notice-944804",
+      "title": "2027학년도 1학기 졸업예정자 복수전공 신청 안내",
+      "url": "https://www.yonsei.ac.kr/bbs/sc/58/944804/artclView.do",
+      "publishedAt": "2026-12-04"
+    }
+  }
+]

@@ -168,3 +168,5 @@ vite.config.ts.timestamp-*
 /campusbuddy-beta-review.tar.gz
 
 /campusbuddy-v2-latest.tar.gz
+
+/campusbuddy-knowledge-review-results.tar.gz
