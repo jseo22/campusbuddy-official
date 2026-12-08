@@ -42,7 +42,7 @@ export function directConsultationAnswer(s:Consultation,result:SearchAnswer,now=
   if(s.semester==='2026-2'&&completed){lines.push(`학사학위수료자만 해당 — 2027년 2월 졸업 신청: ${completed.startDate} ~ ${completed.endDate}. 마감 시각은 별도 확인해 주세요.`);links.push({url:completed.sourceEvidence[0].sourceUrl,title:completed.title});}
   return {lead:'졸업 신청 기한은 재학생과 학사학위수료자가 달라요.',lines,links,next:'재학생인지 학사학위수료자인지 알려주세요. 확보한 자료에 없는 재학생의 확정 마감일은 다른 대상의 날짜로 대신 안내하지 않을게요.'};
  }
- if(aspect==='documents'&&s.intent==='leave'){
+ if(aspect==='documents'&&s.intent==='leave'&&s.subtype!=='질병휴학'){
  const rows=(result.excerpts??[]).filter(e=>e.documentId==='leave'&&/신청방법/.test(e.heading));
  if(rows.length)return {lead:s.subtype==='입대휴학'?'입대휴학은 입영통지서 첫 장 등 입영 근거서류 제출이 필요해요.':'일반휴학의 별도 필수 제출서류 목록은 확보한 일반 안내에서 확인하지 못했어요.',lines:rows.map(e=>e.text),links:rows.map(e=>({url:e.url,title:e.title})),next:'해당 학기 휴·복학 공고와 개인별 추가 서류를 확인해 주세요.'};
  }
@@ -77,7 +77,9 @@ export function directConsultationAnswer(s:Consultation,result:SearchAnswer,now=
   const pattern=aspect==='eligibility'?/지원자격|지원 자격|모집학과|승인 기준|승인기준|신청자격|신청 자격|불가대상/:/신청\s*방법|신청.*절차|제출\s*서류|구비\s*서류/;
   const fragments=selected.flatMap(d=>d.sections.flatMap(sec=>officialFragments(sec.heading,sec.text)).filter(p=>pattern.test(p.heading)).map(p=>({d,text:p.text})));
   if(fragments.length){
-   const lines=[...new Set(fragments.map(f=>f.text))].slice(0,3);
+   const patternLine=aspect==='eligibility'?/자격|대상|학기|학점|제한|불가/:aspect==='documents'?/서류|작성|제출|첨부/:/포탈|포털|로그인|신청.*→|제출|접속/;
+   const lines=[...new Set(fragments.flatMap(f=>f.text.split(/\r?\n/).map(t=>t.trim()).filter(t=>t.length>=8&&t.length<=280&&patternLine.test(t)&&!/^\|+$/.test(t))))].slice(0,4);
+   if(!lines.length)return null;
    return {lead:aspect==='eligibility'?'공고에서 확인한 신청 조건이에요. 개인별 최종 자격은 공고의 예외·제한도 확인해야 해요.':aspect==='documents'?'공고의 신청 방법에 명시된 작성·제출 항목이에요. 별도 서류가 없다고 단정하지는 않아요.':'공식 공고의 신청 방법이에요.',lines,links:[...new Map(fragments.map(f=>[f.d.url,{url:f.d.url,title:f.d.title}])).values()],next:aspect==='preparation'?'아래 준비 목록이 있으면 확인한 항목만 플래너에 추가할 수 있어요.':null};
   }
  }

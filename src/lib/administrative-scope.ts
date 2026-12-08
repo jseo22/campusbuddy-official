@@ -1,5 +1,6 @@
 // Distinct administrative schemes must never borrow each other's dates or requirements.
 export function procedureOf(text:string):string|null {
+ text=text.replace(/복수\s+전공/g,'복수전공').replace(/이중\s+전공/g,'이중전공');
  if(/졸업\s*예정자\s*복수전공/.test(text))return '졸업예정자 복수전공';
  if(/캠퍼스\s*간.*복수전공/.test(text))return '캠퍼스간 복수전공';
  if(/연계전공/.test(text))return '연계전공';

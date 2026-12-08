@@ -8,6 +8,8 @@ import {directConsultationAnswer,questionAspect} from '@/lib/consultation-eviden
 import {BrowserAssistant} from './browser-assistant';
 import {PreparationButton} from './preparation-button';
 import {plansForSearch} from '@/lib/smart-planner';
+import {preparationSummary} from '@/lib/consultation-preparation';
+import {ConsultationPreparation} from './consultation-preparation';
 type Turn={id:number;user?:string;prompt?:Followup|null;state:Consultation;result?:SearchAnswer;query?:string;notice?:string;error?:string};
 export type ConsultationHandle={ask:(text:string)=>void};
 export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retrieve:(question:string,signal:AbortSignal)=>Promise<SearchAnswer>;onActiveChange:(active:boolean)=>void}>(function ConsultationChat({campus,retrieve,onActiveChange},ref){
@@ -49,7 +51,7 @@ export const ConsultationChat=forwardRef<ConsultationHandle,{campus:string;retri
  <div className="chat-history">{turns.map((turn,index)=><div key={turn.id} className="chat-turn" ref={index===turns.length-1?lastTurn:undefined}>{turn.user&&<div className="chat-user"><span className="sr-only">나: </span>{turn.user}</div>}<div className="chat-buddy"><span className="buddy-face" aria-hidden="true">🧸</span><div className="buddy-response">
  {turn.prompt&&<><p>{turn.prompt.text}</p>{index===turns.length-1&&<div className="reply-choices">{turn.prompt.choices.map(choice=><button key={choice} type="button" onClick={()=>ask(choice)}>{choice}</button>)}</div>}</>}
  {turn.notice&&<p className="consultation-note">{turn.notice}</p>}
- {turn.result&&<><ConsultationAnswer result={turn.result} state={turn.state} query={turn.query??''}/><p className="beta-answer-note">{turn.result.retrieval?.status==='unsupported'?'현재 지원 범위 밖의 질문이에요.':turn.result.retrieval?.status==='not_found'||turn.result.retrieval?.status==='insufficient'?'확인 가능한 근거가 부족할 수 있어요.':'검색한 공식 자료가 질문의 모든 조건을 보장하지는 않아요.'} 신청 전 최신 공식 공지에서 대상과 기한을 확인해 주세요.</p>{turn.state.subtype!=='unsure'&&!(questionAspect(turn.state.root)==='period'&&directConsultationAnswer(turn.state,turn.result)?.lines.length===0)&&plansForSearch(turn.result,turn.query??'').map(plan=><PreparationButton key={plan.id} planId={plan.id}/>)}</>}
+ {turn.result&&preparationSummary(turn.state,turn.result)?<ConsultationPreparation state={turn.state} result={turn.result}/>:turn.result&&<><ConsultationAnswer result={turn.result} state={turn.state} query={turn.query??''}/><p className="beta-answer-note">{turn.result.retrieval?.status==='unsupported'?'현재 지원 범위 밖의 질문이에요.':turn.result.retrieval?.status==='not_found'||turn.result.retrieval?.status==='insufficient'?'확인 가능한 근거가 부족할 수 있어요.':'검색한 공식 자료가 질문의 모든 조건을 보장하지는 않아요.'} 신청 전 최신 공식 공지에서 대상과 기한을 확인해 주세요.</p>{turn.state.subtype!=='unsure'&&!(questionAspect(turn.state.root)==='period'&&directConsultationAnswer(turn.state,turn.result)?.lines.length===0)&&plansForSearch(turn.result,turn.query??'').filter(plan=>turn.state.intent!=='major'||!!turn.state.subtype&&plan.title.includes(turn.state.subtype)&&(!plan.applicableSemester||plan.applicableSemester===turn.state.semester)).map(plan=><PreparationButton key={plan.id} planId={plan.id}/>)}</>}
  {turn.error&&<div role="alert"><p>{turn.error}</p>{index===turns.length-1&&<button className="text-button" onClick={()=>void run(turn.state)}>다시 불러오기</button>}</div>}
  {!turn.prompt&&!turn.result&&!turn.error&&index===turns.length-1&&loading&&<p role="status">관련 공식 안내를 찾고 있어요…</p>}
  </div></div></div>)}</div>
