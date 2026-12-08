@@ -1,3 +1,4 @@
+import {nationalScholarshipAnswer} from './national-scholarship-knowledge';
 import {scholarshipData,type Scholarship} from './administrative-data';
 import {scholarshipPeriod,evaluateScholarship} from './scholarship-eligibility';
 import {scholarshipLinks,studentMissingFields,hasStudentInformation} from './student-presentation';
@@ -33,12 +34,7 @@ export function scholarshipDirect(s:Consultation,now=new Date()){
   return {...base,lead:mode==='open'?'확보한 공고 중 현재 신청 기간이 확인된 장학금이에요.':'내 프로필로 지원 조건을 비교해 볼 수 있어요.',lines:rows.map(({record,result})=>record.scholarshipName+' · '+(result.period.status==='open'?'신청 기간 중':result.period.status==='upcoming'?'신청 예정':'기간 확인 필요')+(record.applicationDeadline&&result.period.status==='open'?' · 마감 '+record.applicationDeadline.date:'')),links:[...rows.flatMap(({record})=>{const url=scholarshipRecordLink(record);return url?[{url,title:record.scholarshipName}]:[];}),scholarshipGuide],next:'저장된 공고 기준이며 전체 모집 현황이나 지원 자격을 보장하지 않아요.'};
  }
  if(mode==='merit')return {...base,lead:'재학생 성적우수 장학금은 진리장학금을 확인해 보세요.',lines:['학교 일반 안내 기준: 직전 학기 12학점 이상, 평량평균 2.50 이상.','1학년 2학기부터 신청 가능하며 단과대학별 추천·선발 기준이 적용돼요.'],next:'최소 기준이며 실제 선발 성적은 소속 대학 공지를 확인해 주세요. 입학성적우수 장학금과는 별도예요.'};
- if(mode==='national'){
-  const links=[{title:'한국장학재단 국가장학금 신청·공지',url:'https://www.kosaf.go.kr/'},scholarshipGuide];
-  if(/언제|기간|마감|일정|날짜|지금|현재/.test(s.root))return {...base,lead:(s.semester&&s.semester!=='undecided'?s.semester+' ':'')+'국가장학금 확정 신청 기간은 확보한 자료에서 확인하지 못했어요.',lines:[],links,next:'한국장학재단에서 해당 학기 국가장학금 모집 공고를 확인해 주세요. 국가근로장학금 일정과는 달라요.'};
-  if(/성적|평점|조건|자격|기준|나도/.test(s.root))return {...base,lead:'국가장학금 지원 조건은 유형과 학기에 따라 달라요.',lines:['학교 일반 안내 기준: 다음 학기 재학 예정인 대한민국 국적 학생이 신청 대상이에요.'],links,next:'소득구간·성적·이수학점 및 예외 기준은 한국장학재단의 해당 학기 사업 안내를 확인해 주세요.'};
-  return {...base,lead:'국가장학금은 한국장학재단에서 신청해요.',lines:['온라인 신청 → 가구원 동의 → 해당자 서류 제출'],links,next:'신청 기간과 유형별 자격은 해당 학기 공고에서 확인해 주세요.'};
- }
+ if(mode==='national')return nationalScholarshipAnswer(s,now);
  if(mode==='choose')return {...base,lead:'장학금마다 성적 기준과 신청 방법이 달라요.',lines:['국가장학금 · 연세장학금 · 국가근로장학금 중 어떤 장학금이 궁금한가요?'],next:'장학금 이름을 알려주면 해당 공고를 찾아볼게요.'};
  const update=scholarshipData.records.find(r=>r.documentId==='notice-944800');
  const general=scholarshipData.records.find(r=>r.documentId==='scholarship-guide');
