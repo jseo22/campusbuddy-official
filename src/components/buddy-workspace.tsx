@@ -29,8 +29,8 @@ export function BuddyWorkspace({initialTab='assistant'}:{initialTab?:'assistant'
   const [campus, setCampus] = useState("아직 선택하지 않음");
 
 function ask(text:string){chat.current?.ask(text);setQuestion('');}
-  async function retrieve(clean:string,signal:AbortSignal):Promise<SearchAnswer>{
-    const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ question: clean, campus, action: "retrieve" }),signal});
+  async function retrieve(clean:string,signal:AbortSignal,selectedCampus=campus):Promise<SearchAnswer>{
+    const response=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ question: clean, campus:selectedCampus, action: "retrieve" }),signal});
     const data=await response.json();if(!response.ok)throw Error('공식 자료를 불러오지 못했어요.');return data as SearchAnswer;
   }
 
