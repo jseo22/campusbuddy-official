@@ -1,12 +1,14 @@
 import type {SearchAnswer} from './ai-contract';
 import data from '../data/preparation-plans.json';
+import {nationalPreparationPlans} from './national-scholarship-integration';
 import type {DatePoint,Evidence} from './administrative-data';
 import {academicEventData,scholarshipData} from './administrative-data';
 import {academicSource,scholarshipSource,type OfficialPlanSource} from './official-calendar';
 import {todayKst,validDate} from './calendar-utils';
 export type PreparationItem={id:string;title:string;type:'check'|'document'|'writing'|'request'|'procedure'|'submission';requirement:'required'|'conditional'|'recommended';condition:string|null;sourceEvidence:Evidence[];sourceStatus:'source_matched';officialStart:DatePoint|null;officialDeadline:DatePoint|null;leadDays:number;dependsOn:string[];link:string|null;detail?:string};
 export type PreparationPlan={id:string;documentId:string;scholarshipId:string|null;title:string;category:string;sourceUrl:string;applicableSemester:string|null;officialStart:DatePoint|null;officialDeadline:DatePoint|null;partial:boolean;items:PreparationItem[]};
-export const preparationPlans=data.plans as unknown as PreparationPlan[];
+const storedPlans=data.plans as unknown as PreparationPlan[];
+export const preparationPlans=[...storedPlans,...nationalPreparationPlans.filter(p=>!storedPlans.some(s=>s.id===p.id))];
 export const preparationPlan=(id:string)=>preparationPlans.find(p=>p.id===id);
 export const planForDocument=(id:string)=>preparationPlans.find(p=>p.documentId===id);
 export function planForEvent(eventId:string){const e=academicEventData.records.find(e=>e.id===eventId);return e?planForDocument(e.documentId):undefined;}
@@ -26,6 +28,16 @@ export function preparationPreview(plan:PreparationPlan,now=new Date()){
   let suggestedDate:string|null=null;
   if(limit&&!expired(limit)){
    suggestedDate=shiftDay(limit.date,-item.leadDays);
+   // For major applications, aim to finish preparatory work before opening.
+   // Preserve any item-specific official dates and separate submission windows.
+   if(plan.category==='전공 신청'&&plan.officialStart&&!item.officialStart&&!item.officialDeadline&&['check','document','writing','request'].includes(item.type)){
+    const beforeOpening=shiftDay(plan.officialStart.date,-Math.max(1,item.leadDays));
+    if(beforeOpening<suggestedDate)suggestedDate=beforeOpening;
+   }
+   if(plan.category==='전공 신청'&&plan.officialStart&&item.type==='submission'){
+    const early=shiftDay(item.officialStart?.date??plan.officialStart.date,1);
+    if(early<suggestedDate)suggestedDate=early;
+   }
    if(suggestedDate<today)suggestedDate=today;
    const earliest=item.officialStart?.date??(item.type==='submission'?plan.officialStart?.date:null);
    if(earliest&&suggestedDate<earliest)suggestedDate=earliest;

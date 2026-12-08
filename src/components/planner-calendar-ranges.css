@@ -1,0 +1,11 @@
+/* Each week is a seven-column grid; bars span columns rather than repeat. */
+.calendar-grid .calendar-range-week{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:28px repeat(3,20px) 16px;min-width:0;position:relative}
+.calendar-range-week>.calendar-cell,.calendar-range-week>.calendar-blank{grid-row:1/6;min-height:0;height:100%;width:100%;padding:2px;justify-content:flex-start}
+.calendar-range-week>.range-bar{z-index:1;pointer-events:none;min-width:0;margin:1px 2px;align-self:center;line-height:16px;padding:0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.calendar-range-week>.range-more{z-index:1;pointer-events:none;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.calendar-grid .calendar-range-week{grid-template-rows:26px repeat(3,18px) 14px}.calendar-range-week>.range-bar{font-size:10px;line-height:15px;padding:0 2px}}
+/* Transparent backgrounds preserve the underlying day borders. */
+.calendar-range-week>.range-bar{background-image:none;opacity:1}
+.calendar-range-week>.range-bar.official-marker{border-left-color:currentColor}
+.calendar-event-color-note{font-size:12px;color:var(--muted);margin:12px 0;word-break:keep-all}
+.agenda-event-dot{display:inline-block;width:10px;height:10px;margin-right:7px;border-radius:50%;border:1px solid currentColor;vertical-align:baseline}

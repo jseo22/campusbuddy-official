@@ -1,9 +1,10 @@
 import documents from '../data/official-documents.json';
+import {isReviewedNationalNotice} from './national-scholarship-integration';
 import {academicEventData,scholarshipData,type AcademicEvent,type Scholarship,type Evidence} from './administrative-data';
 import {validDate,todayKst,categoryKey} from './calendar-utils';
 export type SourceRef={officialKind:'academic'|'scholarship';officialEventId:string};
 export type OfficialPlanSource=SourceRef & {documentId:string;title:string;startDate:string;endDate:string;startTime:string|null;endTime:string|null;sourceUrl:string;applicableSemester:string|null;category:string;evidenceRevision:string};
-export const officialUrl=(value:unknown):value is string=>typeof value==='string'&&/^https:\/\/www\.yonsei\.ac\.kr\//.test(value);
+export const officialUrl=(value:unknown):value is string=>typeof value==='string'&&(/^https:\/\/www\.yonsei\.ac\.kr\//.test(value)||isReviewedNationalNotice(value));
 const evidenceReady=(items:Evidence[])=>items.length>0&&items.every(e=>e.verificationStatus==='reviewed_against_source'&&officialUrl(e.sourceUrl)&&!!e.quote.trim());
 const timeValid=(time:string|null)=>time===null||/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time);
 type Unresolved={documentId:string;reason:string;sourceEvidence:Evidence[]};

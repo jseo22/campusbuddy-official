@@ -1,0 +1,10 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {advanceConsultation}=require('../.test-experience/lib/consultation.js');
+const {scholarshipMode,scholarshipRows}=require('../.test-experience/lib/scholarship-consultation.js');
+const now=new Date('2026-12-08T12:00:00+09:00'),ask=(s,q)=>advanceConsultation(s,q,'신촌·국제',now);
+test('national -> exclusion -> broad recommendation',()=>{let s=ask(null,'국장 신청 방법 알려줘');assert.equal(scholarshipMode(s),'national');s=ask(s,'아니 국가 장학금 말고 그냥 아무 장학금 중에 내가 신청 가능한게 있어?');assert.equal(s.subtype,null);assert.equal(scholarshipMode(s),'personal');assert.ok(scholarshipRows(s,null,now).every(x=>! /국가장학금/.test(x.record.scholarshipName)));s=ask(s,'나한테 맞는 장학금 추천해 줘');assert.equal(scholarshipMode(s),'personal');});
+test('pending semester does not swallow a new recommendation',()=>{let s=ask(null,'국장 신청 기간은?');assert.equal(s.stage,'semester');s=ask(s,'나한테 맞는 장학금 추천해 줘');assert.equal(s.stage,'ready');assert.equal(scholarshipMode(s),'personal');assert.equal(s.semester,null);});
+test('semester reply preserves named scholarship and original period question',()=>{let s=ask(null,'국장 신청 기간은?');s=ask(s,'2027학년도 1학기');assert.equal(s.subtype,'국가장학금');assert.equal(s.semester,'2027-1');assert.match(s.root,/기간/);assert.equal(scholarshipMode(s),'national');});
+test('specific followup retains named scholarship and changes aspect',()=>{let s=ask(null,'국장 신청 방법 알려줘');s=ask(s,'조건은?');assert.equal(s.subtype,'국가장학금');assert.match(s.root,/조건/);assert.equal(scholarshipMode(s),'national');});
+test('new named award replaces previous award',()=>{let s=ask(null,'국장 신청 방법 알려줘');s=ask(s,'진리장학금 조건은?');assert.equal(scholarshipMode(s),'merit');s=ask(s,'연세장학금 조건은?');assert.equal(scholarshipMode(s),'yonsei');});
+test('new domain is not stuck on scholarship',()=>{let s=ask(null,'국장 신청 방법 알려줘');s=ask(s,'일반휴학 신청 기간은?');assert.equal(s.intent,'leave');assert.equal(s.subtype,'일반휴학');});

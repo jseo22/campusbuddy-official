@@ -5,16 +5,16 @@ import { conciseAnswer } from "@/lib/concise-answer";
 import { Fragment } from "react";
 import type { AnswerBlock, SearchAnswer, OfficialExcerpt } from "@/lib/ai-contract";
 
-function ExcerptCard({ excerpt: e }: { excerpt: OfficialExcerpt }) {
-  return <article className="official-excerpt">
-    <strong>{e.title}</strong><h3>{e.heading}</h3>
-    {(e.applicableSemester||e.publishedAt)&&<small>{[e.applicableSemester,e.publishedAt].filter(Boolean).join(" · ")}</small>}
-    <p>{e.text}</p><a href={e.url} target="_blank" rel="noreferrer">공식 원문 보기 ↗</a>
-    {e.collectionRequest?.method === "POST" && <p className="source-note">학사일정 원문은 <a href="https://www.yonsei.ac.kr/sc/373/subview.do" target="_blank" rel="noreferrer">학사일정 화면</a>에서 {e.applicableSemester} 학기를 선택해 확인하세요.</p>}
-    {e.scopeNote && <p className="source-note">{e.scopeNote}</p>}
-
-    {!!e.attachments?.length && <details><summary>첨부자료 확인</summary><ul>{e.attachments.map(a=><li key={a.url}><a href={a.url} target="_blank" rel="noreferrer">{a.name} ↗</a></li>)}</ul><a href={e.url} target="_blank" rel="noreferrer">공식 게시글에서 첨부 확인 ↗</a></details>}
-  </article>;
+function OfficialSourceList({excerpts}:{excerpts:OfficialExcerpt[]}) {
+  const groups=new Map<string,OfficialExcerpt[]>();
+  for(const e of excerpts){if(isOfficialUrl(e.url))groups.set(e.url,[...(groups.get(e.url)??[]),e]);}
+  if(!groups.size)return null;
+  return <details className="source-details tidy-sources"><summary>관련 공식 자료 ({groups.size}개)</summary><ul className="source-link-list">{[...groups].map(([url,items])=>{
+    const first=items[0];
+    const attachments=[...new Map(items.flatMap(e=>e.attachments??[]).filter(a=>isOfficialUrl(a.url)).map(a=>[a.url,a])).values()];
+    const meta=[first.applicableSemester,first.publishedAt].filter(Boolean).join(' · ');
+    return <li key={url}><a className="source-document-link" href={url} target="_blank" rel="noreferrer">{first.title} <span aria-hidden="true">↗</span></a>{meta&&<small>{meta}</small>}{first.collectionRequest?.method==='POST'&&<small>학사 일정 화면에서 해당 학기를 선택해 주세요.</small>}{first.scopeNote&&<small>{first.scopeNote}</small>}{attachments.length>0&&<details className="source-attachments"><summary>첨부자료 ({attachments.length}개)</summary><ul>{attachments.map(a=><li key={a.url}><a href={a.url} target="_blank" rel="noreferrer">{a.name} ↗</a></li>)}</ul></details>}</li>;
+  })}</ul></details>;
 }
 
 function CitedText({ block }: { block: AnswerBlock }) {
@@ -26,13 +26,13 @@ function CitedText({ block }: { block: AnswerBlock }) {
 }
 
 export function SearchAnswerView({ result, question = "", onlySources=false }: { result: SearchAnswer; question?: string;onlySources?:boolean }) {
-  if(onlySources)return !!result.excerpts?.length&&<details className="source-details"><summary>관련 공식 자료</summary>{result.excerpts.map((e,i)=><ExcerptCard key={i} excerpt={e}/>)}</details>;
+  if(onlySources)return !!result.excerpts?.length&&<OfficialSourceList excerpts={result.excerpts}/>;
   const reasons = { unavailable: "AI에 연결하지 못했어요. 공식 원문을 보여드릴게요.", invalid_answer: "AI 답변의 근거를 확인하지 못해 공식 원문으로 대체했어요.", busy: "다른 답변을 생성 중이에요. 먼저 공식 원문을 확인해 주세요.", limit: "베타 AI 사용 한도에 도달했어요. 원문 검색은 계속 이용할 수 있어요.", configuration: "AI 설정을 확인해야 해요. 공식 원문 검색으로 안내합니다." };
-  if (result.mode === "ollama") return <div className="search-result"><span className="search-label">공식 문서 기반 AI 요약 · 베타</span>{result.blocks.map((block, i) => <CitedText key={i} block={block} />)}<p className="source-note">공개된 일반 안내를 AI가 정리했어요. 개인의 신청 자격을 판정한 결과가 아닙니다. 특정 학기의 마감일은 해당 공지에서 확인해 주세요.</p><details className="rag-evidence"><summary>답변 근거와 공식 원문 확인</summary>{result.generation?.evidence.map((e, i) => <blockquote key={i}>{e.quote}</blockquote>)}{result.excerpts?.map((e, i) => <article className="official-excerpt" key={i}><h3>{e.heading}</h3><p>{e.text}</p><a href={e.url} target="_blank" rel="noreferrer">{e.title} · 원문 보기 ↗</a></article>)}</details></div>;
+  if (result.mode === "ollama") return <div className="search-result"><span className="search-label">공식 문서 기반 AI 요약 · 베타</span>{result.blocks.map((block, i) => <CitedText key={i} block={block} />)}<p className="source-note">공개된 일반 안내를 AI가 정리했어요. 개인의 신청 자격을 판정한 결과가 아닙니다. 특정 학기의 마감일은 해당 공지에서 확인해 주세요.</p><details className="rag-evidence"><summary>답변 근거와 공식 원문 확인</summary>{result.generation?.evidence.map((e, i) => <blockquote key={i}>{e.quote}</blockquote>)}<OfficialSourceList excerpts={result.excerpts??[]}/></details></div>;
   if (result.mode === "documents") {
     const lines=conciseAnswer(result,question);
     const applicationUrl=lines.flatMap(line=>line.text.match(/https:\/\/[^\s)<>]+/g)??[]).find(isOfficialUrl);
-    return <div className="search-result">{lines.length?<div className="core-answer"><h3>핵심 안내</h3>{lines.map((line,i)=><div key={i}><small>{line.heading}</small><p>{line.text}</p><a href={line.url} target="_blank" rel="noreferrer">{line.title} · 공식 출처 ↗</a></div>)}{applicationUrl&&<a className="text-button" href={applicationUrl} target="_blank" rel="noreferrer">신청 사이트 열기 ↗</a>}</div>:<div className="search-empty"><h3>확인할 정보가 부족해요.</h3><p>{result.retrieval?.status==='available'?'찾은 자료만으로 질문의 핵심을 확인하기 어려워요. 아래 공식 자료를 확인해 주세요.':result.retrieval?.message?.replaceAll('검토된 ','')||'학기와 제도를 구체적으로 알려 주세요.'}</p></div>}{result.fallbackReason&&<p role="status">{reasons[result.fallbackReason]}</p>}{!!result.excerpts?.length&&<details className="source-details"><summary>관련 공식 자료</summary>{result.excerpts.map((e,i)=><ExcerptCard key={i} excerpt={e}/>)}</details>}</div>;
+    return <div className="search-result">{lines.length?<div className="core-answer"><h3>핵심 안내</h3>{lines.map((line,i)=><div key={i}><small>{line.heading}</small><p>{line.text}</p><a href={line.url} target="_blank" rel="noreferrer">{line.title} · 공식 출처 ↗</a></div>)}{applicationUrl&&<a className="text-button" href={applicationUrl} target="_blank" rel="noreferrer">신청 사이트 열기 ↗</a>}</div>:<div className="search-empty"><h3>확인할 정보가 부족해요.</h3><p>{result.retrieval?.status==='available'?'찾은 자료만으로 질문의 핵심을 확인하기 어려워요. 아래 공식 자료를 확인해 주세요.':result.retrieval?.message?.replaceAll('검토된 ','')||'학기와 제도를 구체적으로 알려 주세요.'}</p></div>}{result.fallbackReason&&<p role="status">{reasons[result.fallbackReason]}</p>}{!!result.excerpts?.length&&<OfficialSourceList excerpts={result.excerpts}/>}</div>;
   }
   return <div className="search-result">
     {result.status === "answered" ? <>
