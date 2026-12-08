@@ -75,6 +75,7 @@ export function advanceConsultation(previous:Consultation|null,input:string,camp
   if(!state.semester||state.relative){state.stage='semester';return state;}
   state.stage='ready';return state;
  }
+ if(state.intent==='scholarship'&&(/지금|현재|오늘|모집\s*중|나한테|나에게|내게|나도|내가|맞는|추천|지원\s*받고\s*싶|평점|성적/.test(state.root)&&!/언제|기간|마감|놓쳤|지났/.test(state.root))){state.general=!state.semester;state.relative=false;state.stage='ready';return state;}
  if(state.general){state.semester=null;state.relative=false;state.stage='ready';return state;}
  if(/어디|방법|어떻게|서류|조건|자격|준비/.test(q)&&!state.semester&&!/언제|기간|마감|일정/.test(q))state.general=true;
  if(state.general){state.stage='ready';return state;}

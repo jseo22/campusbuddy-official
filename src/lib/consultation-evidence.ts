@@ -1,3 +1,4 @@
+import {scholarshipDirect} from './scholarship-consultation';
 import {resolveKnowledge,type KnowledgeField} from './administrative-knowledge';
 import documents from '../data/official-documents.json';
 import {academicEventData,applicationWindowStatus,type AcademicEvent,type DatePoint} from './administrative-data';
@@ -17,6 +18,7 @@ export function eventWindow(event:AcademicEvent,now=new Date()){
 export type DirectAnswer={lead:string;lines:string[];links:{url:string;title:string}[];next:string|null;officialEventIds?:string[]};
 export function directConsultationAnswer(s:Consultation,result:SearchAnswer,now=new Date()):DirectAnswer|null{
  if(result.retrieval?.status==='unsupported')return null;
+ const scholarship=scholarshipDirect(s,now);if(scholarship)return scholarship;
  if(expandedCategory(s.root)||['exchange','credit','grade','certificate','dorm','attendance','support'].includes(s.intent??'')){
   const query=[s.subtype??'',s.intent==='exchange'?'교환학생':s.intent==='credit'?'학점인정':s.intent==='certificate'?'증명서':s.intent==='dorm'?'기숙사':s.intent==='grade'?'성적':s.intent==='attendance'?'출석 인정':'',s.root].join(' ');
   const rows=expandedLines(result,query),period=questionAspect(s.root)==='period';
